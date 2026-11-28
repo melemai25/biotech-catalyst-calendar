@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-11-27",
+  "generatedDate": "2026-11-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -66,9 +66,9 @@
     "phase2Count": 5,
     "leadPhase": 3,
     "upcomingCount": 3,
-    "nextCatalystDate": "2026-11-28",
+    "nextCatalystDate": "2027-03-05",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 1
+    "daysToNextCatalyst": 97
   },
   "trialStats": {
     "completed": 8,
@@ -456,7 +456,7 @@
     {
       "id": "edgar-XFOR-next-earnings",
       "ticker": "XFOR",
-      "date": "2026-11-28",
+      "date": "2027-03-05",
       "title": "Next quarterly earnings (projected)",
       "type": "Earnings",
       "phase": null,
