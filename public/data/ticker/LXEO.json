@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-11-28",
+  "generatedDate": "2026-11-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 17
+    "daysToNextCatalyst": 16
   },
   "trialStats": {
     "completed": 1,
@@ -107,21 +107,6 @@
       "source": "ClinicalTrials.gov NCT03634007",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03634007",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LXEO-0000950170-25-077377",
-      "ticker": "LXEO",
-      "date": "2025-05-27",
-      "title": "8-K filed: Material agreement, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1907108/000095017025077377/lxeo-20250527.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

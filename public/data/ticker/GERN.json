@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-11-28",
+  "generatedDate": "2026-11-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 67
+    "daysToNextCatalyst": 66
   },
   "trialStats": {
     "completed": 12,
@@ -143,21 +143,6 @@
       "source": "ClinicalTrials.gov NCT02598661",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02598661",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GERN-0000886744-25-000032",
-      "ticker": "GERN",
-      "date": "2025-05-27",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07, 9.01. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000088674425000032/gern-20250521.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

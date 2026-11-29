@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 4,
   "phase2": 1,
-  "generatedDate": "2026-11-28",
+  "generatedDate": "2026-11-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-18",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 4,
@@ -137,21 +137,6 @@
       "source": "ClinicalTrials.gov NCT05200936",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05200936",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-DFTX-0001104659-25-052719",
-      "ticker": "DFTX",
-      "date": "2025-05-27",
-      "title": "8-K filed: Leadership change, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 7.01, 9.01. Leadership change; Reg FD disclosure. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1813814/000110465925052719/tm2516110d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

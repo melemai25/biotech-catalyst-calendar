@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-11-28",
+  "generatedDate": "2026-11-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-06-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 199
+    "daysToNextCatalyst": 198
   },
   "trialStats": {
     "completed": 6,
@@ -188,21 +188,6 @@
       "source": "ClinicalTrials.gov NCT04544293",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04544293",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SVRA-0001193125-25-126273",
-      "ticker": "SVRA",
-      "date": "2025-05-27",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160308/000119312525126273/d845572d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
