@@ -11,7 +11,7 @@
   "activeTrials": 27,
   "phase3": 15,
   "phase2": 12,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 16,
     "phase2Count": 15,
     "leadPhase": 3,
-    "upcomingCount": 52,
-    "nextCatalystDate": "2026-11-30",
+    "upcomingCount": 51,
+    "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "daysToNextCatalyst": 30
   },
   "trialStats": {
     "completed": 5,
@@ -578,7 +578,7 @@
       "source": "ClinicalTrials.gov NCT07005713",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07005713",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-ONC-NCT04170283",
@@ -948,7 +948,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 137 participants · Status: Not Yet Recruiting",
+      "summary": "Advanced Solid Tumor · 137 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07896460",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07896460",
@@ -1211,21 +1211,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06697184",
-      "ticker": "ONC",
-      "date": "2029-11-30",
-      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06697184",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07811271",
       "ticker": "ONC",
       "date": "2029-11-30",
@@ -1237,6 +1222,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07811271",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06697184",
+      "ticker": "ONC",
+      "date": "2029-11-30",
+      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06697184",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
       "origin": "registry",
       "status": "upcoming"
     },

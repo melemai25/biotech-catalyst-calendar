@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "CAD",
     "taxonomy": "ifrs-full",
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT05397041",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05397041",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-DRUG-0001183740-25-000037",
-      "ticker": "DRUG",
-      "date": "2025-05-28",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827401/000118374025000037/f6k-20250528.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 4,
   "phase2": 3,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 10,
     "phase2Count": 15,
     "leadPhase": 3,
-    "upcomingCount": 8,
-    "nextCatalystDate": "2026-12-01",
+    "upcomingCount": 7,
+    "nextCatalystDate": "2027-01-21",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 2
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 15,
@@ -70,29 +70,29 @@
     "ongoing": 12,
     "withResults": 11,
     "byPhase": {
-      "phase3": {
-        "completed": 3,
-        "terminated": 3,
-        "total": 10,
-        "completionRatePct": 50
-      },
-      "phase2": {
-        "completed": 5,
-        "terminated": 6,
-        "total": 14,
-        "completionRatePct": 45
-      },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 4,
         "completionRatePct": null
       },
+      "phase3": {
+        "completed": 3,
+        "terminated": 3,
+        "total": 10,
+        "completionRatePct": 50
+      },
       "phase1": {
         "completed": 7,
         "terminated": 4,
         "total": 12,
         "completionRatePct": 64
+      },
+      "phase2": {
+        "completed": 5,
+        "terminated": 6,
+        "total": 14,
+        "completionRatePct": 45
       }
     },
     "concluded": 28,
@@ -638,7 +638,7 @@
       "source": "ClinicalTrials.gov NCT06680037",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06680037",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-TGTX-NCT05877963",

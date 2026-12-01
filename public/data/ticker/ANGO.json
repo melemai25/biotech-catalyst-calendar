@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-02",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 32
   },
   "trialStats": {
     "completed": 8,
@@ -76,16 +76,16 @@
         "total": 19,
         "completionRatePct": 75
       },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -107,21 +107,6 @@
       "source": "ClinicalTrials.gov NCT03899636",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03899636",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ANGO-0001140361-25-020621",
-      "ticker": "ANGO",
-      "date": "2025-05-28",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 2.03, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1275187/000114036125020621/ef20049727_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

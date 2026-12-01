@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -85,53 +85,68 @@
         "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926129899/tm2630016-2_424b5.htm"
       }
     ],
-    "activeTrials": 10,
+    "activeTrials": 12,
     "phase3Count": 5,
     "phase2Count": 1,
     "leadPhase": 4,
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-27",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 59
+    "daysToNextCatalyst": 57
   },
   "trialStats": {
-    "completed": 272,
-    "terminated": 42,
+    "completed": 274,
+    "terminated": 44,
     "withdrawn": 14,
-    "suspended": 1,
-    "ongoing": 49,
-    "withResults": 204,
+    "suspended": 2,
+    "ongoing": 50,
+    "withResults": 196,
     "byPhase": {
       "other": {
-        "completed": 225,
-        "terminated": 32,
-        "total": 315,
-        "completionRatePct": 88
+        "completed": 223,
+        "terminated": 35,
+        "total": 319,
+        "completionRatePct": 86
       },
       "phase2": {
-        "completed": 10,
-        "terminated": 5,
-        "total": 17,
-        "completionRatePct": 67
+        "completed": 9,
+        "terminated": 3,
+        "total": 14,
+        "completionRatePct": 75
       },
       "phase3": {
-        "completed": 33,
-        "terminated": 3,
-        "total": 39,
-        "completionRatePct": 92
+        "completed": 38,
+        "terminated": 4,
+        "total": 43,
+        "completionRatePct": 90
       },
       "phase1": {
         "completed": 4,
         "terminated": 2,
-        "total": 7,
+        "total": 8,
         "completionRatePct": 67
       }
     },
-    "concluded": 328,
+    "concluded": 332,
     "completionRatePct": 83,
-    "resultsPostedPct": 75
+    "resultsPostedPct": 72
   },
   "events": [
+    {
+      "id": "ct-BSX-NCT01887717",
+      "ticker": "BSX",
+      "date": "2017-05-23",
+      "title": "Efficacy Evaluation of TheraSphere to Treat Inoperable Liver Cancer With Blockage of the Portal Vein",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Hepatocellular Carcinoma · 36 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT01887717",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01887717",
+      "origin": "registry",
+      "status": "past"
+    },
     {
       "id": "ct-BSX-NCT02460991",
       "ticker": "BSX",
@@ -148,17 +163,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BSX-NCT02396758",
+      "id": "ct-BSX-NCT02159521",
       "ticker": "BSX",
-      "date": "2019-04-30",
-      "title": "Optimum Duration of Acoustic Pulse Thrombolysis Procedure in Acute Pulmonary Embolism",
+      "date": "2017-11-30",
+      "title": "Treatment of Chronic Deep Vein Thrombosis (DVT) and Post-Thrombotic Syndrome (PTS) With the EkoSonic® Endovascular System",
       "type": "Trial Milestone",
       "phase": "Phase 4",
       "estimated": false,
-      "summary": "Pulmonary Embolism and Thrombosis · 131 participants · Status: Completed",
+      "summary": "Deep Vein Thrombosis, Post-thrombotic Syndrome · 81 participants · Status: Completed",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02396758",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02396758",
+      "source": "ClinicalTrials.gov NCT02159521",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02159521",
       "origin": "registry",
       "status": "past"
     },
@@ -178,6 +193,36 @@
       "status": "past"
     },
     {
+      "id": "ct-BSX-NCT03291379",
+      "ticker": "BSX",
+      "date": "2019-08-03",
+      "title": "Vandetanib-eluting Radiopaque Embolic Beads in Patients With Resectable Liver Malignancies",
+      "type": "Trial Milestone",
+      "phase": "EARLY_Phase 1",
+      "estimated": false,
+      "summary": "Carcinoma, Hepatocellular, Metastatic Colorectal Cancer · 8 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03291379",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03291379",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BSX-NCT03350542",
+      "ticker": "BSX",
+      "date": "2020-01-16",
+      "title": "A Clinical Trial to Assess the SYNERGY 48 mm Stent System for the Treatment of Atherosclerotic Lesion(s)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Coronary Artery Disease · 100 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03350542",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03350542",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BSX-NCT03551496",
       "ticker": "BSX",
       "date": "2022-04-21",
@@ -193,33 +238,18 @@
       "status": "past"
     },
     {
-      "id": "ct-BSX-NCT04647253",
+      "id": "ct-BSX-NCT05312970",
       "ticker": "BSX",
-      "date": "2023-10-02",
-      "title": "A Clinical Trial to Assess the Agent Paclitaxel Coated PTCA Balloon Catheter for the Treatment of Subjects With In-Stent Restenosis (ISR)",
+      "date": "2024-04-04",
+      "title": "Varithena Versus Endothermal Ablation of the Great Saphenous Vein (VERITAS)",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 4",
       "estimated": false,
-      "summary": "In-Stent Restenosis · 600 participants · Status: Active Not Recruiting",
+      "summary": "Varicose Veins · 43 participants · Status: Terminated",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04647253",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04647253",
+      "source": "ClinicalTrials.gov NCT05312970",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05312970",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BSX-0000885725-25-000033",
-      "ticker": "BSX",
-      "date": "2025-05-28",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/885725/000088572525000033/bsx-20250528.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -385,21 +415,6 @@
       "source": "SEC EDGAR 8-K 2026-02-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000008/bsx-20260202.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-BSX-NCT05016245",
-      "ticker": "BSX",
-      "date": "2026-02-13",
-      "title": "MANDARIN (S6371)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Inoperable Hepatocellular Carcinoma · 92 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05016245",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05016245",
-      "origin": "registry",
       "status": "past"
     },
     {

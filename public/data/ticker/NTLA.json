@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 46
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 1,
@@ -70,6 +70,12 @@
     "ongoing": 6,
     "withResults": 1,
     "byPhase": {
+      "phase1": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
@@ -86,12 +92,6 @@
         "completed": 0,
         "terminated": 0,
         "total": 2,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 1,
         "completionRatePct": null
       }
     },
@@ -128,21 +128,6 @@
       "source": "ClinicalTrials.gov NCT05120830",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05120830",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-NTLA-0001193125-25-129524",
-      "ticker": "NTLA",
-      "date": "2025-05-28",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652130/000119312525129524/d40487d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

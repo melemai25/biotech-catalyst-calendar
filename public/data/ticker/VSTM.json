@@ -11,7 +11,7 @@
   "activeTrials": 10,
   "phase3": 1,
   "phase2": 9,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-06-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 198
+    "daysToNextCatalyst": 196
   },
   "trialStats": {
     "completed": 9,
@@ -84,17 +84,17 @@
     "ongoing": 11,
     "withResults": 3,
     "byPhase": {
-      "phase2": {
-        "completed": 3,
-        "terminated": 2,
-        "total": 14,
-        "completionRatePct": 60
-      },
       "phase1": {
         "completed": 6,
         "terminated": 5,
         "total": 12,
         "completionRatePct": 55
+      },
+      "phase2": {
+        "completed": 3,
+        "terminated": 2,
+        "total": 14,
+        "completionRatePct": 60
       },
       "phase3": {
         "completed": 0,
@@ -454,21 +454,6 @@
       "status": "past"
     },
     {
-      "id": "ct-VSTM-NCT05074810",
-      "ticker": "VSTM",
-      "date": "2026-06-15",
-      "title": "Phase 1/2 Study of Avutometinib (VS-6766) + Sotorasib With or Without Defactinib in KRAS G12C NSCLC Patients",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Non Small Cell Lung Cancer, KRAS Activating Mutation · 153 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05074810",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05074810",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-VSTM-NCT05375994",
       "ticker": "VSTM",
       "date": "2026-06-15",
@@ -480,6 +465,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05375994",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05375994",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-VSTM-NCT05074810",
+      "ticker": "VSTM",
+      "date": "2026-06-15",
+      "title": "Phase 1/2 Study of Avutometinib (VS-6766) + Sotorasib With or Without Defactinib in KRAS G12C NSCLC Patients",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Non Small Cell Lung Cancer, KRAS Activating Mutation · 153 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05074810",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05074810",
       "origin": "registry",
       "status": "past"
     },
@@ -619,17 +619,17 @@
       "status": "past"
     },
     {
-      "id": "ct-VSTM-NCT07659782",
+      "id": "ct-VSTM-NCT07644559",
       "ticker": "VSTM",
       "date": "2027-06-15",
-      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Non-Small Cell Lung Cancer",
+      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Pancreatic Cancer",
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Non-Small Cell Lung Cancer · 105 participants · Status: Recruiting",
+      "summary": "Pancreatic Ductal Adenocarcinoma (PDAC), G12D Mutated KRAS · 185 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07659782",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07659782",
+      "source": "ClinicalTrials.gov NCT07644559",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07644559",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -649,17 +649,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-VSTM-NCT07644559",
+      "id": "ct-VSTM-NCT07659782",
       "ticker": "VSTM",
       "date": "2027-06-15",
-      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Pancreatic Cancer",
+      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Non-Small Cell Lung Cancer",
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Pancreatic Ductal Adenocarcinoma (PDAC), G12D Mutated KRAS · 185 participants · Status: Recruiting",
+      "summary": "Non-Small Cell Lung Cancer · 105 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07644559",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07644559",
+      "source": "ClinicalTrials.gov NCT07659782",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07659782",
       "origin": "registry",
       "status": "upcoming"
     },

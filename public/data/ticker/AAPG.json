@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 7,
   "phase2": 8,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 16,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 10,
@@ -296,21 +296,6 @@
       "status": "past"
     },
     {
-      "id": "ct-AAPG-NCT04494503",
-      "ticker": "AAPG",
-      "date": "2024-10-20",
-      "title": "Study of APG2575 Single Agent and Combination Therapy in Patients With Relapsed/Refractory CLL/SLL",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 123 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04494503",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04494503",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-AAPG-NCT03913949",
       "ticker": "AAPG",
       "date": "2024-10-20",
@@ -322,6 +307,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT03913949",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03913949",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-AAPG-NCT04494503",
+      "ticker": "AAPG",
+      "date": "2024-10-20",
+      "title": "Study of APG2575 Single Agent and Combination Therapy in Patients With Relapsed/Refractory CLL/SLL",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 123 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04494503",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04494503",
       "origin": "registry",
       "status": "past"
     },
@@ -941,21 +941,6 @@
       "status": "past"
     },
     {
-      "id": "ct-AAPG-NCT06182969",
-      "ticker": "AAPG",
-      "date": "2026-04-15",
-      "title": "A Study of APG-2575 in Patients With Mild-to-moderate Systemic Lupus Erythematosus.",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "SLE · 40 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06182969",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06182969",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-AAPG-NCT04785196",
       "ticker": "AAPG",
       "date": "2026-04-15",
@@ -967,6 +952,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04785196",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04785196",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-AAPG-NCT06182969",
+      "ticker": "AAPG",
+      "date": "2026-04-15",
+      "title": "A Study of APG-2575 in Patients With Mild-to-moderate Systemic Lupus Erythematosus.",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "SLE · 40 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06182969",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06182969",
       "origin": "registry",
       "status": "past"
     },
@@ -1477,6 +1477,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-11-24",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026123686/ea0313475-6k_ascentage.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-AAPG-0001213900-26-124680",
+      "ticker": "AAPG",
+      "date": "2026-11-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026124680/ea0313831-6k_ascentage.htm",
       "origin": "edgar",
       "status": "past"
     },

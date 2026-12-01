@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": -221,
     "marketCapUsd": null,
     "entityName": "INVIVYD, INC.",
-    "activeTrials": 8,
+    "activeTrials": 7,
     "phase3Count": 5,
     "phase2Count": 3,
     "leadPhase": 3,
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-25",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 3,
@@ -70,12 +70,6 @@
     "ongoing": 4,
     "withResults": 2,
     "byPhase": {
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 2,
         "terminated": 2,
@@ -92,6 +86,12 @@
         "completed": 1,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -157,21 +157,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06039449",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06039449",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-IVVD-NCT06523153",
-      "ticker": "IVVD",
-      "date": "2025-05-15",
-      "title": "A Study of the Investigational Monoclonal Antibody, VYD2311, in Healthy Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "COVID-19 · 40 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06523153",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06523153",
       "origin": "registry",
       "status": "past"
     },

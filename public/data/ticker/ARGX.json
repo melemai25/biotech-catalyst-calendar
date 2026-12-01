@@ -11,7 +11,7 @@
   "activeTrials": 28,
   "phase3": 15,
   "phase2": 13,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 29,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 35,
@@ -70,18 +70,6 @@
     "ongoing": 43,
     "withResults": 19,
     "byPhase": {
-      "phase2": {
-        "completed": 9,
-        "terminated": 3,
-        "total": 25,
-        "completionRatePct": 75
-      },
-      "phase1": {
-        "completed": 14,
-        "terminated": 0,
-        "total": 19,
-        "completionRatePct": 100
-      },
       "phase3": {
         "completed": 11,
         "terminated": 4,
@@ -93,6 +81,18 @@
         "terminated": 0,
         "total": 10,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 9,
+        "terminated": 3,
+        "total": 25,
+        "completionRatePct": 75
+      },
+      "phase1": {
+        "completed": 14,
+        "terminated": 0,
+        "total": 19,
+        "completionRatePct": 100
       }
     },
     "concluded": 44,
@@ -566,21 +566,6 @@
       "status": "past"
     },
     {
-      "id": "edgar-ARGX-0001104659-25-053597",
-      "ticker": "ARGX",
-      "date": "2025-05-28",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465925053597/tm2516388d1_6k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
       "id": "edgar-ARGX-0001104659-25-058370",
       "ticker": "ARGX",
       "date": "2025-06-11",
@@ -791,21 +776,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ARGX-NCT06307613",
-      "ticker": "ARGX",
-      "date": "2025-12-15",
-      "title": "A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Thyroid Eye Disease · 102 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06307613",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06307613",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ARGX-NCT06307626",
       "ticker": "ARGX",
       "date": "2025-12-15",
@@ -817,6 +787,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06307626",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06307626",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ARGX-NCT06307613",
+      "ticker": "ARGX",
+      "date": "2025-12-15",
+      "title": "A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Thyroid Eye Disease · 102 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06307613",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06307613",
       "origin": "registry",
       "status": "past"
     },
@@ -1406,6 +1391,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-ARGX-NCT04833894",
+      "ticker": "ARGX",
+      "date": "2027-03-15",
+      "title": "Evaluating the Pharmacokinetics, Pharmacodynamics, and Safety of Efgartigimod Administered Intravenously in Children With Generalized Myasthenia Gravis",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "Generalized Myasthenia Gravis · 15 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04833894",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04833894",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-ARGX-NCT07612020",
       "ticker": "ARGX",
       "date": "2027-03-15",
@@ -1432,21 +1432,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06655155",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06655155",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-ARGX-NCT04833894",
-      "ticker": "ARGX",
-      "date": "2027-03-15",
-      "title": "Evaluating the Pharmacokinetics, Pharmacodynamics, and Safety of Efgartigimod Administered Intravenously in Children With Generalized Myasthenia Gravis",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Generalized Myasthenia Gravis · 15 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04833894",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04833894",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1631,17 +1616,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT06544499",
+      "id": "ct-ARGX-NCT07596849",
       "ticker": "ARGX",
       "date": "2028-06-15",
-      "title": "A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia",
+      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease.",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Primary Immune Thrombocytopenia (ITP) · 69 participants · Status: Recruiting",
+      "summary": "Graves Disease · 230 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06544499",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06544499",
+      "source": "ClinicalTrials.gov NCT07596849",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07596849",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1661,17 +1646,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT07596849",
+      "id": "ct-ARGX-NCT06544499",
       "ticker": "ARGX",
       "date": "2028-06-15",
-      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease.",
+      "title": "A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Graves Disease · 230 participants · Status: Recruiting",
+      "summary": "Primary Immune Thrombocytopenia (ITP) · 69 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07596849",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07596849",
+      "source": "ClinicalTrials.gov NCT06544499",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06544499",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 4,
   "phase2": 3,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 76
+    "daysToNextCatalyst": 74
   },
   "trialStats": {
     "completed": 0,
@@ -94,51 +94,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-TSHA-0001193125-25-129494",
-      "ticker": "TSHA",
-      "date": "2025-05-28",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806310/000119312525129494/d904503d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-TSHA-0001193125-25-130709",
-      "ticker": "TSHA",
-      "date": "2025-05-29",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-29",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806310/000119312525130709/d948981d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-TSHA-0001193125-25-129849",
-      "ticker": "TSHA",
-      "date": "2025-05-29",
-      "title": "8-K/A filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K/A, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K/A.",
-      "result": null,
-      "source": "SEC EDGAR 8-K/A 2025-05-29",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806310/000119312525129849/d907074d8ka.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-TSHA-0001193125-25-178504",
       "ticker": "TSHA",

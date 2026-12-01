@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 1,
   "phase2": 3,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 8,
@@ -450,6 +450,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-11-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326005154/zk2636401.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-MDWD-0001178913-26-005430",
+      "ticker": "MDWD",
+      "date": "2026-11-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326005430/zk2636512.htm",
       "origin": "edgar",
       "status": "past"
     },

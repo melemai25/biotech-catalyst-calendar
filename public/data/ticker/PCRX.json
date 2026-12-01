@@ -11,48 +11,8 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
-    "reportingCurrency": "USD",
-    "taxonomy": "us-gaap",
-    "isUsd": true,
-    "cashUsd": 246957000,
-    "shortTermInvestmentsUsd": 48620000,
-    "longTermInvestmentsUsd": null,
-    "totalCashUsd": 295577000,
-    "cashAsOf": "2026-09-30",
-    "longTermDebtUsd": 293592000,
-    "netCashUsd": 1985000,
-    "stockholdersEquityUsd": 712321000,
-    "accumulatedDeficitUsd": -163232000,
-    "operatingCashFlowUsd": 50070000,
-    "quarterlyBurnUsd": null,
-    "burnPeriod": "2026-07-01 to 2026-09-30",
-    "burnAsOf": "2026-09-30",
-    "burnDerived": true,
-    "burnBasis": "quarter (differenced)",
-    "burnScaled": false,
-    "runwayMonths": null,
-    "cashOutDate": null,
-    "cashStatus": "cash-generating",
-    "capexQuarterlyUsd": 3625000,
-    "freeCashFlowQuarterlyUsd": 46445000,
-    "freeCashFlowTtmUsd": 168996000,
-    "revenueQuarterlyUsd": 176653000,
-    "revenueTtmUsd": 743301000,
-    "rndQuarterlyUsd": 26682000,
-    "sgaQuarterlyUsd": 83840000,
-    "operatingIncomeQuarterlyUsd": 22272000,
-    "netIncomeQuarterlyUsd": 28521000,
-    "sharesOutstanding": 40094660,
-    "dilutionPctYoy": -6.8,
-    "dilutionFrom": "2025-11-05",
-    "stockIssuanceQuarterlyUsd": null,
-    "cashPerShare": 7.37,
-    "rndIntensityPct": 24,
-    "fcfMarginPct": 22.7,
-    "marketCapUsd": null,
-    "entityName": "PACIRA BIOSCIENCES, INC.",
     "activeTrials": 32,
     "phase3Count": 10,
     "phase2Count": 7,
@@ -60,7 +20,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2026-12-08",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 74,
@@ -70,18 +30,6 @@
     "ongoing": 6,
     "withResults": 67,
     "byPhase": {
-      "phase3": {
-        "completed": 19,
-        "terminated": 2,
-        "total": 23,
-        "completionRatePct": 90
-      },
-      "phase1": {
-        "completed": 10,
-        "terminated": 2,
-        "total": 15,
-        "completionRatePct": 83
-      },
       "other": {
         "completed": 28,
         "terminated": 9,
@@ -93,6 +41,18 @@
         "terminated": 5,
         "total": 23,
         "completionRatePct": 77
+      },
+      "phase1": {
+        "completed": 10,
+        "terminated": 2,
+        "total": 15,
+        "completionRatePct": 83
+      },
+      "phase3": {
+        "completed": 19,
+        "terminated": 2,
+        "total": 23,
+        "completionRatePct": 90
       }
     },
     "concluded": 96,

@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-11-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 366
+    "daysToNextCatalyst": 364
   },
   "trialStats": {
     "completed": 2,
@@ -265,6 +265,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-06-26",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226030286/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-BCTX-0001493152-26-054694",
+      "ticker": "BCTX",
+      "date": "2026-11-30",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226054694/form8-k.htm",
       "origin": "edgar",
       "status": "past"
     },

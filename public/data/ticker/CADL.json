@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-11-29",
+  "generatedDate": "2026-12-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -61,33 +61,33 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458505/d195871d424b5.htm"
       }
     ],
-    "activeTrials": 7,
+    "activeTrials": 8,
     "phase3Count": 2,
-    "phase2Count": 3,
+    "phase2Count": 4,
     "leadPhase": 3,
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 74
+    "daysToNextCatalyst": 72
   },
   "trialStats": {
-    "completed": 7,
+    "completed": 8,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 6,
+    "ongoing": 5,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 5,
         "completionRatePct": null
       },
       "phase1": {
@@ -97,9 +97,9 @@
         "completionRatePct": 100
       }
     },
-    "concluded": 7,
+    "concluded": 8,
     "completionRatePct": 100,
-    "resultsPostedPct": 14
+    "resultsPostedPct": 13
   },
   "events": [
     {
@@ -175,21 +175,6 @@
       "source": "ClinicalTrials.gov NCT04495153",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04495153",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CADL-0000950170-25-078079",
-      "ticker": "CADL",
-      "date": "2025-05-28",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000095017025078079/cadl-20250528.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -295,6 +280,21 @@
       "source": "SEC EDGAR 8-K 2025-11-13",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000119312525279072/cadl-20251113.htm",
       "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "ct-CADL-NCT02446093",
+      "ticker": "CADL",
+      "date": "2025-11-30",
+      "title": "Neoadjuvant CAN-2409 in Combination With Chemoradiation or SBRT for Borderline Resectable Pancreatic Adenocarcinoma",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Borderline Resectable Pancreatic Adenocarcinoma · 26 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02446093",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02446093",
+      "origin": "registry",
       "status": "past"
     },
     {
@@ -474,6 +474,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526458316/cadl-20261112.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CADL-0001193125-26-482061",
+      "ticker": "CADL",
+      "date": "2026-11-30",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526482061/d149558d8k.htm",
       "origin": "edgar",
       "status": "past"
     },
