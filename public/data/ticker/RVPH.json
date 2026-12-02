@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 73
+    "daysToNextCatalyst": 72
   },
   "trialStats": {
     "completed": 1,
@@ -70,14 +70,14 @@
     "ongoing": 1,
     "withResults": 1,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
+      "phase2": {
+        "completed": 1,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
       },
-      "phase2": {
-        "completed": 1,
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT05184335",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05184335",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RVPH-0001437749-25-018972",
-      "ticker": "RVPH",
-      "date": "2025-05-30",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1742927/000143774925018972/rvph20250513_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

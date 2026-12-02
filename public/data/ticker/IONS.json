@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 11,
   "phase2": 5,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 19,
     "nextCatalystDate": "2027-01-23",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 53
+    "daysToNextCatalyst": 52
   },
   "trialStats": {
     "completed": 86,
@@ -76,17 +76,17 @@
         "total": 55,
         "completionRatePct": 92
       },
-      "phase1": {
-        "completed": 23,
-        "terminated": 1,
-        "total": 27,
-        "completionRatePct": 96
-      },
       "phase3": {
         "completed": 14,
         "terminated": 0,
         "total": 26,
         "completionRatePct": 100
+      },
+      "phase1": {
+        "completed": 23,
+        "terminated": 1,
+        "total": 27,
+        "completionRatePct": 96
       },
       "other": {
         "completed": 5,
@@ -1391,21 +1391,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT06430385",
-      "ticker": "IONS",
-      "date": "2027-09-15",
-      "title": "ATTUNE: A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Intrathecally-Administered ION440 in Participants With Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome (MDS)",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome · 48 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06430385",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06430385",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT07604974",
       "ticker": "IONS",
       "date": "2027-09-15",
@@ -1417,6 +1402,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07604974",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07604974",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT06430385",
+      "ticker": "IONS",
+      "date": "2027-09-15",
+      "title": "ATTUNE: A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Intrathecally-Administered ION440 in Participants With Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome (MDS)",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Methyl CpG Binding Protein 2 (MECP2) Duplication Syndrome · 48 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06430385",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06430385",
       "origin": "registry",
       "status": "upcoming"
     },

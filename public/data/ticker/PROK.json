@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 68
+    "daysToNextCatalyst": 67
   },
   "trialStats": {
     "completed": 4,
@@ -78,6 +78,18 @@
     "ongoing": 3,
     "withResults": 2,
     "byPhase": {
+      "phase1": {
+        "completed": 1,
+        "terminated": 1,
+        "total": 2,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
@@ -89,18 +101,6 @@
         "terminated": 1,
         "total": 4,
         "completionRatePct": 75
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 1,
-        "terminated": 1,
-        "total": 2,
-        "completionRatePct": null
       }
     },
     "concluded": 7,
@@ -196,21 +196,6 @@
       "source": "ClinicalTrials.gov NCT05018416",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05018416",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-PROK-0000950170-25-079685",
-      "ticker": "PROK",
-      "date": "2025-05-30",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.07, 7.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1850270/000095017025079685/prok-20250530.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 1,
   "phase2": 4,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 1,
@@ -70,12 +70,6 @@
     "ongoing": 5,
     "withResults": 4,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 0,
         "terminated": 5,
@@ -86,6 +80,12 @@
         "completed": 1,
         "terminated": 1,
         "total": 6,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -197,21 +197,6 @@
       "source": "ClinicalTrials.gov NCT06304636",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06304636",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RNAC-0001453687-25-000091",
-      "ticker": "RNAC",
-      "date": "2025-05-30",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000091/rnac-20250530.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 2,
   "phase2": 14,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 13,
     "nextCatalystDate": "2027-03-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 104
+    "daysToNextCatalyst": 103
   },
   "trialStats": {
     "completed": 18,
@@ -580,21 +580,6 @@
       "status": "past"
     },
     {
-      "id": "ct-IBRX-NCT04390399",
-      "ticker": "IBRX",
-      "date": "2025-10-13",
-      "title": "Combination Immunotherapy Plus Standard-of-Care Chemotherapy Versus Standard-of-Care Chemotherapy for the Treatment of Locally Advanced or Metastatic Pancreatic Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Pancreatic Cancer · 328 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04390399",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04390399",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-IBRX-NCT03520686",
       "ticker": "IBRX",
       "date": "2025-10-13",
@@ -606,6 +591,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT03520686",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03520686",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-IBRX-NCT04390399",
+      "ticker": "IBRX",
+      "date": "2025-10-13",
+      "title": "Combination Immunotherapy Plus Standard-of-Care Chemotherapy Versus Standard-of-Care Chemotherapy for the Treatment of Locally Advanced or Metastatic Pancreatic Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Pancreatic Cancer · 328 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04390399",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04390399",
       "origin": "registry",
       "status": "past"
     },
@@ -1000,6 +1000,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-IBRX-0001193125-26-483057",
+      "ticker": "IBRX",
+      "date": "2026-12-01",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-01",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-IBRX-NCT07123727",
       "ticker": "IBRX",
       "date": "2027-03-15",
@@ -1022,7 +1037,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Platinum-resistant Ovarian Cancer · 20 participants · Status: Recruiting",
+      "summary": "Platinum-resistant Ovarian Cancer · 20 participants · Status: Active Not Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT06710288",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06710288",

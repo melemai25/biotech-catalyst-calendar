@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 74
+    "daysToNextCatalyst": 73
   },
   "trialStats": {
     "completed": 7,
@@ -70,16 +70,16 @@
     "ongoing": 5,
     "withResults": 3,
     "byPhase": {
-      "phase1": {
-        "completed": 3,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 2,
         "terminated": 1,
         "total": 9,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 3,
+        "terminated": 0,
+        "total": 3,
         "completionRatePct": null
       },
       "phase3": {
@@ -152,21 +152,6 @@
       "source": "ClinicalTrials.gov NCT06283459",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06283459",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IMNN-0001641172-25-013051",
-      "ticker": "IMNN",
-      "date": "2025-05-30",
-      "title": "8-K filed: Listing / standard notice",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-05-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/749647/000164117225013051/form8-k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

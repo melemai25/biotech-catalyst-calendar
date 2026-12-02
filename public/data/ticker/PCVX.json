@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -92,7 +92,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 64
+    "daysToNextCatalyst": 63
   },
   "trialStats": {
     "completed": 7,
@@ -457,6 +457,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-PCVX-0001193125-26-482980",
+      "ticker": "PCVX",
+      "date": "2026-12-01",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-01",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-PCVX-next-earnings",
       "ticker": "PCVX",
       "date": "2027-02-03",
@@ -472,21 +487,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-PCVX-NCT06720038",
-      "ticker": "PCVX",
-      "date": "2027-12-15",
-      "title": "A Clinical Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-31 in Healthy Infants",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Pneumococcal Vaccines · 900 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06720038",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06720038",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-PCVX-NCT07616934",
       "ticker": "PCVX",
       "date": "2027-12-15",
@@ -498,6 +498,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07616934",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07616934",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-PCVX-NCT06720038",
+      "ticker": "PCVX",
+      "date": "2027-12-15",
+      "title": "A Clinical Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-31 in Healthy Infants",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Pneumococcal Vaccines · 900 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06720038",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06720038",
       "origin": "registry",
       "status": "upcoming"
     }

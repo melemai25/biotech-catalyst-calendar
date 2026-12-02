@@ -11,7 +11,7 @@
   "activeTrials": 14,
   "phase3": 5,
   "phase2": 9,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 13,
     "nextCatalystDate": "2027-01-02",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 32
+    "daysToNextCatalyst": 31
   },
   "trialStats": {
     "completed": 62,
@@ -941,21 +941,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BMRN-NCT04480567",
-      "ticker": "BMRN",
-      "date": "2027-12-15",
-      "title": "AAV Gene Therapy Study for Subjects with PKU",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Phenylketonuria (PKU) · 100 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04480567",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04480567",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BMRN-NCT04554940",
       "ticker": "BMRN",
       "date": "2027-12-15",
@@ -967,6 +952,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04554940",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04554940",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BMRN-NCT04480567",
+      "ticker": "BMRN",
+      "date": "2027-12-15",
+      "title": "AAV Gene Therapy Study for Subjects with PKU",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Phenylketonuria (PKU) · 100 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04480567",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04480567",
       "origin": "registry",
       "status": "upcoming"
     },

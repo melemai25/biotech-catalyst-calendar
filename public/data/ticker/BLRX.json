@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-01",
+  "generatedDate": "2026-12-02",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -181,21 +181,6 @@
       "source": "ClinicalTrials.gov NCT02826486",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02826486",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BLRX-0001178913-25-002019",
-      "ticker": "BLRX",
-      "date": "2025-05-30",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-05-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1498403/000117891325002019/zk2533302.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
