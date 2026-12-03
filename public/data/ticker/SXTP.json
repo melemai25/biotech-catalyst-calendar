@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 75
+    "daysToNextCatalyst": 74
   },
   "trialStats": {
     "completed": 2,
@@ -468,6 +468,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-27",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/ea0313765-8k_60degrees.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-SXTP-0001213900-26-126203",
+      "ticker": "SXTP",
+      "date": "2026-12-03",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. CURRENT REPORT.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-03",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026126203/ea0314336-8k_60degrees.htm",
       "origin": "edgar",
       "status": "past"
     },

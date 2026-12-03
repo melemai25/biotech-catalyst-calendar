@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,21 +53,21 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Dyne Therapeutics, Inc.",
-    "activeTrials": 4,
+    "activeTrials": 5,
     "phase3Count": 2,
     "phase2Count": 2,
     "leadPhase": 3,
-    "upcomingCount": 5,
+    "upcomingCount": 6,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 43
+    "daysToNextCatalyst": 42
   },
   "trialStats": {
     "completed": 0,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 4,
+    "ongoing": 5,
     "withResults": 0,
     "byPhase": {
       "phase3": {
@@ -80,6 +80,12 @@
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -416,6 +422,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818794&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-DYN-NCT07973342",
+      "ticker": "DYN",
+      "date": "2028-07-15",
+      "title": "Safety, Tolerability, Pharmacokinetic, and Pharmacodynamic Study of DYNE-302 in Participants With Facioscapulohumeral Muscular Dystrophy",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Facioscapulohumeral Muscular Dystrophy, FSHD · 27 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07973342",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07973342",
+      "origin": "registry",
       "status": "upcoming"
     },
     {

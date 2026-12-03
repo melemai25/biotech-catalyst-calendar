@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 40
+    "daysToNextCatalyst": 39
   },
   "trialStats": {
     "completed": 4,
@@ -70,6 +70,12 @@
     "ongoing": 3,
     "withResults": 1,
     "byPhase": {
+      "phase3": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 4,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 1,
         "terminated": 2,
@@ -80,12 +86,6 @@
         "completed": 1,
         "terminated": 0,
         "total": 2,
-        "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 4,
         "completionRatePct": null
       }
     },
@@ -541,6 +541,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000085/nvcr-20261109.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-NVCR-0001645113-26-000088",
+      "ticker": "NVCR",
+      "date": "2026-12-03",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-03",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/nvcr-20261203.htm",
       "origin": "edgar",
       "status": "past"
     },

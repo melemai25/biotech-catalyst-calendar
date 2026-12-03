@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-08",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 68
+    "daysToNextCatalyst": 67
   },
   "trialStats": {
     "completed": 3,
@@ -76,12 +76,6 @@
         "total": 4,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 1,
         "terminated": 1,
@@ -92,6 +86,12 @@
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -453,7 +453,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Raynaud's Phenomenon Secondary to Systemic Sclerosis · 75 participants · Status: Not Yet Recruiting",
+      "summary": "Raynaud's Phenomenon Secondary to Systemic Sclerosis · 75 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07748000",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07748000",

@@ -11,7 +11,7 @@
   "activeTrials": 6,
   "phase3": 2,
   "phase2": 4,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-10-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 317
+    "daysToNextCatalyst": 316
   },
   "trialStats": {
     "completed": 13,
@@ -722,6 +722,21 @@
       "source": "ClinicalTrials.gov NCT05438407",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05438407",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-PHAR-0001828316-26-000055",
+      "ticker": "PHAR",
+      "date": "2026-12-02",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000055/pharmingreportspositivepha.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

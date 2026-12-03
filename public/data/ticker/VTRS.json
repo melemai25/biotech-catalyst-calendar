@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": 14.4,
     "marketCapUsd": null,
     "entityName": "VIATRIS INC.",
-    "activeTrials": 23,
+    "activeTrials": 22,
     "phase3Count": 5,
     "phase2Count": 4,
     "leadPhase": 3,
     "upcomingCount": 6,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 18,
@@ -94,21 +94,6 @@
     "resultsPostedPct": 22
   },
   "events": [
-    {
-      "id": "ct-VTRS-NCT02914223",
-      "ticker": "VTRS",
-      "date": "2016-12-01",
-      "title": "A Study to Evaluate Cenerimod in Healthy Male Subjects",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Subjects · 6 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02914223",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02914223",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-VTRS-NCT02472795",
       "ticker": "VTRS",

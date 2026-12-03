@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 43
+    "daysToNextCatalyst": 42
   },
   "trialStats": {
     "completed": 10,
@@ -82,17 +82,17 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 3,
         "terminated": 1,
         "total": 10,
         "completionRatePct": 75
+      },
+      "phase1": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
       }
     },
     "concluded": 15,
@@ -701,6 +701,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-EYPT-0001193125-26-485186",
+      "ticker": "EYPT",
+      "date": "2026-12-02",
+      "title": "8-K filed: Listing / standard notice",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526485186/eypt-20261201.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-EYPT-next-earnings",
       "ticker": "EYPT",
       "date": "2027-01-14",
@@ -716,21 +731,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-EYPT-NCT07449923",
-      "ticker": "EYPT",
-      "date": "2027-10-15",
-      "title": "CAPRI: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Diabetic Macular Edema, DME, Diabetic Macular Edema (DME) · 240 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07449923",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07449923",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-EYPT-NCT07449936",
       "ticker": "EYPT",
       "date": "2027-10-15",
@@ -742,6 +742,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07449936",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07449936",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-EYPT-NCT07449923",
+      "ticker": "EYPT",
+      "date": "2027-10-15",
+      "title": "CAPRI: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Diabetic Macular Edema, DME, Diabetic Macular Edema (DME) · 240 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07449923",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07449923",
       "origin": "registry",
       "status": "upcoming"
     }

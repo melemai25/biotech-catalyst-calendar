@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-12-02",
+  "generatedDate": "2026-12-03",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -85,51 +85,51 @@
         "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926129899/tm2630016-2_424b5.htm"
       }
     ],
-    "activeTrials": 13,
-    "phase3Count": 7,
-    "phase2Count": 1,
+    "activeTrials": 10,
+    "phase3Count": 5,
+    "phase2Count": 0,
     "leadPhase": 4,
-    "upcomingCount": 3,
+    "upcomingCount": 1,
     "nextCatalystDate": "2027-01-27",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
-    "completed": 268,
-    "terminated": 46,
+    "completed": 281,
+    "terminated": 43,
     "withdrawn": 14,
     "suspended": 1,
-    "ongoing": 51,
-    "withResults": 198,
+    "ongoing": 45,
+    "withResults": 214,
     "byPhase": {
       "other": {
-        "completed": 224,
-        "terminated": 38,
-        "total": 320,
-        "completionRatePct": 85
-      },
-      "phase2": {
-        "completed": 7,
-        "terminated": 3,
-        "total": 13,
-        "completionRatePct": 70
-      },
-      "phase1": {
-        "completed": 4,
-        "terminated": 2,
-        "total": 8,
-        "completionRatePct": 67
+        "completed": 238,
+        "terminated": 37,
+        "total": 331,
+        "completionRatePct": 87
       },
       "phase3": {
-        "completed": 33,
-        "terminated": 3,
-        "total": 39,
-        "completionRatePct": 92
+        "completed": 30,
+        "terminated": 2,
+        "total": 33,
+        "completionRatePct": 94
+      },
+      "phase2": {
+        "completed": 8,
+        "terminated": 2,
+        "total": 12,
+        "completionRatePct": 80
+      },
+      "phase1": {
+        "completed": 5,
+        "terminated": 2,
+        "total": 8,
+        "completionRatePct": 71
       }
     },
-    "concluded": 328,
-    "completionRatePct": 82,
-    "resultsPostedPct": 74
+    "concluded": 338,
+    "completionRatePct": 83,
+    "resultsPostedPct": 76
   },
   "events": [
     {
@@ -253,17 +253,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BSX-NCT04647253",
+      "id": "ct-BSX-NCT05312970",
       "ticker": "BSX",
-      "date": "2023-10-02",
-      "title": "A Clinical Trial to Assess the Agent Paclitaxel Coated PTCA Balloon Catheter for the Treatment of Subjects With In-Stent Restenosis (ISR)",
+      "date": "2024-04-04",
+      "title": "Varithena Versus Endothermal Ablation of the Great Saphenous Vein (VERITAS)",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 4",
       "estimated": false,
-      "summary": "In-Stent Restenosis · 600 participants · Status: Active Not Recruiting",
+      "summary": "Varicose Veins · 43 participants · Status: Terminated",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04647253",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04647253",
+      "source": "ClinicalTrials.gov NCT05312970",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05312970",
       "origin": "registry",
       "status": "past"
     },
@@ -415,21 +415,6 @@
       "source": "SEC EDGAR 8-K 2026-02-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000008/bsx-20260202.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-BSX-NCT05016245",
-      "ticker": "BSX",
-      "date": "2026-02-13",
-      "title": "MANDARIN (S6371)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Inoperable Hepatocellular Carcinoma · 92 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05016245",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05016245",
-      "origin": "registry",
       "status": "past"
     },
     {
@@ -655,36 +640,6 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885725&type=8-K",
       "origin": "edgar",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-BSX-NCT05303467",
-      "ticker": "BSX",
-      "date": "2027-01-31",
-      "title": "A Feasibility Study to Evaluate the Safety of the TheraSphere Glioblastoma (GBM) Device in Patients With Recurrent GBM",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Glioblastoma Multiforme, Recurrent Glioblastoma · 36 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05303467",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05303467",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-BSX-NCT05063565",
-      "ticker": "BSX",
-      "date": "2027-06-15",
-      "title": "TheraSphere With Durvalumab and Tremelimumab for HCC",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Hepatocellular Carcinoma · 100 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05063565",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05063565",
-      "origin": "registry",
       "status": "upcoming"
     }
   ]
