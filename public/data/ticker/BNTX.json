@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-03",
+  "generatedDate": "2026-12-04",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 74
+    "daysToNextCatalyst": 73
   },
   "trialStats": {
     "completed": 36,
@@ -70,11 +70,11 @@
     "ongoing": 33,
     "withResults": 30,
     "byPhase": {
-      "phase2": {
-        "completed": 12,
-        "terminated": 6,
-        "total": 38,
-        "completionRatePct": 67
+      "phase1": {
+        "completed": 8,
+        "terminated": 0,
+        "total": 15,
+        "completionRatePct": 100
       },
       "other": {
         "completed": 2,
@@ -82,17 +82,17 @@
         "total": 3,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 8,
-        "terminated": 0,
-        "total": 15,
-        "completionRatePct": 100
-      },
       "phase3": {
         "completed": 14,
         "terminated": 0,
         "total": 21,
         "completionRatePct": 100
+      },
+      "phase2": {
+        "completed": 12,
+        "terminated": 6,
+        "total": 38,
+        "completionRatePct": 67
       }
     },
     "concluded": 44,
@@ -1901,21 +1901,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06712355",
-      "ticker": "BNTX",
-      "date": "2029-04-15",
-      "title": "Safety and Efficacy of BNT327, an Investigational Therapy in Combination With Chemotherapy for Patients With Untreated Small-cell Lung Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Extensive-stage Small-cell Lung Cancer · 621 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06712355",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06712355",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT04534205",
       "ticker": "BNTX",
       "date": "2029-04-15",
@@ -1927,6 +1912,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04534205",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04534205",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06712355",
+      "ticker": "BNTX",
+      "date": "2029-04-15",
+      "title": "Safety and Efficacy of BNT327, an Investigational Therapy in Combination With Chemotherapy for Patients With Untreated Small-cell Lung Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Extensive-stage Small-cell Lung Cancer · 621 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06712355",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06712355",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1961,21 +1961,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07951359",
-      "ticker": "BNTX",
-      "date": "2029-10-15",
-      "title": "A First-in-human, Dose Escalation, and Expansion Study of BNT3211 for Participants With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 345 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07951359",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07886684",
       "ticker": "BNTX",
       "date": "2029-10-15",
@@ -1987,6 +1972,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07886684",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07951359",
+      "ticker": "BNTX",
+      "date": "2029-10-15",
+      "title": "A First-in-human, Dose Escalation, and Expansion Study of BNT3211 for Participants With Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 345 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07951359",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2021,21 +2021,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06892548",
-      "ticker": "BNTX",
-      "date": "2030-05-15",
-      "title": "A Clinical Study to Investigate the Efficacy and Safety of an Investigational Combination Therapy With BNT324 and BNT327 in Patients With Advanced Lung Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Lung Cancer · 714 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06892548",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06892548",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07186842",
       "ticker": "BNTX",
       "date": "2030-05-15",
@@ -2047,6 +2032,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07186842",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07186842",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06892548",
+      "ticker": "BNTX",
+      "date": "2030-05-15",
+      "title": "A Clinical Study to Investigate the Efficacy and Safety of an Investigational Combination Therapy With BNT324 and BNT327 in Patients With Advanced Lung Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Lung Cancer · 714 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06892548",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06892548",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 8,
   "phase3": 3,
   "phase2": 5,
-  "generatedDate": "2026-12-03",
+  "generatedDate": "2026-12-04",
   "metrics": {
     "activeTrials": 22,
     "phase3Count": 6,
@@ -20,22 +20,16 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 12
+    "daysToNextCatalyst": 11
   },
   "trialStats": {
     "completed": 12,
-    "terminated": 11,
+    "terminated": 12,
     "withdrawn": 6,
     "suspended": 0,
-    "ongoing": 8,
+    "ongoing": 7,
     "withResults": 20,
     "byPhase": {
-      "phase3": {
-        "completed": 3,
-        "terminated": 0,
-        "total": 6,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 3,
         "terminated": 2,
@@ -44,9 +38,15 @@
       },
       "phase2": {
         "completed": 6,
-        "terminated": 9,
+        "terminated": 10,
         "total": 25,
-        "completionRatePct": 40
+        "completionRatePct": 38
+      },
+      "phase3": {
+        "completed": 3,
+        "terminated": 0,
+        "total": 6,
+        "completionRatePct": null
       },
       "other": {
         "completed": 0,
@@ -55,8 +55,8 @@
         "completionRatePct": null
       }
     },
-    "concluded": 29,
-    "completionRatePct": 41,
+    "concluded": 30,
+    "completionRatePct": 40,
     "resultsPostedPct": 167
   },
   "events": [
@@ -593,7 +593,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Myelofibrosis · 112 participants · Status: Active Not Recruiting",
+      "summary": "Myelofibrosis · 24 participants · Status: Terminated",
       "result": null,
       "source": "ClinicalTrials.gov NCT04562870",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04562870",
@@ -672,6 +672,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526448516/d122780d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-KPTI-0001193125-26-487276",
+      "ticker": "KPTI",
+      "date": "2026-12-04",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 2.03, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526487276/d33471d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

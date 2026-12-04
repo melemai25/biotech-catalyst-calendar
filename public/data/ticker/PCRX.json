@@ -11,16 +11,16 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-03",
+  "generatedDate": "2026-12-04",
   "metrics": {
     "activeTrials": 32,
     "phase3Count": 10,
     "phase2Count": 7,
     "leadPhase": 4,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-04",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2026-12-08",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 4
   },
   "trialStats": {
     "completed": 74,
@@ -30,6 +30,12 @@
     "ongoing": 6,
     "withResults": 67,
     "byPhase": {
+      "other": {
+        "completed": 28,
+        "terminated": 9,
+        "total": 41,
+        "completionRatePct": 76
+      },
       "phase2": {
         "completed": 17,
         "terminated": 5,
@@ -47,12 +53,6 @@
         "terminated": 2,
         "total": 23,
         "completionRatePct": 90
-      },
-      "other": {
-        "completed": 28,
-        "terminated": 9,
-        "total": 41,
-        "completionRatePct": 76
       }
     },
     "concluded": 96,
@@ -763,7 +763,7 @@
       "source": "ClinicalTrials.gov NCT06269705",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06269705",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-PCRX-next-earnings",
