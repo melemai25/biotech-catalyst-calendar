@@ -11,7 +11,7 @@
   "activeTrials": 10,
   "phase3": 1,
   "phase2": 9,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-06-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 193
+    "daysToNextCatalyst": 192
   },
   "trialStats": {
     "completed": 9,
@@ -226,36 +226,6 @@
       "source": "ClinicalTrials.gov NCT04625270",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04625270",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-VSTM-0001104659-25-055322",
-      "ticker": "VSTM",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465925055322/tm2516844d2_8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-VSTM-0001104659-25-055286",
-      "ticker": "VSTM",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1526119/000110465925055286/tm2516844d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

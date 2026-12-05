@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-01-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 33
   },
   "trialStats": {
     "completed": 8,
@@ -181,36 +181,6 @@
       "source": "ClinicalTrials.gov NCT06673667",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06673667",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KYMR-0001193125-25-132838",
-      "ticker": "KYMR",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525132838/d943327d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KYMR-0001193125-25-132760",
-      "ticker": "KYMR",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525132760/d57872d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

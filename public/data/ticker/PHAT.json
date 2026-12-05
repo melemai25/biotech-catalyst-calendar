@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 33
+    "daysToNextCatalyst": 32
   },
   "trialStats": {
     "completed": 11,
@@ -562,6 +562,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-30",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-PHAT-0001193125-26-488369",
+      "ticker": "PHAT",
+      "date": "2026-12-04",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526488369/d175603d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -80,7 +80,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 11
+    "daysToNextCatalyst": 10
   },
   "trialStats": {
     "completed": 17,
@@ -307,21 +307,6 @@
       "source": "ClinicalTrials.gov NCT04023396",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04023396",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ABVX-0001956827-25-000021",
-      "ticker": "ABVX",
-      "date": "2025-06-02",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1956827/000195682725000021/abvx-20250331.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

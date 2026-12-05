@@ -11,7 +11,7 @@
   "activeTrials": 135,
   "phase3": 72,
   "phase2": 63,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "GBP",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 13,
     "nextCatalystDate": "2026-12-25",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 21
+    "daysToNextCatalyst": 20
   },
   "trialStats": {
     "completed": 393,
@@ -997,66 +997,6 @@
       "source": "ClinicalTrials.gov NCT04398745",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04398745",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006424",
-      "ticker": "GSK",
-      "date": "2025-06-02",
-      "title": "6-K filed: Corporate announcement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Corporate announcement. DIRECTOR/PDMR SHAREHOLDING.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006424/a0607l.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006422",
-      "ticker": "GSK",
-      "date": "2025-06-02",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TOTAL VOTING RIGHTS.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006422/a0706l.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006373",
-      "ticker": "GSK",
-      "date": "2025-06-02",
-      "title": "6-K filed: Clinical or regulatory announcement",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Clinical or regulatory announcement. LINERIXIBAT FILE ACCEPTED FOR REVIEW BY US FDA.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006373/a8978k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006370",
-      "ticker": "GSK",
-      "date": "2025-06-02",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TRANSACTION IN OWN SHARES.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006370/a8872k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

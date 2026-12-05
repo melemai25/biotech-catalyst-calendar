@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 239
+    "daysToNextCatalyst": 238
   },
   "trialStats": {
     "completed": 0,
@@ -102,21 +102,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-MAIA-0001641172-25-013176",
-      "ticker": "MAIA",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1878313/000164117225013176/form8-k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-MAIA-0001641172-25-013803",
       "ticker": "MAIA",

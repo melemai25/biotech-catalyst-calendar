@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 2,
   "phase2": 1,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-10",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 68
+    "daysToNextCatalyst": 67
   },
   "trialStats": {
     "completed": 14,
@@ -197,36 +197,6 @@
       "source": "ClinicalTrials.gov NCT05964335",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05964335",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-TRVI-0001193125-25-133273",
-      "ticker": "TRVI",
-      "date": "2025-06-02",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1563880/000119312525133273/d911843d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-TRVI-0001193125-25-132890",
-      "ticker": "TRVI",
-      "date": "2025-06-02",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1563880/000119312525132890/d949267d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

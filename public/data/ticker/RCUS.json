@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 11
+    "daysToNextCatalyst": 10
   },
   "trialStats": {
     "completed": 26,
@@ -331,21 +331,6 @@
       "source": "ClinicalTrials.gov NCT03628677",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03628677",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RCUS-0001724521-25-000066",
-      "ticker": "RCUS",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452125000066/rcus-20250601.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

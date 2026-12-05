@@ -11,7 +11,7 @@
   "activeTrials": 318,
   "phase3": 191,
   "phase2": 127,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -92,7 +92,7 @@
     "upcomingCount": 36,
     "nextCatalystDate": "2026-12-23",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 19
+    "daysToNextCatalyst": 18
   },
   "trialStats": {
     "completed": 336,
@@ -1255,36 +1255,6 @@
       "source": "ClinicalTrials.gov NCT06715670",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06715670",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AZN-0001654954-25-006418",
-      "ticker": "AZN",
-      "date": "2025-06-02",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. BLOCK LISTING INTERIM REVIEW.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/901832/000165495425006418/a9992k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AZN-0001654954-25-006414",
-      "ticker": "AZN",
-      "date": "2025-06-02",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TOTAL VOTING RIGHTS.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/901832/000165495425006414/a9988k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

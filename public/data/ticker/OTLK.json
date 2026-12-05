@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -80,7 +80,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2026-12-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 8
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 4,
@@ -160,21 +160,6 @@
       "source": "ClinicalTrials.gov NCT06190093",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06190093",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-OTLK-0001104659-25-055521",
-      "ticker": "OTLK",
-      "date": "2025-06-02",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1649989/000110465925055521/tm2516951d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

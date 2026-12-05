@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 2,
   "phase2": 1,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 70
+    "daysToNextCatalyst": 69
   },
   "trialStats": {
     "completed": 7,
@@ -167,21 +167,6 @@
       "source": "ClinicalTrials.gov NCT04404192",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04404192",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-VTGN-0001411685-25-000028",
-      "ticker": "VTGN",
-      "date": "2025-06-02",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1411685/000141168525000028/vtgn-20250602.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

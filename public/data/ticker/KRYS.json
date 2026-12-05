@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 1,
   "phase2": 4,
-  "generatedDate": "2026-12-04",
+  "generatedDate": "2026-12-05",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 11
+    "daysToNextCatalyst": 10
   },
   "trialStats": {
     "completed": 3,
@@ -158,21 +158,6 @@
       "source": "ClinicalTrials.gov NCT04540900",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04540900",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KRYS-0001711279-25-000055",
-      "ticker": "KRYS",
-      "date": "2025-06-02",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1711279/000171127925000055/krys-20250602.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
