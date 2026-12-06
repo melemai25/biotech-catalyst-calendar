@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 7,
   "phase2": 8,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 16,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 10
+    "daysToNextCatalyst": 9
   },
   "trialStats": {
     "completed": 10,
@@ -353,21 +353,6 @@
       "source": "ClinicalTrials.gov NCT04001777",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04001777",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AAPG-0001213900-25-050238",
-      "ticker": "AAPG",
-      "date": "2025-06-03",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390025050238/ea0244344-6k_ascentage.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

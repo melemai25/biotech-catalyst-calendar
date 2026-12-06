@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 5,
@@ -203,21 +203,6 @@
       "source": "ClinicalTrials.gov NCT03719690",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03719690",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KURA-0001193125-25-133717",
-      "ticker": "KURA",
-      "date": "2025-06-03",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1422143/000119312525133717/d917067d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

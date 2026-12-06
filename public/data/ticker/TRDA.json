@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 40
+    "daysToNextCatalyst": 39
   },
   "trialStats": {
     "completed": 0,
@@ -88,21 +88,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-TRDA-0001689375-25-000027",
-      "ticker": "TRDA",
-      "date": "2025-06-03",
-      "title": "8-K filed: Leadership change, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 7.01, 9.01. Leadership change; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689375/000168937525000027/trda-20250530.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-TRDA-0001689375-25-000041",
       "ticker": "TRDA",

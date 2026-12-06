@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 10
+    "daysToNextCatalyst": 9
   },
   "trialStats": {
     "completed": 6,
@@ -176,21 +176,6 @@
       "source": "ClinicalTrials.gov NCT06391593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06391593",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ANRO-0001999480-25-000048",
-      "ticker": "ANRO",
-      "date": "2025-06-03",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000048/alto-20250531.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

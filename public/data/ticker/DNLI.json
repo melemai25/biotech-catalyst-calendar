@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 1,
   "phase2": 4,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 10,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 10
+    "daysToNextCatalyst": 9
   },
   "trialStats": {
     "completed": 10,
@@ -233,21 +233,6 @@
       "source": "ClinicalTrials.gov NCT06281158",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06281158",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-DNLI-0001714899-25-000128",
-      "ticker": "DNLI",
-      "date": "2025-06-03",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 5.07, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1714899/000171489925000128/dnli-20250603.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

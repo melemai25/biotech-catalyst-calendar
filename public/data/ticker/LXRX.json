@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-05",
+  "generatedDate": "2026-12-06",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 55,
@@ -392,21 +392,6 @@
       "source": "ClinicalTrials.gov NCT06203002",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06203002",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LXRX-0001062822-25-000033",
-      "ticker": "LXRX",
-      "date": "2025-06-03",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 5.07, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-03",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1062822/000106282225000033/lxrx-20250602.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
