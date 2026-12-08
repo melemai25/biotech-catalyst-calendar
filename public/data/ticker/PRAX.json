@@ -641,21 +641,6 @@
       "status": "past"
     },
     {
-      "id": "ct-PRAX-NCT07019922",
-      "ticker": "PRAX",
-      "date": "2026-12-15",
-      "title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Epileptic Encephalopathy, SCN2A Encephalopathy · 40 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07019922",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07019922",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-PRAX-NCT07010471",
       "ticker": "PRAX",
       "date": "2026-12-15",
@@ -667,6 +652,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07010471",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07010471",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-PRAX-NCT07019922",
+      "ticker": "PRAX",
+      "date": "2026-12-15",
+      "title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Epileptic Encephalopathy, SCN2A Encephalopathy · 40 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07019922",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07019922",
       "origin": "registry",
       "status": "upcoming"
     },

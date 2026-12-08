@@ -82,17 +82,17 @@
         "total": 23,
         "completionRatePct": 88
       },
-      "phase3": {
-        "completed": 20,
-        "terminated": 2,
-        "total": 32,
-        "completionRatePct": 91
-      },
       "other": {
         "completed": 3,
         "terminated": 0,
         "total": 8,
         "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 20,
+        "terminated": 2,
+        "total": 32,
+        "completionRatePct": 91
       }
     },
     "concluded": 61,
@@ -866,6 +866,21 @@
       "status": "past"
     },
     {
+      "id": "ct-VNDA-NCT07446439",
+      "ticker": "VNDA",
+      "date": "2026-09-15",
+      "title": "A Study to Evaluate Tradipitant on Treating Nausea and Vomiting Induced by GLP-1R Agonist Use",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Nausea and Vomiting, Obesity · 376 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07446439",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07446439",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-VNDA-NCT07179055",
       "ticker": "VNDA",
       "date": "2026-09-15",
@@ -892,21 +907,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07065773",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07065773",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-VNDA-NCT07446439",
-      "ticker": "VNDA",
-      "date": "2026-09-15",
-      "title": "A Study to Evaluate Tradipitant on Treating Nausea and Vomiting Induced by GLP-1R Agonist Use",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Nausea and Vomiting, Obesity · 376 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07446439",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07446439",
       "origin": "registry",
       "status": "past"
     },
@@ -1001,21 +1001,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-VNDA-NCT06953869",
-      "ticker": "VNDA",
-      "date": "2027-11-15",
-      "title": "Evaluating the Effects of Tasimelteon vs. Placebo in Treating Pediatric Insomnia",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Insomnia Disorder · 420 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06953869",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06953869",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-VNDA-NCT06961968",
       "ticker": "VNDA",
       "date": "2027-11-15",
@@ -1027,6 +1012,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06961968",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06961968",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-VNDA-NCT06953869",
+      "ticker": "VNDA",
+      "date": "2027-11-15",
+      "title": "Evaluating the Effects of Tasimelteon vs. Placebo in Treating Pediatric Insomnia",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Insomnia Disorder · 420 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06953869",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06953869",
       "origin": "registry",
       "status": "upcoming"
     },

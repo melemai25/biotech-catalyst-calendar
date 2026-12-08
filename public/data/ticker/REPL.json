@@ -70,6 +70,18 @@
     "ongoing": 10,
     "withResults": 0,
     "byPhase": {
+      "phase2": {
+        "completed": 0,
+        "terminated": 1,
+        "total": 6,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "other": {
         "completed": 0,
         "terminated": 0,
@@ -80,18 +92,6 @@
         "completed": 0,
         "terminated": 0,
         "total": 2,
-        "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
-      "phase2": {
-        "completed": 0,
-        "terminated": 1,
-        "total": 6,
         "completionRatePct": null
       }
     },

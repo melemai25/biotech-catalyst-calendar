@@ -102,7 +102,7 @@
     "ongoing": 7,
     "withResults": 0,
     "byPhase": {
-      "other": {
+      "phase1": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
@@ -114,7 +114,7 @@
         "total": 3,
         "completionRatePct": null
       },
-      "phase1": {
+      "other": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
@@ -1327,21 +1327,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RADX-NCT06305962",
-      "ticker": "RADX",
-      "date": "2027-12-15",
-      "title": "177Lu-anti-PD-L1 sdAb in Metastatic Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "EARLY_Phase 1",
-      "estimated": false,
-      "summary": "PDL1 Gene Mutation, Non Small Cell Lung Cancer, Small Cell Lung Cancer ( SCLC ) · 30 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06305962",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06305962",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RADX-NCT07189871",
       "ticker": "RADX",
       "date": "2027-12-15",
@@ -1368,6 +1353,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06824155",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06824155",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RADX-NCT06305962",
+      "ticker": "RADX",
+      "date": "2027-12-15",
+      "title": "177Lu-anti-PD-L1 sdAb in Metastatic Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "EARLY_Phase 1",
+      "estimated": false,
+      "summary": "PDL1 Gene Mutation, Non Small Cell Lung Cancer, Small Cell Lung Cancer ( SCLC ) · 30 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06305962",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06305962",
       "origin": "registry",
       "status": "upcoming"
     },

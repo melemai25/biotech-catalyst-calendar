@@ -96,16 +96,16 @@
         "total": 6,
         "completionRatePct": 75
       },
-      "phase1": {
-        "completed": 4,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": 100
-      },
       "phase2": {
         "completed": 10,
         "terminated": 0,
         "total": 12,
+        "completionRatePct": 100
+      },
+      "phase1": {
+        "completed": 4,
+        "terminated": 0,
+        "total": 5,
         "completionRatePct": 100
       }
     },
@@ -325,21 +325,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ABVX-NCT05507216",
-      "ticker": "ABVX",
-      "date": "2025-06-24",
-      "title": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Ulcerative Colitis · 636 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT05507216",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05507216",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ABVX-NCT05507203",
       "ticker": "ABVX",
       "date": "2025-06-24",
@@ -351,6 +336,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05507203",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05507203",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ABVX-NCT05507216",
+      "ticker": "ABVX",
+      "date": "2025-06-24",
+      "title": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Ulcerative Colitis · 636 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT05507216",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05507216",
       "origin": "registry",
       "status": "past"
     },

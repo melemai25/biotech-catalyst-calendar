@@ -76,11 +76,11 @@
         "total": 5,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 17,
-        "terminated": 4,
-        "total": 22,
-        "completionRatePct": 81
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       },
       "phase2": {
         "completed": 9,
@@ -88,11 +88,11 @@
         "total": 16,
         "completionRatePct": 64
       },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
+      "phase1": {
+        "completed": 17,
+        "terminated": 4,
+        "total": 22,
+        "completionRatePct": 81
       }
     },
     "concluded": 36,

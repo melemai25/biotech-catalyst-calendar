@@ -57,7 +57,7 @@
     "phase3Count": 12,
     "phase2Count": 7,
     "leadPhase": 3,
-    "upcomingCount": 4,
+    "upcomingCount": 5,
     "nextCatalystDate": "2027-02-02",
     "nextCatalystType": "Earnings",
     "daysToNextCatalyst": 56
@@ -650,21 +650,6 @@
       "status": "past"
     },
     {
-      "id": "ct-CYTK-NCT06793371",
-      "ticker": "CYTK",
-      "date": "2026-09-15",
-      "title": "AMBER-HFpEF: Assessment of CK-4021586 in a Multi-Center, Blinded Evaluation of Safety and Tolerability Results in HFpEF",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF) · 60 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06793371",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06793371",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "edgar-CYTK-0001193125-26-447198",
       "ticker": "CYTK",
       "date": "2026-11-04",
@@ -676,6 +661,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-04",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526447198/cytk-20261104.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CYTK-0001193125-26-490196",
+      "ticker": "CYTK",
+      "date": "2026-12-08",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-08",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/d130110d8k.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -706,6 +706,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06736574",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06736574",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-CYTK-NCT06793371",
+      "ticker": "CYTK",
+      "date": "2027-12-15",
+      "title": "AMBER-HFpEF: Assessment of CK-4021586 in a Multi-Center, Blinded Evaluation of Safety and Tolerability Results in HFpEF",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Symptomatic Heart Failure With Preserved Ejection Fraction (HFpEF) · 60 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06793371",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06793371",
       "origin": "registry",
       "status": "upcoming"
     },

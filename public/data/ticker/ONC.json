@@ -63,29 +63,29 @@
     "daysToNextCatalyst": 23
   },
   "trialStats": {
-    "completed": 5,
+    "completed": 6,
     "terminated": 5,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 59,
+    "ongoing": 58,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 14,
-        "completionRatePct": null
-      },
       "phase1": {
-        "completed": 4,
+        "completed": 5,
         "terminated": 5,
         "total": 38,
-        "completionRatePct": 44
+        "completionRatePct": 50
       },
       "phase3": {
         "completed": 1,
         "terminated": 0,
         "total": 16,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 14,
         "completionRatePct": null
       },
       "other": {
@@ -95,9 +95,9 @@
         "completionRatePct": null
       }
     },
-    "concluded": 10,
-    "completionRatePct": 50,
-    "resultsPostedPct": 20
+    "concluded": 11,
+    "completionRatePct": 55,
+    "resultsPostedPct": 17
   },
   "events": [
     {
@@ -521,21 +521,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT06637501",
-      "ticker": "ONC",
-      "date": "2026-11-15",
-      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06637501",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ONC-NCT04973605",
       "ticker": "ONC",
       "date": "2026-11-15",
@@ -547,6 +532,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04973605",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04973605",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ONC-NCT06637501",
+      "ticker": "ONC",
+      "date": "2026-11-15",
+      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06637501",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
       "origin": "registry",
       "status": "past"
     },
@@ -568,32 +568,17 @@
     {
       "id": "ct-ONC-NCT07005713",
       "ticker": "ONC",
-      "date": "2026-11-30",
+      "date": "2026-11-23",
       "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple-Ascending Doses of Tacabrutideg (BGB-16673) in Adults With Chronic Spontaneous Urticaria and in Healthy Participants",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Chronic Spontaneous Urticaria · 58 participants · Status: Recruiting",
+      "summary": "Chronic Spontaneous Urticaria · 58 participants · Status: Completed",
       "result": null,
       "source": "ClinicalTrials.gov NCT07005713",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07005713",
       "origin": "registry",
       "status": "past"
-    },
-    {
-      "id": "ct-ONC-NCT06625593",
-      "ticker": "ONC",
-      "date": "2026-12-31",
-      "title": "A First-in-Human (FIH) Study of BG-C137, an Anti-Fibroblast Growth Factor Receptor 2b (FGFR2b) Antibody Drug Conjugate, in Participants With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 168 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06625593",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
-      "origin": "registry",
-      "status": "upcoming"
     },
     {
       "id": "ct-ONC-NCT04170283",
@@ -607,6 +592,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04170283",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06625593",
+      "ticker": "ONC",
+      "date": "2026-12-31",
+      "title": "A First-in-Human (FIH) Study of BG-C137, an Anti-Fibroblast Growth Factor Receptor 2b (FGFR2b) Antibody Drug Conjugate, in Participants With Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 168 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06625593",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -956,6 +956,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-ONC-NCT04771130",
+      "ticker": "ONC",
+      "date": "2028-08-31",
+      "title": "A Study of BGB-11417 in Participants With Myeloid Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Acute Myeloid Leukemia, Myelodysplastic Syndromes, Myelodysplastic/Myeloproliferative Neoplasm · 260 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04771130",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04771130",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-ONC-NCT06589596",
       "ticker": "ONC",
       "date": "2028-08-31",
@@ -986,32 +1001,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT04771130",
-      "ticker": "ONC",
-      "date": "2028-08-31",
-      "title": "A Study of BGB-11417 in Participants With Myeloid Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Acute Myeloid Leukemia, Myelodysplastic Syndromes, Myelodysplastic/Myeloproliferative Neoplasm · 260 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04771130",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04771130",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-ONC-NCT06598800",
+      "id": "ct-ONC-NCT07619287",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
+      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
+      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06598800",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
+      "source": "ClinicalTrials.gov NCT07619287",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1031,17 +1031,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07619287",
+      "id": "ct-ONC-NCT06598800",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
+      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
+      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07619287",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
+      "source": "ClinicalTrials.gov NCT06598800",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1106,21 +1106,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07492641",
-      "ticker": "ONC",
-      "date": "2029-04-15",
-      "title": "BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Treatment for Advanced or Metastatic Disease",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "HR+/HER2- Breast Cancer · 1,056 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07492641",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07492641",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07414836",
       "ticker": "ONC",
       "date": "2029-04-30",
@@ -1132,6 +1117,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07414836",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07414836",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT07492641",
+      "ticker": "ONC",
+      "date": "2029-06-15",
+      "title": "BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advanced or Metastatic HR+/HER2- Breast Cancer Who Have Not Received Prior Treatment for Advanced or Metastatic Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "HR+/HER2- Breast Cancer · 1,200 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07492641",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07492641",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1151,21 +1151,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06943872",
-      "ticker": "ONC",
-      "date": "2029-09-30",
-      "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 630 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06943872",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06943872",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07222267",
       "ticker": "ONC",
       "date": "2029-09-30",
@@ -1177,6 +1162,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07222267",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07222267",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06943872",
+      "ticker": "ONC",
+      "date": "2029-09-30",
+      "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 630 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06943872",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06943872",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1226,21 +1226,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06697184",
-      "ticker": "ONC",
-      "date": "2029-11-30",
-      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06697184",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06970743",
       "ticker": "ONC",
       "date": "2029-11-30",
@@ -1252,6 +1237,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06970743",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06970743",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06697184",
+      "ticker": "ONC",
+      "date": "2029-11-30",
+      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06697184",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
       "origin": "registry",
       "status": "upcoming"
     },

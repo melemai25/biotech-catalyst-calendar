@@ -58,13 +58,13 @@
         "date": "2026-11-23",
         "form": "424B2",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016d4_ex-filingfees.htm"
       },
       {
         "date": "2026-11-23",
         "form": "424B2",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926131066/tm2630016-5_424b2.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926131066/tm2630016d5_ex-filingfees.htm"
       },
       {
         "date": "2026-11-20",
@@ -85,51 +85,51 @@
         "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465926129899/tm2630016-2_424b5.htm"
       }
     ],
-    "activeTrials": 14,
-    "phase3Count": 6,
+    "activeTrials": 12,
+    "phase3Count": 7,
     "phase2Count": 1,
     "leadPhase": 4,
-    "upcomingCount": 3,
+    "upcomingCount": 2,
     "nextCatalystDate": "2027-01-27",
     "nextCatalystType": "Earnings",
     "daysToNextCatalyst": 50
   },
   "trialStats": {
-    "completed": 284,
-    "terminated": 45,
+    "completed": 273,
+    "terminated": 37,
     "withdrawn": 12,
     "suspended": 2,
-    "ongoing": 47,
-    "withResults": 211,
+    "ongoing": 53,
+    "withResults": 194,
     "byPhase": {
       "other": {
-        "completed": 234,
-        "terminated": 35,
-        "total": 325,
-        "completionRatePct": 87
+        "completed": 223,
+        "terminated": 30,
+        "total": 315,
+        "completionRatePct": 88
+      },
+      "phase3": {
+        "completed": 36,
+        "terminated": 3,
+        "total": 42,
+        "completionRatePct": 92
+      },
+      "phase2": {
+        "completed": 10,
+        "terminated": 3,
+        "total": 14,
+        "completionRatePct": 77
       },
       "phase1": {
         "completed": 4,
-        "terminated": 2,
-        "total": 8,
-        "completionRatePct": 67
-      },
-      "phase2": {
-        "completed": 9,
-        "terminated": 4,
-        "total": 14,
-        "completionRatePct": 69
-      },
-      "phase3": {
-        "completed": 37,
-        "terminated": 4,
-        "total": 43,
-        "completionRatePct": 90
+        "terminated": 1,
+        "total": 6,
+        "completionRatePct": 80
       }
     },
-    "concluded": 341,
-    "completionRatePct": 83,
-    "resultsPostedPct": 74
+    "concluded": 322,
+    "completionRatePct": 85,
+    "resultsPostedPct": 71
   },
   "events": [
     {
@@ -159,36 +159,6 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02460991",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02460991",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BSX-NCT02159521",
-      "ticker": "BSX",
-      "date": "2017-11-30",
-      "title": "Treatment of Chronic Deep Vein Thrombosis (DVT) and Post-Thrombotic Syndrome (PTS) With the EkoSonic® Endovascular System",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "Deep Vein Thrombosis, Post-thrombotic Syndrome · 81 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02159521",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02159521",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BSX-NCT02396758",
-      "ticker": "BSX",
-      "date": "2019-04-30",
-      "title": "Optimum Duration of Acoustic Pulse Thrombolysis Procedure in Acute Pulmonary Embolism",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "Pulmonary Embolism and Thrombosis · 131 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02396758",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02396758",
       "origin": "registry",
       "status": "past"
     },
@@ -249,6 +219,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT03350542",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03350542",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BSX-NCT04647253",
+      "ticker": "BSX",
+      "date": "2023-10-02",
+      "title": "A Clinical Trial to Assess the Agent Paclitaxel Coated PTCA Balloon Catheter for the Treatment of Subjects With In-Stent Restenosis (ISR)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "In-Stent Restenosis · 600 participants · Status: Active Not Recruiting",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT04647253",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04647253",
       "origin": "registry",
       "status": "past"
     },
@@ -685,21 +670,6 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885725&type=8-K",
       "origin": "edgar",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-BSX-NCT05303467",
-      "ticker": "BSX",
-      "date": "2027-01-31",
-      "title": "A Feasibility Study to Evaluate the Safety of the TheraSphere Glioblastoma (GBM) Device in Patients With Recurrent GBM",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Glioblastoma Multiforme, Recurrent Glioblastoma · 36 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05303467",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05303467",
-      "origin": "registry",
       "status": "upcoming"
     },
     {

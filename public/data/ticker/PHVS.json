@@ -58,7 +58,7 @@
         "date": "2026-05-08",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526214985/d36127d424b5.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526214985/d36127dexfilingfees.htm"
       }
     ],
     "activeTrials": 7,
@@ -78,16 +78,16 @@
     "ongoing": 4,
     "withResults": 2,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 1,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 2,
         "terminated": 0,
         "total": 5,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 1,
+        "terminated": 1,
+        "total": 2,
         "completionRatePct": null
       },
       "other": {

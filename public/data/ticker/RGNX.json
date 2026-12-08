@@ -76,16 +76,16 @@
         "total": 4,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 11,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 11,
         "completionRatePct": null
       }
     },
@@ -367,7 +367,7 @@
     {
       "id": "ct-RGNX-NCT05693142",
       "ticker": "RGNX",
-      "date": "2026-09-15",
+      "date": "2026-09-21",
       "title": "AFFINITY DUCHENNE: RGX-202 Gene Therapy in Participants With Duchenne Muscular Dystrophy (DMD)",
       "type": "Trial Milestone",
       "phase": "Phase 2/Phase 3",

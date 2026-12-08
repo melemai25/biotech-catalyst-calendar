@@ -70,6 +70,12 @@
     "ongoing": 3,
     "withResults": 2,
     "byPhase": {
+      "phase1": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
@@ -80,12 +86,6 @@
         "completed": 2,
         "terminated": 0,
         "total": 3,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 2,
         "completionRatePct": null
       }
     },
@@ -177,10 +177,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2025-08-07",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000155837025010635/tmb-20250630x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000155837025010635/tmb-20250630xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -222,10 +222,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2025-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465925107349/prqr-20250930x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465925107349/prqr-20250930xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -372,10 +372,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2026-05-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926058981/prqr-20260331x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926058981/prqr-20260331xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -447,10 +447,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2026-08-13",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926095425/prqr-20260630x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926095425/prqr-20260630xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -552,10 +552,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2026-11-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-20260930x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-20260930xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },

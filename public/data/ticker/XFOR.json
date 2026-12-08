@@ -78,6 +78,12 @@
     "ongoing": 2,
     "withResults": 3,
     "byPhase": {
+      "phase3": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "other": {
         "completed": 0,
         "terminated": 0,
@@ -95,12 +101,6 @@
         "terminated": 1,
         "total": 5,
         "completionRatePct": 75
-      },
-      "phase3": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
       }
     },
     "concluded": 11,
@@ -450,6 +450,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-10-29",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000084/xfor-20261029.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-XFOR-0001501697-26-000094",
+      "ticker": "XFOR",
+      "date": "2026-12-08",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-08",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000094/xfor-20261202.htm",
       "origin": "edgar",
       "status": "past"
     },

@@ -57,29 +57,29 @@
     "phase3Count": 0,
     "phase2Count": 4,
     "leadPhase": 2,
-    "upcomingCount": 5,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 7
+    "upcomingCount": 4,
+    "nextCatalystDate": "2027-02-17",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 71
   },
   "trialStats": {
-    "completed": 1,
+    "completed": 2,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 7,
+    "ongoing": 6,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 4,
         "completionRatePct": null
       },
       "phase1": {
@@ -89,7 +89,7 @@
         "completionRatePct": null
       }
     },
-    "concluded": 1,
+    "concluded": 2,
     "completionRatePct": null,
     "resultsPostedPct": null
   },
@@ -320,6 +320,21 @@
       "status": "past"
     },
     {
+      "id": "ct-LXEO-NCT06109181",
+      "ticker": "LXEO",
+      "date": "2026-10-19",
+      "title": "Gene Therapy for ACM Due to a PKP2 Pathogenic Variant",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Arrhythmogenic Cardiomyopathy, PKP2-ACM, PKP2-ARVC · 10 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06109181",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06109181",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-LXEO-0001193125-26-462015",
       "ticker": "LXEO",
       "date": "2026-11-16",
@@ -333,21 +348,6 @@
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1907108/000119312526462015/lxeo-20261116.htm",
       "origin": "edgar",
       "status": "past"
-    },
-    {
-      "id": "ct-LXEO-NCT06109181",
-      "ticker": "LXEO",
-      "date": "2026-12-15",
-      "title": "Gene Therapy for ACM Due to a PKP2 Pathogenic Variant",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Arrhythmogenic Cardiomyopathy, PKP2-ACM, PKP2-ARVC · 10 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06109181",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06109181",
-      "origin": "registry",
-      "status": "upcoming"
     },
     {
       "id": "edgar-LXEO-next-earnings",
