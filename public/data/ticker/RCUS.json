@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 26,
@@ -82,7 +82,7 @@
     "withdrawn": 0,
     "suspended": 0,
     "ongoing": 7,
-    "withResults": 0,
+    "withResults": 1,
     "byPhase": {
       "phase1": {
         "completed": 20,
@@ -105,7 +105,7 @@
     },
     "concluded": 26,
     "completionRatePct": 100,
-    "resultsPostedPct": 0
+    "resultsPostedPct": 4
   },
   "events": [
     {
@@ -397,12 +397,12 @@
       "id": "ct-RCUS-NCT04660812",
       "ticker": "RCUS",
       "date": "2025-09-05",
-      "title": "An Open Label Study Evaluating the Efficacy and Safety of Etrumadenant (AB928) Based Treatment Combinations in Participants With Metastatic Colorectal Cancer.",
+      "title": "An Open Label Study Evaluating the Efficacy and Safety of Etrumadenant (AB928) Based Treatment Combinations in Participants With Metastatic Colorectal Cancer",
       "type": "Trial Milestone",
       "phase": "Phase 1/Phase 2",
       "estimated": false,
-      "summary": "Metastatic Colorectal Cancer · 227 participants · Status: Completed",
-      "result": null,
+      "summary": "Metastatic Colorectal Cancer · 229 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04660812",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04660812",
       "origin": "registry",

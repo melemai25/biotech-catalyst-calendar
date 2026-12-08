@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 36
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 1,
@@ -122,21 +122,6 @@
       "source": "ClinicalTrials.gov NCT06531395",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06531395",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KNSA-0001104659-25-056665",
-      "ticker": "KNSA",
-      "date": "2025-06-05",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-05",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730430/000110465925056665/tm2517185d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

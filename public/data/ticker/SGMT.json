@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 40
+    "daysToNextCatalyst": 38
   },
   "trialStats": {
     "completed": 6,
@@ -78,6 +78,12 @@
     "ongoing": 2,
     "withResults": 2,
     "byPhase": {
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
@@ -89,12 +95,6 @@
         "terminated": 0,
         "total": 5,
         "completionRatePct": 100
-      },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
       }
     },
     "concluded": 8,
@@ -175,21 +175,6 @@
       "source": "ClinicalTrials.gov NCT05835180",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05835180",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SGMT-0001104659-25-056160",
-      "ticker": "SGMT",
-      "date": "2025-06-04",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1400118/000110465925056160/tm2517101d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 1,
     "phase2Count": 7,
     "leadPhase": 3,
-    "upcomingCount": 8,
+    "upcomingCount": 7,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 40
+    "daysToNextCatalyst": 38
   },
   "trialStats": {
     "completed": 5,
@@ -70,28 +70,28 @@
     "ongoing": 9,
     "withResults": 5,
     "byPhase": {
-      "phase2": {
-        "completed": 5,
-        "terminated": 1,
-        "total": 7,
-        "completionRatePct": 83
-      },
       "phase1": {
         "completed": 0,
         "terminated": 2,
         "total": 8,
         "completionRatePct": null
       },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
+      "phase2": {
+        "completed": 5,
+        "terminated": 1,
+        "total": 7,
+        "completionRatePct": 83
       },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -176,21 +176,6 @@
       "status": "past"
     },
     {
-      "id": "ct-KURA-NCT04865159",
-      "ticker": "KURA",
-      "date": "2023-05-02",
-      "title": "Cardiovascular Safety Study of Tipifarnib in Patients With Advanced Solid Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 6 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04865159",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04865159",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-KURA-NCT03719690",
       "ticker": "KURA",
       "date": "2023-05-02",
@@ -202,6 +187,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT03719690",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03719690",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-KURA-NCT04865159",
+      "ticker": "KURA",
+      "date": "2023-05-02",
+      "title": "Cardiovascular Safety Study of Tipifarnib in Patients With Advanced Solid Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 6 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04865159",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04865159",
       "origin": "registry",
       "status": "past"
     },
@@ -476,6 +476,21 @@
       "status": "past"
     },
     {
+      "id": "ct-KURA-NCT04067336",
+      "ticker": "KURA",
+      "date": "2026-10-14",
+      "title": "First in Human Study of Ziftomenib in Relapsed or Refractory Acute Myeloid Leukemia",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Malignant Neoplasm, Acute Myeloid Leukemia, Mixed Lineage Leukemia · 263 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04067336",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04067336",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-KURA-0001193125-26-455416",
       "ticker": "KURA",
       "date": "2026-11-10",
@@ -532,21 +547,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06001788",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06001788",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-KURA-NCT04067336",
-      "ticker": "KURA",
-      "date": "2028-10-16",
-      "title": "First in Human Study of Ziftomenib in Relapsed or Refractory Acute Myeloid Leukemia",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Malignant Neoplasm, Acute Myeloid Leukemia, Mixed Lineage Leukemia · 263 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04067336",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04067336",
       "origin": "registry",
       "status": "upcoming"
     },

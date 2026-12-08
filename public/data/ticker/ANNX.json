@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 62
+    "daysToNextCatalyst": 60
   },
   "trialStats": {
     "completed": 12,
@@ -76,17 +76,17 @@
         "total": 8,
         "completionRatePct": 88
       },
-      "phase2": {
-        "completed": 4,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": 100
-      },
       "phase3": {
         "completed": 1,
         "terminated": 0,
         "total": 4,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 4,
+        "terminated": 0,
+        "total": 4,
+        "completionRatePct": 100
       }
     },
     "concluded": 13,
@@ -537,7 +537,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Geographic Atrophy · 605 participants · Status: Not Yet Recruiting",
+      "summary": "Geographic Atrophy · 573 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07807969",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07807969",

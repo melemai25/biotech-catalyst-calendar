@@ -11,7 +11,7 @@
   "activeTrials": 12,
   "phase3": 7,
   "phase2": 5,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 15,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 25
+    "daysToNextCatalyst": 23
   },
   "trialStats": {
     "completed": 3,
@@ -84,10 +84,10 @@
         "total": 7,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 0,
+      "phase1": {
+        "completed": 1,
         "terminated": 0,
-        "total": 1,
+        "total": 5,
         "completionRatePct": null
       },
       "phase3": {
@@ -96,10 +96,10 @@
         "total": 7,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 1,
+      "other": {
+        "completed": 0,
         "terminated": 0,
-        "total": 5,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -424,6 +424,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-RVMD-0001193125-26-489708",
+      "ticker": "RVMD",
+      "date": "2026-12-07",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526489708/d124160d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-RVMD-NCT06040541",
       "ticker": "RVMD",
       "date": "2026-12-31",
@@ -514,21 +529,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RVMD-NCT07491445",
-      "ticker": "RVMD",
-      "date": "2028-04-15",
-      "title": "Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Pancreatic Cancer, Pancreatic Cancer Metastatic, PDAC · 900 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07491445",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RVMD-NCT07349537",
       "ticker": "RVMD",
       "date": "2028-04-15",
@@ -540,6 +540,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07349537",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07349537",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RVMD-NCT07491445",
+      "ticker": "RVMD",
+      "date": "2028-04-15",
+      "title": "Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Patients With Metastatic Pancreatic Adenocarcinoma",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Pancreatic Cancer, Pancreatic Cancer Metastatic, PDAC · 900 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07491445",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445",
       "origin": "registry",
       "status": "upcoming"
     },

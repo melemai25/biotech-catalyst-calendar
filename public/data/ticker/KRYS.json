@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 1,
   "phase2": 4,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 3,
@@ -82,16 +82,16 @@
         "total": 7,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 2,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 4,
         "completionRatePct": null
       }
     },
@@ -416,21 +416,6 @@
       "status": "past"
     },
     {
-      "id": "ct-KRYS-NCT05504837",
-      "ticker": "KRYS",
-      "date": "2026-12-15",
-      "title": "A Study Assessing KB407 for the Treatment of Cystic Fibrosis",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Cystic Fibrosis · 20 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05504837",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05504837",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-KRYS-NCT06999733",
       "ticker": "KRYS",
       "date": "2026-12-15",
@@ -457,6 +442,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07016750",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07016750",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-KRYS-NCT05504837",
+      "ticker": "KRYS",
+      "date": "2026-12-15",
+      "title": "A Study Assessing KB407 for the Treatment of Cystic Fibrosis",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Cystic Fibrosis · 20 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05504837",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05504837",
       "origin": "registry",
       "status": "upcoming"
     },

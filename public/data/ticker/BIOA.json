@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-05",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 61
+    "daysToNextCatalyst": 59
   },
   "trialStats": {
     "completed": 1,
@@ -70,16 +70,16 @@
     "ongoing": 2,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 0,
-        "terminated": 2,
-        "total": 6,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 1,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 2,
+        "total": 6,
         "completionRatePct": null
       }
     },
@@ -131,21 +131,6 @@
       "source": "ClinicalTrials.gov NCT06515418",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06515418",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BIOA-0000950170-25-081409",
-      "ticker": "BIOA",
-      "date": "2025-06-04",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000095017025081409/bioa-20250604.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

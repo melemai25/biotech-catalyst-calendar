@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 60
+    "daysToNextCatalyst": 58
   },
   "trialStats": {
     "completed": 15,
@@ -70,18 +70,6 @@
     "ongoing": 5,
     "withResults": 5,
     "byPhase": {
-      "phase3": {
-        "completed": 2,
-        "terminated": 1,
-        "total": 5,
-        "completionRatePct": null
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 7,
         "terminated": 6,
@@ -93,6 +81,18 @@
         "terminated": 2,
         "total": 9,
         "completionRatePct": 75
+      },
+      "phase3": {
+        "completed": 2,
+        "terminated": 1,
+        "total": 5,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       }
     },
     "concluded": 27,
@@ -278,21 +278,6 @@
       "source": "ClinicalTrials.gov NCT03894215",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03894215",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AGEN-0000950170-25-081674",
-      "ticker": "AGEN",
-      "date": "2025-06-04",
-      "title": "8-K filed: Material agreement, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1098972/000095017025081674/agen-20250603.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,14 +60,14 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-18",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 74
+    "daysToNextCatalyst": 72
   },
   "trialStats": {
-    "completed": 1,
+    "completed": 2,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 5,
+    "ongoing": 4,
     "withResults": 0,
     "byPhase": {
       "phase3": {
@@ -77,13 +77,13 @@
         "completionRatePct": null
       },
       "phase1": {
-        "completed": 1,
+        "completed": 2,
         "terminated": 0,
         "total": 4,
         "completionRatePct": null
       }
     },
-    "concluded": 1,
+    "concluded": 2,
     "completionRatePct": null,
     "resultsPostedPct": null
   },
@@ -134,6 +134,21 @@
       "status": "past"
     },
     {
+      "id": "ct-GENB-NCT06920693",
+      "ticker": "GENB",
+      "date": "2026-08-24",
+      "title": "Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GB-7624 in Healthy Adult Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Atopic Dermatitis (AD) · 40 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06920693",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06920693",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-GENB-0001193125-26-365556",
       "ticker": "GENB",
       "date": "2026-08-26",
@@ -146,21 +161,6 @@
       "source": "SEC EDGAR 8-K 2026-08-26",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526365556/ck0002100782-20260825.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-GENB-NCT06920693",
-      "ticker": "GENB",
-      "date": "2026-08-30",
-      "title": "Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GB-7624 in Healthy Adult Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Atopic Dermatitis (AD) · 40 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06920693",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06920693",
-      "origin": "registry",
       "status": "past"
     },
     {

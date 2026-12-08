@@ -11,7 +11,7 @@
   "activeTrials": 6,
   "phase3": 1,
   "phase2": 5,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 47,
@@ -78,6 +78,12 @@
     "ongoing": 11,
     "withResults": 37,
     "byPhase": {
+      "other": {
+        "completed": 7,
+        "terminated": 1,
+        "total": 13,
+        "completionRatePct": 88
+      },
       "phase3": {
         "completed": 14,
         "terminated": 3,
@@ -89,12 +95,6 @@
         "terminated": 1,
         "total": 22,
         "completionRatePct": 94
-      },
-      "other": {
-        "completed": 7,
-        "terminated": 1,
-        "total": 13,
-        "completionRatePct": 88
       },
       "phase1": {
         "completed": 10,
@@ -1054,21 +1054,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-SUPN-NCT07141329",
-      "ticker": "SUPN",
-      "date": "2027-12-31",
-      "title": "SPN-817 Open-Label Extension Study in Adults With Focal Onset Seizures",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Focal Onset Seizures · 100 participants · Status: Enrolling By Invitation",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07141329",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07141329",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-SUPN-NCT05518578",
       "ticker": "SUPN",
       "date": "2027-12-31",
@@ -1080,6 +1065,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05518578",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05518578",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-SUPN-NCT07141329",
+      "ticker": "SUPN",
+      "date": "2027-12-31",
+      "title": "SPN-817 Open-Label Extension Study in Adults With Focal Onset Seizures",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Focal Onset Seizures · 100 participants · Status: Enrolling By Invitation",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07141329",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07141329",
       "origin": "registry",
       "status": "upcoming"
     },

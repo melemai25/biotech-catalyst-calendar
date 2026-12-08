@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 7,
   "phase2": 8,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 16,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 10,
@@ -82,16 +82,16 @@
         "total": 22,
         "completionRatePct": 25
       },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 7,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -1496,6 +1496,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-AAPG-0001213900-26-127059",
+      "ticker": "AAPG",
+      "date": "2026-12-07",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026127059/ea0314648-6k_ascentage.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-AAPG-NCT05147467",
       "ticker": "AAPG",
       "date": "2026-12-15",
@@ -1601,21 +1616,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-AAPG-NCT03917043",
-      "ticker": "AAPG",
-      "date": "2027-12-15",
-      "title": "APG-2449 in Patients With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Cancer, Non Small Cell Lung Cancer, Esophageal Cancer · 165 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT03917043",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03917043",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-AAPG-NCT03594422",
       "ticker": "AAPG",
       "date": "2027-12-15",
@@ -1631,17 +1631,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-AAPG-NCT06051409",
+      "id": "ct-AAPG-NCT03917043",
       "ticker": "AAPG",
-      "date": "2027-12-31",
-      "title": "A Study of Olverembatinib in Patients With Newly Diagnosed Ph+ ALL (POLARIS-1)",
+      "date": "2027-12-15",
+      "title": "APG-2449 in Patients With Advanced Solid Tumors",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Ph+ ALL, Leukemia, Lymphoblastic, Acute, Philadelphia-Positive · 350 participants · Status: Recruiting",
+      "summary": "Advanced Solid Cancer, Non Small Cell Lung Cancer, Esophageal Cancer · 165 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06051409",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06051409",
+      "source": "ClinicalTrials.gov NCT03917043",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03917043",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1657,6 +1657,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05773586",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05773586",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AAPG-NCT06051409",
+      "ticker": "AAPG",
+      "date": "2027-12-31",
+      "title": "A Study of Olverembatinib in Patients With Newly Diagnosed Ph+ ALL (POLARIS-1)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Ph+ ALL, Leukemia, Lymphoblastic, Acute, Philadelphia-Positive · 350 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06051409",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06051409",
       "origin": "registry",
       "status": "upcoming"
     },

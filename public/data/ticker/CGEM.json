@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 7
   },
   "trialStats": {
     "completed": 0,
@@ -116,21 +116,6 @@
       "source": "ClinicalTrials.gov NCT05879744",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05879744",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CGEM-0000950170-25-081601",
-      "ticker": "CGEM",
-      "date": "2025-06-04",
-      "title": "8-K filed: Material agreement, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789972/000095017025081601/cgem-20250604.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

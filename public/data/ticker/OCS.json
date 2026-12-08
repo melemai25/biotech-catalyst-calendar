@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "CHF",
     "taxonomy": "ifrs-full",
@@ -68,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 374
+    "daysToNextCatalyst": 372
   },
   "trialStats": {
     "completed": 7,
@@ -184,21 +184,6 @@
       "source": "ClinicalTrials.gov NCT04762017",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04762017",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-OCS-0000950170-25-082305",
-      "ticker": "OCS",
-      "date": "2025-06-05",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-05",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000095017025082305/6-k_agm_results_2025.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -513,6 +498,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-11-03",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445380/q3_2026_6-k_fs_mda_pr.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OCS-0001193125-26-489659",
+      "ticker": "OCS",
+      "date": "2026-12-07",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526489659/december_2026_atm_sale.htm",
       "origin": "edgar",
       "status": "past"
     },

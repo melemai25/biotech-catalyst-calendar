@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2026-12-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 24
+    "daysToNextCatalyst": 22
   },
   "trialStats": {
     "completed": 6,
@@ -182,21 +182,6 @@
       "source": "ClinicalTrials.gov NCT03454451",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03454451",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CRVS-0001171843-25-003661",
-      "ticker": "CRVS",
-      "date": "2025-06-04",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1626971/000117184325003661/f8k_060425.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

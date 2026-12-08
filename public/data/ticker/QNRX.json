@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 24
+    "daysToNextCatalyst": 22
   },
   "trialStats": {
     "completed": 0,
@@ -96,21 +96,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-QNRX-0001104659-25-056378",
-      "ticker": "QNRX",
-      "date": "2025-06-04",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02. Leadership change. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671502/000110465925056378/tm2517172d1_8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-QNRX-0001104659-25-061184",
       "ticker": "QNRX",
@@ -517,21 +502,6 @@
       "status": "past"
     },
     {
-      "id": "ct-QNRX-NCT06953466",
-      "ticker": "QNRX",
-      "date": "2026-12-30",
-      "title": "Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Netherton Syndrome · 8 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06953466",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06953466",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-QNRX-NCT05789056",
       "ticker": "QNRX",
       "date": "2026-12-30",
@@ -574,6 +544,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001671502&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-QNRX-NCT06953466",
+      "ticker": "QNRX",
+      "date": "2027-06-30",
+      "title": "Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "Netherton Syndrome · 8 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06953466",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06953466",
+      "origin": "registry",
       "status": "upcoming"
     }
   ]

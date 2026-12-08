@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 0,
   "phase2": 5,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-22",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 78
+    "daysToNextCatalyst": 76
   },
   "trialStats": {
     "completed": 2,
@@ -351,7 +351,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Plaque Psoriasis · 240 participants · Status: Recruiting",
+      "summary": "Plaque Psoriasis · 240 participants · Status: Enrolling By Invitation",
       "result": null,
       "source": "ClinicalTrials.gov NCT07449702",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07449702",

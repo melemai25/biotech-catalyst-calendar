@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -92,7 +92,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-08-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 267
+    "daysToNextCatalyst": 265
   },
   "trialStats": {
     "completed": 0,
@@ -102,12 +102,6 @@
     "ongoing": 7,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "other": {
         "completed": 0,
         "terminated": 0,
@@ -119,6 +113,12 @@
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       }
     },
     "concluded": 0,
@@ -126,21 +126,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-RADX-0001213900-25-050951",
-      "ticker": "RADX",
-      "date": "2025-06-04",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1949257/000121390025050951/ea0244653-6k_radiopharm.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-RADX-0001213900-25-053234",
       "ticker": "RADX",
@@ -1357,21 +1342,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RADX-NCT06824155",
-      "ticker": "RADX",
-      "date": "2027-12-15",
-      "title": "HEAT Trial (HER2 Antibody Therapy With Lutetium-177)",
-      "type": "Trial Milestone",
-      "phase": "EARLY_Phase 1",
-      "estimated": false,
-      "summary": "HER2 Gene Mutation, Advanced Solid Tumors · 30 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06824155",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06824155",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RADX-NCT07189871",
       "ticker": "RADX",
       "date": "2027-12-15",
@@ -1383,6 +1353,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07189871",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07189871",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RADX-NCT06824155",
+      "ticker": "RADX",
+      "date": "2027-12-15",
+      "title": "HEAT Trial (HER2 Antibody Therapy With Lutetium-177)",
+      "type": "Trial Milestone",
+      "phase": "EARLY_Phase 1",
+      "estimated": false,
+      "summary": "HER2 Gene Mutation, Advanced Solid Tumors · 30 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06824155",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06824155",
       "origin": "registry",
       "status": "upcoming"
     },

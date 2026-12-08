@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-06",
+  "generatedDate": "2026-12-08",
   "metrics": {
     "reportingCurrency": "CAD",
     "taxonomy": "ifrs-full",
@@ -70,16 +70,16 @@
     "ongoing": 2,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 1,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -505,6 +505,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-04",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827401/000106299326006401/form6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-DRUG-0001062993-26-006421",
+      "ticker": "DRUG",
+      "date": "2026-12-07",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827401/000106299326006421/form6k.htm",
       "origin": "edgar",
       "status": "past"
     }
