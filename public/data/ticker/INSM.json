@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 5,
   "phase2": 0,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 23
+    "daysToNextCatalyst": 21
   },
   "trialStats": {
     "completed": 36,
@@ -70,6 +70,18 @@
     "ongoing": 11,
     "withResults": 17,
     "byPhase": {
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 9,
+        "terminated": 0,
+        "total": 15,
+        "completionRatePct": 100
+      },
       "phase2": {
         "completed": 13,
         "terminated": 3,
@@ -81,18 +93,6 @@
         "terminated": 0,
         "total": 17,
         "completionRatePct": 100
-      },
-      "phase3": {
-        "completed": 9,
-        "terminated": 0,
-        "total": 15,
-        "completionRatePct": 100
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
       }
     },
     "concluded": 40,
@@ -398,21 +398,6 @@
       "source": "ClinicalTrials.gov NCT05147805",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05147805",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-INSM-0001140361-25-021810",
-      "ticker": "INSM",
-      "date": "2025-06-06",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1104506/000114036125021810/ef20050184_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

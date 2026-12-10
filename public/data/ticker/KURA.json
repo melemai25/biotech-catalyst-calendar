@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 38
+    "daysToNextCatalyst": 36
   },
   "trialStats": {
     "completed": 5,
@@ -70,6 +70,12 @@
     "ongoing": 9,
     "withResults": 5,
     "byPhase": {
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase1": {
         "completed": 0,
         "terminated": 2,
@@ -81,12 +87,6 @@
         "terminated": 1,
         "total": 7,
         "completionRatePct": 83
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
       },
       "phase3": {
         "completed": 0,
@@ -176,21 +176,6 @@
       "status": "past"
     },
     {
-      "id": "ct-KURA-NCT04865159",
-      "ticker": "KURA",
-      "date": "2023-05-02",
-      "title": "Cardiovascular Safety Study of Tipifarnib in Patients With Advanced Solid Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 6 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04865159",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04865159",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-KURA-NCT03719690",
       "ticker": "KURA",
       "date": "2023-05-02",
@@ -206,18 +191,18 @@
       "status": "past"
     },
     {
-      "id": "edgar-KURA-0000950170-25-083046",
+      "id": "ct-KURA-NCT04865159",
       "ticker": "KURA",
-      "date": "2025-06-06",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
+      "date": "2023-05-02",
+      "title": "Cardiovascular Safety Study of Tipifarnib in Patients With Advanced Solid Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07, 9.01. Leadership change. 8-K.",
+      "summary": "Advanced Solid Tumor · 6 participants · Status: Terminated",
       "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1422143/000095017025083046/kura-20250605.htm",
-      "origin": "edgar",
+      "source": "ClinicalTrials.gov NCT04865159",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04865159",
+      "origin": "registry",
       "status": "past"
     },
     {

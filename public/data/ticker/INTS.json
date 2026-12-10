@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-30",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 53
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 1,
@@ -70,14 +70,14 @@
     "ongoing": 1,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
       },
-      "phase3": {
-        "completed": 0,
+      "phase2": {
+        "completed": 1,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT03058289",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03058289",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-INTS-0001567264-25-000056",
-      "ticker": "INTS",
-      "date": "2025-06-06",
-      "title": "8-K filed: Listing / standard notice",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567264/000156726425000056/intensity-20250606.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -86,7 +86,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 66
+    "daysToNextCatalyst": 64
   },
   "trialStats": {
     "completed": 3,
@@ -96,16 +96,10 @@
     "ongoing": 4,
     "withResults": 2,
     "byPhase": {
-      "phase3": {
+      "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 3,
         "completionRatePct": null
       },
       "other": {
@@ -114,7 +108,13 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase2": {
+      "phase1": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
+      },
+      "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
@@ -169,21 +169,6 @@
       "source": "ClinicalTrials.gov NCT04160065",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04160065",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-HURA-0001193125-25-137135",
-      "ticker": "HURA",
-      "date": "2025-06-06",
-      "title": "8-K filed: Material agreement, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1498382/000119312525137135/d864561d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

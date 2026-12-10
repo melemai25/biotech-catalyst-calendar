@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 65
+    "daysToNextCatalyst": 63
   },
   "trialStats": {
     "completed": 8,
@@ -175,21 +175,6 @@
       "source": "ClinicalTrials.gov NCT04495153",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04495153",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CADL-0000950170-25-082705",
-      "ticker": "CADL",
-      "date": "2025-06-06",
-      "title": "8-K filed: Leadership change, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 7.01, 9.01. Leadership change; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1841387/000095017025082705/cadl-20250604.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

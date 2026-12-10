@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 61
+    "daysToNextCatalyst": 59
   },
   "trialStats": {
     "completed": 0,
@@ -70,12 +70,6 @@
     "ongoing": 3,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 0,
         "terminated": 0,
@@ -87,6 +81,12 @@
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
       }
     },
     "concluded": 0,
@@ -94,21 +94,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-BCAX-0002023658-25-000063",
-      "ticker": "BCAX",
-      "date": "2025-06-06",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000202365825000063/bcax-20250602.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-BCAX-0002023658-25-000094",
       "ticker": "BCAX",

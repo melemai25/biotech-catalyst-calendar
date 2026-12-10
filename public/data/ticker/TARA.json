@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -58,9 +58,9 @@
     "phase2Count": 3,
     "leadPhase": 3,
     "upcomingCount": 5,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 7
+    "nextCatalystDate": "2027-02-04",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 3,
@@ -76,16 +76,16 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "other": {
         "completed": 1,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       },
       "phase2": {
@@ -356,21 +356,6 @@
       "status": "past"
     },
     {
-      "id": "ct-TARA-NCT05871970",
-      "ticker": "TARA",
-      "date": "2026-12-15",
-      "title": "Safety and Efficacy Study of Intracystic TARA-002 for the Treatment of Lymphatic Malformations in Participants 6 Months to Less Than 18 Years of Age",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Lymphatic Malformation · 38 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05871970",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05871970",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "edgar-TARA-next-earnings",
       "ticker": "TARA",
       "date": "2027-02-04",
@@ -383,6 +368,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001359931&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-TARA-NCT05871970",
+      "ticker": "TARA",
+      "date": "2027-04-15",
+      "title": "Safety and Efficacy Study of Intracystic TARA-002 for the Treatment of Lymphatic Malformations in Participants 6 Months to Less Than 18 Years of Age",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Lymphatic Malformation · 38 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05871970",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05871970",
+      "origin": "registry",
       "status": "upcoming"
     },
     {

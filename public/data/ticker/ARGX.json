@@ -11,7 +11,7 @@
   "activeTrials": 28,
   "phase3": 15,
   "phase2": 13,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 29,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 7
+    "daysToNextCatalyst": 5
   },
   "trialStats": {
     "completed": 35,
@@ -76,11 +76,11 @@
         "total": 25,
         "completionRatePct": 69
       },
-      "phase1": {
-        "completed": 14,
-        "terminated": 0,
-        "total": 19,
-        "completionRatePct": 100
+      "phase3": {
+        "completed": 11,
+        "terminated": 4,
+        "total": 33,
+        "completionRatePct": 73
       },
       "other": {
         "completed": 1,
@@ -88,11 +88,11 @@
         "total": 10,
         "completionRatePct": null
       },
-      "phase3": {
-        "completed": 11,
-        "terminated": 4,
-        "total": 33,
-        "completionRatePct": 73
+      "phase1": {
+        "completed": 14,
+        "terminated": 0,
+        "total": 19,
+        "completionRatePct": 100
       }
     },
     "concluded": 45,
@@ -1226,21 +1226,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ARGX-NCT06742190",
-      "ticker": "ARGX",
-      "date": "2026-09-15",
-      "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Multifocal Motor Neuropathy (MMN), MMN · 154 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06742190",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06742190",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ARGX-NCT07782775",
       "ticker": "ARGX",
       "date": "2026-09-23",
@@ -1298,6 +1283,21 @@
       "source": "SEC EDGAR 6-K 2026-10-19",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926116751/tm2627805d1_6k.htm",
       "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "ct-ARGX-NCT06742190",
+      "ticker": "ARGX",
+      "date": "2026-10-22",
+      "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Multifocal Motor Neuropathy (MMN), MMN · 154 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06742190",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06742190",
+      "origin": "registry",
       "status": "past"
     },
     {
@@ -1541,21 +1541,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT04812925",
-      "ticker": "ARGX",
-      "date": "2027-10-15",
-      "title": "A Phase 3 Study to Evaluate the Safety and Efficacy of Efgartigimod PH20 Subcutaneous in Adult Patients With Primary Immune Thrombocytopenia",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Primary Immune Thrombocytopenia · 173 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04812925",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04812925",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ARGX-NCT07673627",
       "ticker": "ARGX",
       "date": "2027-10-15",
@@ -1567,6 +1552,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07673627",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07673627",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ARGX-NCT04812925",
+      "ticker": "ARGX",
+      "date": "2027-10-15",
+      "title": "A Phase 3 Study to Evaluate the Safety and Efficacy of Efgartigimod PH20 Subcutaneous in Adult Patients With Primary Immune Thrombocytopenia",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Primary Immune Thrombocytopenia · 173 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04812925",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04812925",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1631,17 +1631,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT07596849",
+      "id": "ct-ARGX-NCT06544499",
       "ticker": "ARGX",
       "date": "2028-06-15",
-      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease.",
+      "title": "A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Graves Disease · 230 participants · Status: Recruiting",
+      "summary": "Primary Immune Thrombocytopenia (ITP) · 69 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07596849",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07596849",
+      "source": "ClinicalTrials.gov NCT06544499",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06544499",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1661,17 +1661,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT06544499",
+      "id": "ct-ARGX-NCT07596849",
       "ticker": "ARGX",
       "date": "2028-06-15",
-      "title": "A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia",
+      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease.",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Primary Immune Thrombocytopenia (ITP) · 69 participants · Status: Recruiting",
+      "summary": "Graves Disease · 230 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06544499",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06544499",
+      "source": "ClinicalTrials.gov NCT07596849",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07596849",
       "origin": "registry",
       "status": "upcoming"
     },

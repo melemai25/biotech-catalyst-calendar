@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "MBX Biosciences, Inc.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-09",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/mbx_december_2026_pro_su.htm"
+      }
+    ],
     "activeTrials": 8,
     "phase3Count": 1,
     "phase2Count": 3,
@@ -60,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 38
+    "daysToNextCatalyst": 36
   },
   "trialStats": {
     "completed": 5,
@@ -70,16 +78,16 @@
     "ongoing": 3,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 3,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 3,
+        "terminated": 0,
+        "total": 4,
         "completionRatePct": null
       },
       "phase3": {
@@ -137,21 +145,6 @@
       "source": "ClinicalTrials.gov NCT06465108",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06465108",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-MBX-0000950170-25-082697",
-      "ticker": "MBX",
-      "date": "2025-06-06",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776111/000095017025082697/mbx-20250605.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -526,6 +519,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526453553/mbx-20261109.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-MBX-0001193125-26-491549",
+      "ticker": "MBX",
+      "date": "2026-12-09",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-09",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-20261209.htm",
       "origin": "edgar",
       "status": "past"
     },

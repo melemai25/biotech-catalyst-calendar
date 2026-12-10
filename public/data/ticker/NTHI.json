@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 22
+    "daysToNextCatalyst": 20
   },
   "trialStats": {
     "completed": 0,
@@ -88,21 +88,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-NTHI-0001829126-25-004324",
-      "ticker": "NTHI",
-      "date": "2025-06-06",
-      "title": "8-K filed: Material agreement, Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 5.02, 9.01. Material agreement; Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1979414/000182912625004324/neonctechnologies_8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-NTHI-0001829126-25-004450",
       "ticker": "NTHI",

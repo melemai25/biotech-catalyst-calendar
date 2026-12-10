@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 0,
@@ -70,13 +70,13 @@
     "ongoing": 4,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
+      "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
       },
-      "phase2": {
+      "phase1": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
@@ -116,21 +116,6 @@
       "source": "ClinicalTrials.gov NCT05020678",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05020678",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-NKTX-0000950170-25-082717",
-      "ticker": "NKTX",
-      "date": "2025-06-06",
-      "title": "8-K filed: Leadership change, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07, 7.01, 9.01. Leadership change; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1787400/000095017025082717/nktx-20250603.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

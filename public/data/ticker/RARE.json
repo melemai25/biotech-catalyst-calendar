@@ -11,7 +11,7 @@
   "activeTrials": 11,
   "phase3": 8,
   "phase2": 3,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 38
+    "daysToNextCatalyst": 36
   },
   "trialStats": {
     "completed": 27,
@@ -76,17 +76,17 @@
         "total": 15,
         "completionRatePct": 50
       },
-      "phase2": {
-        "completed": 14,
-        "terminated": 7,
-        "total": 25,
-        "completionRatePct": 67
-      },
       "other": {
         "completed": 8,
         "terminated": 5,
         "total": 22,
         "completionRatePct": 62
+      },
+      "phase2": {
+        "completed": 14,
+        "terminated": 7,
+        "total": 25,
+        "completionRatePct": 67
       },
       "phase1": {
         "completed": 1,
@@ -866,21 +866,6 @@
       "status": "past"
     },
     {
-      "id": "ct-RARE-NCT07157254",
-      "ticker": "RARE",
-      "date": "2026-10-30",
-      "title": "A Safety and Efficacy Study of GTX-102 in Subjects With Deletion- or Nondeletion-type Angelman Syndrome (AS)",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Angelman Syndrome · 55 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07157254",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07157254",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-RARE-NCT06415344",
       "ticker": "RARE",
       "date": "2026-10-30",
@@ -892,6 +877,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06415344",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06415344",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-RARE-NCT07157254",
+      "ticker": "RARE",
+      "date": "2026-10-30",
+      "title": "A Safety and Efficacy Study of GTX-102 in Subjects With Deletion- or Nondeletion-type Angelman Syndrome (AS)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Angelman Syndrome · 55 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07157254",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07157254",
       "origin": "registry",
       "status": "past"
     },
@@ -1046,21 +1046,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RARE-NCT02716246",
-      "ticker": "RARE",
-      "date": "2029-03-15",
-      "title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "MPS IIIA, Sanfilippo Syndrome, Sanfilippo A · 36 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02716246",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02716246",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RARE-NCT04884815",
       "ticker": "RARE",
       "date": "2029-03-15",
@@ -1072,6 +1057,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04884815",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04884815",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RARE-NCT02716246",
+      "ticker": "RARE",
+      "date": "2029-03-15",
+      "title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "MPS IIIA, Sanfilippo Syndrome, Sanfilippo A · 36 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02716246",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02716246",
       "origin": "registry",
       "status": "upcoming"
     }

@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2029-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1103
+    "daysToNextCatalyst": 1101
   },
   "trialStats": {
     "completed": 33,
@@ -790,6 +790,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-17",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526465667/aldx-20261117.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ALDX-0001193125-26-491550",
+      "ticker": "ALDX",
+      "date": "2026-12-09",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-09",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341235/000119312526491550/aldx-20261207.htm",
       "origin": "edgar",
       "status": "past"
     },

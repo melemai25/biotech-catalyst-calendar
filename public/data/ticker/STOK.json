@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,33 +53,33 @@
     "fcfMarginPct": -764.7,
     "marketCapUsd": null,
     "entityName": "Stoke Therapeutics, Inc.",
-    "activeTrials": 3,
+    "activeTrials": 4,
     "phase3Count": 1,
-    "phase2Count": 2,
+    "phase2Count": 3,
     "leadPhase": 3,
-    "upcomingCount": 3,
+    "upcomingCount": 4,
     "nextCatalystDate": "2027-01-24",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 47
+    "daysToNextCatalyst": 45
   },
   "trialStats": {
     "completed": 1,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 2,
+    "ongoing": 3,
     "withResults": 0,
     "byPhase": {
+      "phase2": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
+      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
-        "completionRatePct": null
-      },
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 2,
         "completionRatePct": null
       }
     },
@@ -385,6 +385,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04740476",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04740476",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-STOK-NCT07982611",
+      "ticker": "STOK",
+      "date": "2030-11-15",
+      "title": "An Open-Label Study Evaluating Zorevunersen in Adult Patients With Dravet Syndrome",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Dravet Syndrome (DS) · 60 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07982611",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07982611",
       "origin": "registry",
       "status": "upcoming"
     }

@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 11,
   "phase2": 5,
-  "generatedDate": "2026-12-08",
+  "generatedDate": "2026-12-10",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 19,
     "nextCatalystDate": "2027-01-23",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 46
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 86,
@@ -82,17 +82,17 @@
         "total": 12,
         "completionRatePct": 83
       },
-      "phase1": {
-        "completed": 23,
-        "terminated": 1,
-        "total": 27,
-        "completionRatePct": 96
-      },
       "phase3": {
         "completed": 14,
         "terminated": 0,
         "total": 26,
         "completionRatePct": 100
+      },
+      "phase1": {
+        "completed": 23,
+        "terminated": 1,
+        "total": 27,
+        "completionRatePct": 96
       }
     },
     "concluded": 94,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 27
   },
   "events": [
-    {
-      "id": "ct-IONS-NCT02583919",
-      "ticker": "IONS",
-      "date": "2016-12-15",
-      "title": "Safety, Tolerability and Efficacy of ISIS-GCGRRx in Patients With Type 2 Diabetes",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Type 2 Diabetes · 79 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02583919",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02583919",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-IONS-NCT02824003",
       "ticker": "IONS",
@@ -127,6 +112,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT02824003",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02824003",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-IONS-NCT02583919",
+      "ticker": "IONS",
+      "date": "2016-12-15",
+      "title": "Safety, Tolerability and Efficacy of ISIS-GCGRRx in Patients With Type 2 Diabetes",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Type 2 Diabetes · 79 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02583919",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02583919",
       "origin": "registry",
       "status": "past"
     },
@@ -551,21 +551,6 @@
       "status": "past"
     },
     {
-      "id": "ct-IONS-NCT04836182",
-      "ticker": "IONS",
-      "date": "2022-10-19",
-      "title": "A Study to Assess the Safety, Tolerability and Efficacy of IONIS-AGT-LRx in Participants With Chronic Heart Failure With Reduced Ejection Fraction",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Chronic Heart Failure With Reduced Ejection Fraction · 72 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04836182",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04836182",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-IONS-NCT04659096",
       "ticker": "IONS",
       "date": "2022-10-19",
@@ -577,6 +562,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04659096",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04659096",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-IONS-NCT04836182",
+      "ticker": "IONS",
+      "date": "2022-10-19",
+      "title": "A Study to Assess the Safety, Tolerability and Efficacy of IONIS-AGT-LRx in Participants With Chronic Heart Failure With Reduced Ejection Fraction",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Chronic Heart Failure With Reduced Ejection Fraction · 72 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04836182",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04836182",
       "origin": "registry",
       "status": "past"
     },
@@ -1511,21 +1511,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT05071300",
-      "ticker": "IONS",
-      "date": "2029-08-15",
-      "title": "A Study to Assess the Long-Term Safety and Efficacy of Eplontersen (Formerly Known as ION-682884, IONIS-TTR-LRx and AKCEA-TTR-LRx) in Patients With Hereditary Transthyretin-Mediated Amyloid Polyneuropathy",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hereditary Transthyretin-Mediated Amyloid Polyneuropathy · 151 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05071300",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05071300",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT05667493",
       "ticker": "IONS",
       "date": "2029-08-15",
@@ -1537,6 +1522,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05667493",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05667493",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT05071300",
+      "ticker": "IONS",
+      "date": "2029-08-15",
+      "title": "A Study to Assess the Long-Term Safety and Efficacy of Eplontersen (Formerly Known as ION-682884, IONIS-TTR-LRx and AKCEA-TTR-LRx) in Patients With Hereditary Transthyretin-Mediated Amyloid Polyneuropathy",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Hereditary Transthyretin-Mediated Amyloid Polyneuropathy · 151 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05071300",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05071300",
       "origin": "registry",
       "status": "upcoming"
     },
