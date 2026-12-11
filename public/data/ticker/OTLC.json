@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -92,7 +92,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2028-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 736
+    "daysToNextCatalyst": 735
   },
   "trialStats": {
     "completed": 0,
@@ -102,16 +102,16 @@
     "ongoing": 3,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -462,6 +462,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-10-26",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/908259/000149315226048435/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OTLC-0001493152-26-056115",
+      "ticker": "OTLC",
+      "date": "2026-12-10",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/908259/000149315226056115/form8-k.htm",
       "origin": "edgar",
       "status": "past"
     },

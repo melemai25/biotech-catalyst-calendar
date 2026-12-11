@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 5,
   "phase2": 0,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -61,33 +61,33 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1599298/000119312526447652/d170959d424b7.htm"
       }
     ],
-    "activeTrials": 9,
-    "phase3Count": 7,
+    "activeTrials": 10,
+    "phase3Count": 8,
     "phase2Count": 3,
     "leadPhase": 3,
-    "upcomingCount": 6,
+    "upcomingCount": 7,
     "nextCatalystDate": "2027-01-27",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 48
+    "daysToNextCatalyst": 47
   },
   "trialStats": {
     "completed": 5,
     "terminated": 2,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 6,
+    "ongoing": 7,
     "withResults": 3,
     "byPhase": {
+      "phase3": {
+        "completed": 1,
+        "terminated": 1,
+        "total": 8,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 2,
         "terminated": 1,
         "total": 4,
-        "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 1,
-        "terminated": 1,
-        "total": 7,
         "completionRatePct": null
       },
       "phase1": {
@@ -684,6 +684,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07815665",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07815665",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-SMMT-NCT07986290",
+      "ticker": "SMMT",
+      "date": "2030-12-31",
+      "title": "A Study of Ivonescimab Versus Durvalumab Following Concurrent Chemoradiation Therapy in Patients With Unresectable Stage III Non-Small Cell Lung Cancer (HARMONi-10)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Unresectable Non-small Cell Lung Cancer (NSCLC) · 830 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07986290",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07986290",
       "origin": "registry",
       "status": "upcoming"
     }

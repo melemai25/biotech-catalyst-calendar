@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 35
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 0,
@@ -70,13 +70,13 @@
     "ongoing": 5,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
+      "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
       },
-      "phase3": {
+      "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
@@ -425,21 +425,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-DYN-NCT07973342",
-      "ticker": "DYN",
-      "date": "2028-07-15",
-      "title": "Safety, Tolerability, Pharmacokinetic, and Pharmacodynamic Study of DYNE-302 in Participants With Facioscapulohumeral Muscular Dystrophy",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Facioscapulohumeral Muscular Dystrophy, FSHD · 27 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07973342",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07973342",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-DYN-NCT07486934",
       "ticker": "DYN",
       "date": "2028-07-15",
@@ -451,6 +436,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07486934",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07486934",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-DYN-NCT07973342",
+      "ticker": "DYN",
+      "date": "2028-07-15",
+      "title": "Safety, Tolerability, Pharmacokinetic, and Pharmacodynamic Study of DYNE-302 in Participants With Facioscapulohumeral Muscular Dystrophy",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Facioscapulohumeral Muscular Dystrophy, FSHD · 27 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07973342",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07973342",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 13,
   "phase3": 7,
   "phase2": 6,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 20,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 21
+    "daysToNextCatalyst": 20
   },
   "trialStats": {
     "completed": 133,
@@ -76,11 +76,11 @@
         "total": 67,
         "completionRatePct": 77
       },
-      "phase3": {
-        "completed": 56,
-        "terminated": 10,
-        "total": 74,
-        "completionRatePct": 85
+      "other": {
+        "completed": 18,
+        "terminated": 2,
+        "total": 36,
+        "completionRatePct": 90
       },
       "phase1": {
         "completed": 19,
@@ -88,11 +88,11 @@
         "total": 29,
         "completionRatePct": 83
       },
-      "other": {
-        "completed": 18,
-        "terminated": 2,
-        "total": 36,
-        "completionRatePct": 90
+      "phase3": {
+        "completed": 56,
+        "terminated": 10,
+        "total": 74,
+        "completionRatePct": 85
       }
     },
     "concluded": 172,
@@ -1406,21 +1406,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-JAZZ-NCT07813663",
-      "ticker": "JAZZ",
-      "date": "2027-02-27",
-      "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of JZP269 in Healthy Male and Female Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Participants · 212 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07813663",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07813663",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-JAZZ-NCT04541082",
       "ticker": "JAZZ",
       "date": "2027-03-31",
@@ -1432,6 +1417,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04541082",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04541082",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-JAZZ-NCT07813663",
+      "ticker": "JAZZ",
+      "date": "2027-04-06",
+      "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of JZP269 in Healthy Male and Female Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 276 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07813663",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07813663",
       "origin": "registry",
       "status": "upcoming"
     },

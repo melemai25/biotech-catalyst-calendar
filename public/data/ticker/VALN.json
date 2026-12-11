@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -84,6 +84,12 @@
         "total": 23,
         "completionRatePct": 100
       },
+      "phase1": {
+        "completed": 6,
+        "terminated": 0,
+        "total": 7,
+        "completionRatePct": 100
+      },
       "phase2": {
         "completed": 7,
         "terminated": 0,
@@ -95,12 +101,6 @@
         "terminated": 0,
         "total": 7,
         "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 6,
-        "terminated": 0,
-        "total": 7,
-        "completionRatePct": 100
       }
     },
     "concluded": 39,

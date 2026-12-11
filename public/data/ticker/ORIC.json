@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,27 +53,27 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "ORIC PHARMACEUTICALS, INC.",
-    "activeTrials": 10,
+    "activeTrials": 11,
     "phase3Count": 1,
     "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 5,
+    "upcomingCount": 6,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 5
+    "daysToNextCatalyst": 4
   },
   "trialStats": {
     "completed": 4,
     "terminated": 2,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 4,
+    "ongoing": 5,
     "withResults": 0,
     "byPhase": {
       "phase1": {
         "completed": 4,
         "terminated": 2,
-        "total": 8,
+        "total": 9,
         "completionRatePct": 67
       },
       "phase2": {
@@ -410,17 +410,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ORIC-NCT05315700",
+      "id": "ct-ORIC-NCT07986108",
       "ticker": "ORIC",
-      "date": "2027-06-15",
-      "title": "Study of ORIC-114 in Patients With Advanced Solid Tumors Harboring an EGFR or HER2 Alteration",
+      "date": "2027-05-15",
+      "title": "Rinzimetostat Hepatic Impairment Study",
       "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Solid Tumors · 350 participants · Status: Recruiting",
+      "summary": "Prostate Cancer · 16 participants · Status: Not Yet Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT05315700",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05315700",
+      "source": "ClinicalTrials.gov NCT07986108",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07986108",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -436,6 +436,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05413421",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05413421",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ORIC-NCT05315700",
+      "ticker": "ORIC",
+      "date": "2027-06-15",
+      "title": "Study of ORIC-114 in Patients With Advanced Solid Tumors Harboring an EGFR or HER2 Alteration",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Solid Tumors · 350 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05315700",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05315700",
       "origin": "registry",
       "status": "upcoming"
     },

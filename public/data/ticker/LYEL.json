@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -55,6 +55,12 @@
     "entityName": "Lyell Immunopharma, Inc.",
     "financingSinceCash": [
       {
+        "date": "2026-12-10",
+        "form": "8-K",
+        "label": "New debt or financing obligation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm"
+      },
+      {
         "date": "2026-11-04",
         "form": "8-K",
         "label": "Unregistered sale of shares (private placement)",
@@ -68,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 0,
@@ -78,27 +84,27 @@
     "ongoing": 3,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 0,
-        "terminated": 2,
-        "total": 2,
-        "completionRatePct": null
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 1,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
       },
+      "phase1": {
+        "completed": 0,
+        "terminated": 2,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 1,
         "total": 1,
         "completionRatePct": null
       }
@@ -375,6 +381,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-01",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/d352261d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-LYEL-0001193125-26-492746",
+      "ticker": "LYEL",
+      "date": "2026-12-10",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 2.03, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

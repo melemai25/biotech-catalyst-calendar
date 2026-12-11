@@ -11,7 +11,7 @@
   "activeTrials": 40,
   "phase3": 23,
   "phase2": 17,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,29 +53,23 @@
     "fcfMarginPct": 12.4,
     "marketCapUsd": null,
     "entityName": "INCYTE CORPORATION",
-    "activeTrials": 220,
-    "phase3Count": 51,
+    "activeTrials": 219,
+    "phase3Count": 50,
     "phase2Count": 98,
     "leadPhase": 4,
-    "upcomingCount": 39,
+    "upcomingCount": 38,
     "nextCatalystDate": "2026-12-26",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 15
   },
   "trialStats": {
     "completed": 144,
     "terminated": 68,
-    "withdrawn": 10,
+    "withdrawn": 11,
     "suspended": 0,
-    "ongoing": 67,
+    "ongoing": 66,
     "withResults": 128,
     "byPhase": {
-      "phase3": {
-        "completed": 25,
-        "terminated": 9,
-        "total": 62,
-        "completionRatePct": 74
-      },
       "phase1": {
         "completed": 48,
         "terminated": 14,
@@ -93,9 +87,15 @@
         "terminated": 1,
         "total": 18,
         "completionRatePct": 80
+      },
+      "phase3": {
+        "completed": 25,
+        "terminated": 9,
+        "total": 62,
+        "completionRatePct": 74
       }
     },
-    "concluded": 222,
+    "concluded": 223,
     "completionRatePct": 65,
     "resultsPostedPct": 89
   },
@@ -191,21 +191,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT02953678",
-      "ticker": "INCY",
-      "date": "2018-01-31",
-      "title": "A Study of Ruxolitinib in Combination With Corticosteroids for the Treatment of Steroid-Refractory Acute Graft-Versus-Host Disease (REACH-1)",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Graft-versus-host Disease (GVHD) · 71 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02953678",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02953678",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT02431260",
       "ticker": "INCY",
       "date": "2018-01-31",
@@ -217,6 +202,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02431260",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02431260",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT02953678",
+      "ticker": "INCY",
+      "date": "2018-01-31",
+      "title": "A Study of Ruxolitinib in Combination With Corticosteroids for the Treatment of Steroid-Refractory Acute Graft-Versus-Host Disease (REACH-1)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Graft-versus-host Disease (GVHD) · 71 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02953678",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02953678",
       "origin": "registry",
       "status": "past"
     },
@@ -1151,21 +1151,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT02924376",
-      "ticker": "INCY",
-      "date": "2022-02-01",
-      "title": "Efficacy and Safety of Pemigatinib in Subjects With Advanced/Metastatic or Surgically Unresectable Cholangiocarcinoma Who Failed Previous Therapy - (FIGHT-202)",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Cholangiocarcinoma · 147 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02924376",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02924376",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT02872714",
       "ticker": "INCY",
       "date": "2022-02-01",
@@ -1177,6 +1162,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02872714",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02872714",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT02924376",
+      "ticker": "INCY",
+      "date": "2022-02-01",
+      "title": "Efficacy and Safety of Pemigatinib in Subjects With Advanced/Metastatic or Surgically Unresectable Cholangiocarcinoma Who Failed Previous Therapy - (FIGHT-202)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Cholangiocarcinoma · 147 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02924376",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02924376",
       "origin": "registry",
       "status": "past"
     },
@@ -1451,21 +1451,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT05127421",
-      "ticker": "INCY",
-      "date": "2023-08-03",
-      "title": "Ruxolitinib Cream in Participants With Facial and/or Neck Atopic Dermatitis Involvement",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Atopic Dermatitis · 77 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT05127421",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05127421",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT04551066",
       "ticker": "INCY",
       "date": "2023-08-03",
@@ -1477,6 +1462,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04551066",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04551066",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT05127421",
+      "ticker": "INCY",
+      "date": "2023-08-03",
+      "title": "Ruxolitinib Cream in Participants With Facial and/or Neck Atopic Dermatitis Involvement",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Atopic Dermatitis · 77 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT05127421",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05127421",
       "origin": "registry",
       "status": "past"
     },
@@ -2951,21 +2951,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT06958211",
-      "ticker": "INCY",
-      "date": "2026-10-01",
-      "title": "Study to Evaluate the Efficacy and Safety of Ruxolitinib Cream in Participants With Hidradenitis Suppurativa (TRuE-HS2)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hidradenitis Suppurativa · 573 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06958211",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06958211",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT06388564",
       "ticker": "INCY",
       "date": "2026-10-01",
@@ -2981,17 +2966,17 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT07814404",
+      "id": "ct-INCY-NCT06958211",
       "ticker": "INCY",
-      "date": "2026-10-15",
-      "title": "A Study to Assess the Mass Balance, Pharmacokinetics, and Metabolite Profiles of a Single Oral Dose of [14C]-INCB161734 in Healthy Male Participants",
+      "date": "2026-10-01",
+      "title": "Study to Evaluate the Efficacy and Safety of Ruxolitinib Cream in Participants With Hidradenitis Suppurativa (TRuE-HS2)",
       "type": "Trial Milestone",
-      "phase": "Phase 1",
+      "phase": "Phase 3",
       "estimated": false,
-      "summary": "Healthy Participants · 10 participants · Status: Completed",
+      "summary": "Hidradenitis Suppurativa · 573 participants · Status: Active Not Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07814404",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07814404",
+      "source": "ClinicalTrials.gov NCT06958211",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06958211",
       "origin": "registry",
       "status": "past"
     },
@@ -3007,6 +2992,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06516952",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06516952",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT07814404",
+      "ticker": "INCY",
+      "date": "2026-10-15",
+      "title": "A Study to Assess the Mass Balance, Pharmacokinetics, and Metabolite Profiles of a Single Oral Dose of [14C]-INCB161734 in Healthy Male Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 10 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07814404",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07814404",
       "origin": "registry",
       "status": "past"
     },
@@ -3266,21 +3266,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-INCY-NCT04279847",
-      "ticker": "INCY",
-      "date": "2027-04-30",
-      "title": "Safety and Tolerability Study of INCB057643 in Participants With Myelofibrosis and Other Advanced Myeloid Neoplasms",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Myelofibrosis, Myelodysplastic Syndrome, Myelodysplastic/Myeloproliferative Neoplasm Overlap Syndrome · 140 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04279847",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04279847",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-INCY-NCT06804811",
       "ticker": "INCY",
       "date": "2027-04-30",
@@ -3292,6 +3277,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06804811",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06804811",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-INCY-NCT04279847",
+      "ticker": "INCY",
+      "date": "2027-04-30",
+      "title": "Safety and Tolerability Study of INCB057643 in Participants With Myelofibrosis and Other Advanced Myeloid Neoplasms",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Myelofibrosis, Myelodysplastic Syndrome, Myelodysplastic/Myeloproliferative Neoplasm Overlap Syndrome · 140 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04279847",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04279847",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -3682,21 +3682,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07862998",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07862998",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-INCY-NCT07797283",
-      "ticker": "INCY",
-      "date": "2032-05-01",
-      "title": "Phase 3 Study of INCB123667 Plus Bevacizumab Versus Bevacizumab Alone as First-Line Maintenance Therapy in Ovarian Cancer Overexpressing Cyclin E1",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Ovarian Cancer · 590 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07797283",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07797283",
       "origin": "registry",
       "status": "upcoming"
     }

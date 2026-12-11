@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 232
+    "daysToNextCatalyst": 231
   },
   "trialStats": {
     "completed": 10,
@@ -82,15 +82,15 @@
         "total": 4,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 0,
-        "terminated": 1,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 1,
         "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 1,
         "total": 1,
         "completionRatePct": null
       }
@@ -1057,6 +1057,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000082/oncy-20261111.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ONCY-0001129928-26-000088",
+      "ticker": "ONCY",
+      "date": "2026-12-10",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000088/oncy-20261210.htm",
       "origin": "edgar",
       "status": "past"
     },

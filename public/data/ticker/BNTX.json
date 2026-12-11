@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 67
+    "daysToNextCatalyst": 66
   },
   "trialStats": {
     "completed": 36,
@@ -76,17 +76,17 @@
         "total": 21,
         "completionRatePct": 100
       },
-      "phase1": {
-        "completed": 8,
-        "terminated": 0,
-        "total": 15,
-        "completionRatePct": 100
-      },
       "phase2": {
         "completed": 12,
         "terminated": 6,
         "total": 38,
         "completionRatePct": 67
+      },
+      "phase1": {
+        "completed": 8,
+        "terminated": 0,
+        "total": 15,
+        "completionRatePct": 100
       },
       "other": {
         "completed": 2,
@@ -1871,21 +1871,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06712355",
-      "ticker": "BNTX",
-      "date": "2029-04-15",
-      "title": "Safety and Efficacy of BNT327, an Investigational Therapy in Combination With Chemotherapy for Patients With Untreated Small-cell Lung Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Extensive-stage Small-cell Lung Cancer · 621 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06712355",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06712355",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT04534205",
       "ticker": "BNTX",
       "date": "2029-04-15",
@@ -1897,6 +1882,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04534205",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04534205",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06712355",
+      "ticker": "BNTX",
+      "date": "2029-04-15",
+      "title": "Safety and Efficacy of BNT327, an Investigational Therapy in Combination With Chemotherapy for Patients With Untreated Small-cell Lung Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Extensive-stage Small-cell Lung Cancer · 621 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06712355",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06712355",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1946,21 +1946,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07886684",
-      "ticker": "BNTX",
-      "date": "2029-10-15",
-      "title": "A Clinical Trial to Test if the Investigational Drug BNT3210 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker Sialyl-Tn",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Tumors · 173 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07886684",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07951359",
       "ticker": "BNTX",
       "date": "2029-10-15",
@@ -1972,6 +1957,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07951359",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07886684",
+      "ticker": "BNTX",
+      "date": "2029-10-15",
+      "title": "A Clinical Trial to Test if the Investigational Drug BNT3210 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker Sialyl-Tn",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Tumors · 173 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07886684",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
       "origin": "registry",
       "status": "upcoming"
     },

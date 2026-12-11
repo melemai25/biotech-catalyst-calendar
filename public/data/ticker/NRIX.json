@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 1,
     "phase2Count": 2,
     "leadPhase": 3,
-    "upcomingCount": 5,
+    "upcomingCount": 7,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 33
   },
   "trialStats": {
     "completed": 3,
@@ -350,21 +350,6 @@
       "status": "past"
     },
     {
-      "id": "ct-NRIX-NCT04830137",
-      "ticker": "NRIX",
-      "date": "2026-05-15",
-      "title": "A Study of NX-2127 in Adults With Relapsed/Refractory B-cell Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia (CLL), Small Lymphocytic Lymphoma (SLL), Waldenstrom Macroglobulinemia (WM) · 248 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04830137",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04830137",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "edgar-NRIX-0001549595-26-000030",
       "ticker": "NRIX",
       "date": "2026-06-08",
@@ -407,21 +392,6 @@
       "source": "SEC EDGAR 8-K 2026-07-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000038/nrix-20260709.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-NRIX-NCT05107674",
-      "ticker": "NRIX",
-      "date": "2026-08-31",
-      "title": "A Study of NX-1607 in Adults With Advanced Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Ovarian Cancer, Epithelial, Gastric Cancer, GastroEsophageal Junction (GEJ) Cancer · 345 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05107674",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05107674",
-      "origin": "registry",
       "status": "past"
     },
     {
@@ -511,6 +481,36 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07221500",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07221500",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-NRIX-NCT04830137",
+      "ticker": "NRIX",
+      "date": "2028-06-15",
+      "title": "A Study of NX-2127 in Adults With Relapsed/Refractory B-cell Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia (CLL), Small Lymphocytic Lymphoma (SLL), Waldenstrom Macroglobulinemia (WM) · 74 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04830137",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04830137",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-NRIX-NCT05107674",
+      "ticker": "NRIX",
+      "date": "2028-09-15",
+      "title": "A Study of NX-1607 in Adults With Advanced Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Ovarian Cancer, Epithelial, Gastric Cancer, Gastroesophageal Junction (GEJ) Cancer · 620 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05107674",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05107674",
       "origin": "registry",
       "status": "upcoming"
     },

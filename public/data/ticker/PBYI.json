@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 32,
@@ -70,12 +70,6 @@
     "ongoing": 3,
     "withResults": 21,
     "byPhase": {
-      "phase2": {
-        "completed": 12,
-        "terminated": 1,
-        "total": 16,
-        "completionRatePct": 92
-      },
       "phase1": {
         "completed": 17,
         "terminated": 0,
@@ -87,6 +81,12 @@
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 12,
+        "terminated": 1,
+        "total": 16,
+        "completionRatePct": 92
       },
       "other": {
         "completed": 1,
@@ -247,6 +247,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926035279/pbyi20260901_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-PBYI-0001437749-26-039301",
+      "ticker": "PBYI",
+      "date": "2026-12-10",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/pbyi20261209_8k.htm",
       "origin": "edgar",
       "status": "past"
     },

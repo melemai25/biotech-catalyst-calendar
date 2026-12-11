@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 217
+    "daysToNextCatalyst": 216
   },
   "trialStats": {
     "completed": 2,
@@ -273,6 +273,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-18",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926014554/o11182628k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ALZN-0001214659-26-015339",
+      "ticker": "ALZN",
+      "date": "2026-12-10",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-10",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015339/w12102618k.htm",
       "origin": "edgar",
       "status": "past"
     },

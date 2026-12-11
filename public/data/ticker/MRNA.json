@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 2,
   "phase2": 13,
-  "generatedDate": "2026-12-10",
+  "generatedDate": "2026-12-11",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2026-12-16",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 6
+    "daysToNextCatalyst": 5
   },
   "trialStats": {
     "completed": 78,
@@ -76,24 +76,18 @@
     "withdrawn": 4,
     "suspended": 0,
     "ongoing": 33,
-    "withResults": 36,
+    "withResults": 37,
     "byPhase": {
-      "phase3": {
-        "completed": 20,
-        "terminated": 1,
-        "total": 23,
-        "completionRatePct": 95
-      },
-      "other": {
-        "completed": 17,
-        "terminated": 1,
-        "total": 26,
-        "completionRatePct": 94
-      },
       "phase1": {
         "completed": 19,
         "terminated": 1,
         "total": 31,
+        "completionRatePct": 95
+      },
+      "phase3": {
+        "completed": 20,
+        "terminated": 1,
+        "total": 23,
         "completionRatePct": 95
       },
       "phase2": {
@@ -101,11 +95,17 @@
         "terminated": 3,
         "total": 41,
         "completionRatePct": 88
+      },
+      "other": {
+        "completed": 17,
+        "terminated": 1,
+        "total": 26,
+        "completionRatePct": 94
       }
     },
     "concluded": 88,
     "completionRatePct": 89,
-    "resultsPostedPct": 46
+    "resultsPostedPct": 47
   },
   "events": [
     {
@@ -319,21 +319,6 @@
       "status": "past"
     },
     {
-      "id": "ct-MRNA-NCT05375838",
-      "ticker": "MRNA",
-      "date": "2022-12-29",
-      "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1073 (COVID-19/Influenza) Vaccine in Adults 18 to 75 Years Old",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "SARS-CoV-2, Influenza · 550 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT05375838",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05375838",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-MRNA-NCT04470427",
       "ticker": "MRNA",
       "date": "2022-12-29",
@@ -345,6 +330,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04470427",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04470427",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-MRNA-NCT05375838",
+      "ticker": "MRNA",
+      "date": "2022-12-29",
+      "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1073 (COVID-19/Influenza) Vaccine in Adults 18 to 75 Years Old",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "SARS-CoV-2, Influenza · 550 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT05375838",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05375838",
       "origin": "registry",
       "status": "past"
     },
@@ -911,8 +911,8 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Influenza, SARS-CoV-2 · 1,320 participants · Status: Completed",
-      "result": null,
+      "summary": "Influenza, SARS-CoV-2 · 1,325 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT06864143",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06864143",
       "origin": "registry",
@@ -1534,21 +1534,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-MRNA-NCT07478952",
-      "ticker": "MRNA",
-      "date": "2027-05-15",
-      "title": "A Study of an Epstein-Barr Virus (EBV) Candidate Vaccine, mRNA-1189 in Healthy Adults 18 to 30 Years of Age",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Epstein-Barr Virus · 120 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07478952",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07478952",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-MRNA-NCT07951970",
       "ticker": "MRNA",
       "date": "2027-05-15",
@@ -1560,6 +1545,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07951970",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07951970",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-MRNA-NCT07478952",
+      "ticker": "MRNA",
+      "date": "2027-05-15",
+      "title": "A Study of an Epstein-Barr Virus (EBV) Candidate Vaccine, mRNA-1189 in Healthy Adults 18 to 30 Years of Age",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Epstein-Barr Virus · 120 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07478952",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07478952",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1676,7 +1676,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Ebola-Bundibugyo Virus Disease (Ebola-BDBV) · 224 participants · Status: Not Yet Recruiting",
+      "summary": "Ebola-Bundibugyo Virus Disease (Ebola-BDBV) · 224 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07919197",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07919197",
