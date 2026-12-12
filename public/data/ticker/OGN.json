@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 474,
@@ -76,12 +76,6 @@
         "total": 297,
         "completionRatePct": 96
       },
-      "phase1": {
-        "completed": 20,
-        "terminated": 0,
-        "total": 20,
-        "completionRatePct": 100
-      },
       "other": {
         "completed": 143,
         "terminated": 7,
@@ -93,6 +87,12 @@
         "terminated": 2,
         "total": 35,
         "completionRatePct": 94
+      },
+      "phase1": {
+        "completed": 20,
+        "terminated": 0,
+        "total": 20,
+        "completionRatePct": 100
       }
     },
     "concluded": 504,
@@ -637,6 +637,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-01",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OGN-0001193125-26-493929",
+      "ticker": "OGN",
+      "date": "2026-12-11",
+      "title": "8-K filed: Acquisition completed, Listing / standard notice, Leadership change, Reg FD disclosure",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.02, 2.01, 3.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01. Acquisition completed; Listing / standard notice; Leadership change; Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-11",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/d269449d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

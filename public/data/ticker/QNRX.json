@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -72,9 +72,9 @@
     "phase2Count": 4,
     "leadPhase": 3,
     "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-30",
+    "nextCatalystDate": "2027-01-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 19
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 0,
@@ -502,21 +502,6 @@
       "status": "past"
     },
     {
-      "id": "ct-QNRX-NCT05789056",
-      "ticker": "QNRX",
-      "date": "2026-12-30",
-      "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Netherton Syndrome · 20 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05789056",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05789056",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-QNRX-NCT07538583",
       "ticker": "QNRX",
       "date": "2027-01-31",
@@ -558,6 +543,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06953466",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06953466",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-QNRX-NCT05789056",
+      "ticker": "QNRX",
+      "date": "2027-06-30",
+      "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "Netherton Syndrome · 20 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05789056",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05789056",
       "origin": "registry",
       "status": "upcoming"
     }

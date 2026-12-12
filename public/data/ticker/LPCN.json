@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-02",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 53
+    "daysToNextCatalyst": 52
   },
   "trialStats": {
     "completed": 8,
@@ -70,17 +70,17 @@
     "ongoing": 1,
     "withResults": 5,
     "byPhase": {
-      "phase2": {
-        "completed": 3,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 5,
         "terminated": 0,
         "total": 6,
         "completionRatePct": 100
+      },
+      "phase2": {
+        "completed": 3,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
       }
     },
     "concluded": 8,
@@ -176,21 +176,6 @@
       "source": "ClinicalTrials.gov NCT04874350",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04874350",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LPCN-0001641172-25-014224",
-      "ticker": "LPCN",
-      "date": "2025-06-09",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535955/000164117225014224/form8-k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 64
+    "daysToNextCatalyst": 63
   },
   "trialStats": {
     "completed": 7,
@@ -160,21 +160,6 @@
       "source": "ClinicalTrials.gov NCT06283459",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06283459",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IMNN-0001641172-25-014279",
-      "ticker": "IMNN",
-      "date": "2025-06-09",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/749647/000164117225014279/form8-k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -564,6 +549,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-03",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/749647/000149315226055166/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-IMNN-0001493152-26-056430",
+      "ticker": "IMNN",
+      "date": "2026-12-11",
+      "title": "8-K filed: Listing / standard notice",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-11",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/749647/000149315226056430/form8-k.htm",
       "origin": "edgar",
       "status": "past"
     },

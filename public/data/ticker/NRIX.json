@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 33
+    "daysToNextCatalyst": 32
   },
   "trialStats": {
     "completed": 3,
@@ -76,16 +76,16 @@
         "total": 7,
         "completionRatePct": 75
       },
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -518,7 +518,7 @@
       "id": "ct-NRIX-NCT07516093",
       "ticker": "NRIX",
       "date": "2029-10-15",
-      "title": "Study of NX-5948 Versus Pirtobrutinib in R/R CLL/SLL",
+      "title": "Study of Bexobrutideg (NX-5948) Versus Pirtobrutinib in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,

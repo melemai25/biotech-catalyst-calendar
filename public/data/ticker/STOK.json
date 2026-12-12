@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,27 +53,27 @@
     "fcfMarginPct": -764.7,
     "marketCapUsd": null,
     "entityName": "Stoke Therapeutics, Inc.",
-    "activeTrials": 4,
+    "activeTrials": 5,
     "phase3Count": 1,
-    "phase2Count": 3,
+    "phase2Count": 4,
     "leadPhase": 3,
-    "upcomingCount": 4,
+    "upcomingCount": 5,
     "nextCatalystDate": "2027-01-24",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 44
+    "daysToNextCatalyst": 43
   },
   "trialStats": {
     "completed": 1,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 3,
+    "ongoing": 4,
     "withResults": 0,
     "byPhase": {
       "phase2": {
         "completed": 1,
         "terminated": 0,
-        "total": 3,
+        "total": 4,
         "completionRatePct": null
       },
       "phase3": {
@@ -400,6 +400,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07982611",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07982611",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-STOK-NCT07989137",
+      "ticker": "STOK",
+      "date": "2031-01-15",
+      "title": "An Open-Label Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Zorevunersen in Toddlers and Infants With Dravet Syndrome",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Dravet Syndrome · 40 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07989137",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07989137",
       "origin": "registry",
       "status": "upcoming"
     }

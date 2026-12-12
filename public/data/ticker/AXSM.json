@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 7,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 12,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 4
+    "daysToNextCatalyst": 3
   },
   "trialStats": {
     "completed": 20,
@@ -70,12 +70,6 @@
     "ongoing": 15,
     "withResults": 12,
     "byPhase": {
-      "other": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 15,
         "terminated": 1,
@@ -87,6 +81,12 @@
         "terminated": 1,
         "total": 5,
         "completionRatePct": 75
+      },
+      "other": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
       },
       "phase1": {
         "completed": 1,
@@ -431,21 +431,6 @@
       "status": "past"
     },
     {
-      "id": "edgar-AXSM-0000950170-25-083441",
-      "ticker": "AXSM",
-      "date": "2025-06-09",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1579428/000095017025083441/axsm-20250609.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
       "id": "edgar-AXSM-0000950170-25-084098",
       "ticker": "AXSM",
       "date": "2025-06-10",
@@ -686,21 +671,6 @@
       "status": "past"
     },
     {
-      "id": "ct-AXSM-NCT06568367",
-      "ticker": "AXSM",
-      "date": "2026-12-15",
-      "title": "Studying Solriamfetol Modulation of TAAR-1, Dopamine, and Norepinephrine in Shift Work Disorder (SUSTAIN)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Excessive Sleepiness, Shift-work Disorder · 520 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06568367",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06568367",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-AXSM-NCT06413433",
       "ticker": "AXSM",
       "date": "2026-12-15",
@@ -712,6 +682,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06413433",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06413433",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AXSM-NCT06568367",
+      "ticker": "AXSM",
+      "date": "2026-12-15",
+      "title": "Studying Solriamfetol Modulation of TAAR-1, Dopamine, and Norepinephrine in Shift Work Disorder (SUSTAIN)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Excessive Sleepiness, Shift-work Disorder · 520 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06568367",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06568367",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -728,21 +713,6 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579428&type=8-K",
       "origin": "edgar",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-AXSM-NCT06878976",
-      "ticker": "AXSM",
-      "date": "2027-12-15",
-      "title": "A Study to Assess the Long-term Safety and Efficacy of Solriamfetol in Subjects With Binge Eating Disorder",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Binge-Eating Disorder · 236 participants · Status: Enrolling By Invitation",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06878976",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06878976",
-      "origin": "registry",
       "status": "upcoming"
     },
     {
@@ -772,6 +742,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07773883",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07773883",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AXSM-NCT06878976",
+      "ticker": "AXSM",
+      "date": "2027-12-15",
+      "title": "A Study to Assess the Long-term Safety and Efficacy of Solriamfetol in Subjects With Binge Eating Disorder",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Binge-Eating Disorder · 236 participants · Status: Enrolling By Invitation",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06878976",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06878976",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -821,21 +806,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-AXSM-NCT07717879",
-      "ticker": "AXSM",
-      "date": "2028-06-30",
-      "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "ADHD · 468 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07717879",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07717879",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-AXSM-NCT07717892",
       "ticker": "AXSM",
       "date": "2028-06-30",
@@ -847,6 +817,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07717892",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07717892",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AXSM-NCT07717879",
+      "ticker": "AXSM",
+      "date": "2028-06-30",
+      "title": "Forward Treatment of Attention Deficit and Hyperactivity Using Solriamfetol (FOCUS-2)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "ADHD · 468 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07717879",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07717879",
       "origin": "registry",
       "status": "upcoming"
     },

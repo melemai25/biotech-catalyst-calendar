@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -55,6 +55,12 @@
     "entityName": "MAIA BIOTECHNOLOGY, INC.",
     "financingSinceCash": [
       {
+        "date": "2026-12-11",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878313/000149315226056477/form424b5.htm"
+      },
+      {
         "date": "2026-10-07",
         "form": "424B3",
         "label": "Prospectus (often a resale after a private placement)",
@@ -74,7 +80,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 232
+    "daysToNextCatalyst": 231
   },
   "trialStats": {
     "completed": 0,
@@ -84,13 +90,13 @@
     "ongoing": 2,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
+      "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
       },
-      "phase2": {
+      "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
@@ -639,6 +645,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-17",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1878313/000149315226052720/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-MAIA-0001493152-26-056480",
+      "ticker": "MAIA",
+      "date": "2026-12-11",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-11",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1878313/000149315226056480/form8-k.htm",
       "origin": "edgar",
       "status": "past"
     },

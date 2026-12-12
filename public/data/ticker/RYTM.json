@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,35 +53,23 @@
     "fcfMarginPct": -29.5,
     "marketCapUsd": null,
     "entityName": "RHYTHM PHARMACEUTICALS, INC.",
-    "activeTrials": 20,
-    "phase3Count": 10,
+    "activeTrials": 21,
+    "phase3Count": 11,
     "phase2Count": 9,
     "leadPhase": 4,
-    "upcomingCount": 4,
+    "upcomingCount": 5,
     "nextCatalystDate": "2027-01-10",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 30
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 23,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 6,
+    "ongoing": 7,
     "withResults": 16,
     "byPhase": {
-      "phase2": {
-        "completed": 8,
-        "terminated": 0,
-        "total": 11,
-        "completionRatePct": 100
-      },
-      "phase3": {
-        "completed": 8,
-        "terminated": 0,
-        "total": 10,
-        "completionRatePct": 100
-      },
       "other": {
         "completed": 4,
         "terminated": 0,
@@ -93,6 +81,18 @@
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 8,
+        "terminated": 0,
+        "total": 11,
+        "completionRatePct": 100
+      },
+      "phase3": {
+        "completed": 8,
+        "terminated": 0,
+        "total": 11,
+        "completionRatePct": 100
       }
     },
     "concluded": 23,
@@ -682,6 +682,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07156578",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07156578",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RYTM-NCT07989774",
+      "ticker": "RYTM",
+      "date": "2029-02-26",
+      "title": "A Study of Bivamelagon in Participants With Acquired Hypothalamic Obesity (BEACON)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Hypothalamic Obesity · 150 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07989774",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07989774",
       "origin": "registry",
       "status": "upcoming"
     }

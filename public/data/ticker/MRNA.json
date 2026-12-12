@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 2,
   "phase2": 13,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2026-12-16",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 5
+    "daysToNextCatalyst": 4
   },
   "trialStats": {
     "completed": 78,
@@ -84,12 +84,6 @@
         "total": 31,
         "completionRatePct": 95
       },
-      "phase3": {
-        "completed": 20,
-        "terminated": 1,
-        "total": 23,
-        "completionRatePct": 95
-      },
       "phase2": {
         "completed": 22,
         "terminated": 3,
@@ -101,6 +95,12 @@
         "terminated": 1,
         "total": 26,
         "completionRatePct": 94
+      },
+      "phase3": {
+        "completed": 20,
+        "terminated": 1,
+        "total": 23,
+        "completionRatePct": 95
       }
     },
     "concluded": 88,
@@ -1534,21 +1534,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-MRNA-NCT07951970",
-      "ticker": "MRNA",
-      "date": "2027-05-15",
-      "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "COVID-19 · 300 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07951970",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951970",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-MRNA-NCT07478952",
       "ticker": "MRNA",
       "date": "2027-05-15",
@@ -1560,6 +1545,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07478952",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07478952",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-MRNA-NCT07951970",
+      "ticker": "MRNA",
+      "date": "2027-05-15",
+      "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
+      "type": "Trial Milestone",
+      "phase": "Phase 4",
+      "estimated": false,
+      "summary": "COVID-19 · 300 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07951970",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951970",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 11,
   "phase3": 8,
   "phase2": 3,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 35
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 27,
@@ -70,6 +70,12 @@
     "ongoing": 18,
     "withResults": 22,
     "byPhase": {
+      "other": {
+        "completed": 8,
+        "terminated": 5,
+        "total": 22,
+        "completionRatePct": 62
+      },
       "phase2": {
         "completed": 14,
         "terminated": 7,
@@ -81,12 +87,6 @@
         "terminated": 4,
         "total": 15,
         "completionRatePct": 50
-      },
-      "other": {
-        "completed": 8,
-        "terminated": 5,
-        "total": 22,
-        "completionRatePct": 62
       },
       "phase1": {
         "completed": 1,
@@ -1046,21 +1046,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RARE-NCT02716246",
-      "ticker": "RARE",
-      "date": "2029-03-15",
-      "title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "MPS IIIA, Sanfilippo Syndrome, Sanfilippo A · 36 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02716246",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02716246",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RARE-NCT04884815",
       "ticker": "RARE",
       "date": "2029-03-15",
@@ -1072,6 +1057,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04884815",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04884815",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RARE-NCT02716246",
+      "ticker": "RARE",
+      "date": "2029-03-15",
+      "title": "Phase I/II/III Gene Transfer Clinical Trial of scAAV9.U1a.hSGSH",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "MPS IIIA, Sanfilippo Syndrome, Sanfilippo A · 36 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02716246",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02716246",
       "origin": "registry",
       "status": "upcoming"
     }

@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -78,9 +78,9 @@
     "phase2Count": 0,
     "leadPhase": 3,
     "upcomingCount": 2,
-    "nextCatalystDate": "2026-12-12",
+    "nextCatalystDate": "2027-02-10",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 1
+    "daysToNextCatalyst": 60
   },
   "trialStats": {
     "completed": 4,
@@ -690,7 +690,7 @@
     {
       "id": "edgar-OTLK-next-earnings",
       "ticker": "OTLK",
-      "date": "2026-12-12",
+      "date": "2027-02-10",
       "title": "Next quarterly earnings (projected)",
       "type": "Earnings",
       "phase": null,

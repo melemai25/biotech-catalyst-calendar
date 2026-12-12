@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "CHF",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 4
+    "daysToNextCatalyst": 3
   },
   "trialStats": {
     "completed": 2,
@@ -70,16 +70,16 @@
     "ongoing": 5,
     "withResults": 2,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 1,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 4,
         "completionRatePct": null
       },
       "other": {
@@ -162,10 +162,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2025-08-05",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000155837025010174/aciu-20250630x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000155837025010174/aciu-20250630xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -402,10 +402,10 @@
       "type": "Filing",
       "phase": null,
       "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "summary": "SEC Form 6-K. Foreign issuer report. EX-99.1.",
       "result": null,
       "source": "SEC EDGAR 6-K 2026-08-05",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630x6k.htm",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d1.htm",
       "origin": "edgar",
       "status": "past"
     },

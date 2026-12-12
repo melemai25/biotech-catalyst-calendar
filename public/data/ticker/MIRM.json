@@ -11,7 +11,7 @@
   "activeTrials": 9,
   "phase3": 5,
   "phase2": 4,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,33 +53,27 @@
     "fcfMarginPct": -40.8,
     "marketCapUsd": null,
     "entityName": "Mirum Pharmaceuticals, Inc.",
-    "activeTrials": 23,
+    "activeTrials": 24,
     "phase3Count": 8,
-    "phase2Count": 15,
+    "phase2Count": 16,
     "leadPhase": 4,
-    "upcomingCount": 7,
+    "upcomingCount": 8,
     "nextCatalystDate": "2027-01-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 32
+    "daysToNextCatalyst": 31
   },
   "trialStats": {
     "completed": 22,
     "terminated": 2,
     "withdrawn": 2,
     "suspended": 0,
-    "ongoing": 14,
+    "ongoing": 15,
     "withResults": 20,
     "byPhase": {
-      "phase3": {
-        "completed": 6,
-        "terminated": 0,
-        "total": 12,
-        "completionRatePct": 100
-      },
       "phase2": {
         "completed": 11,
         "terminated": 2,
-        "total": 18,
+        "total": 19,
         "completionRatePct": 85
       },
       "phase1": {
@@ -93,6 +87,12 @@
         "terminated": 0,
         "total": 6,
         "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 6,
+        "terminated": 0,
+        "total": 12,
+        "completionRatePct": 100
       }
     },
     "concluded": 26,
@@ -697,6 +697,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07200908",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07200908",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-MIRM-NCT05090891",
+      "ticker": "MIRM",
+      "date": "2027-07-30",
+      "title": "To Assess the Efficacy, Safety, and Tolerability of INCB000928 in Participants With Fibrodysplasia Ossificans Progressiva",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Fibrodysplasia Ossificans Progressiva (FOP) · 98 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05090891",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05090891",
       "origin": "registry",
       "status": "upcoming"
     },

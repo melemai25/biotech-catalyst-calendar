@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-18",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 69
+    "daysToNextCatalyst": 68
   },
   "trialStats": {
     "completed": 28,
@@ -70,17 +70,17 @@
     "ongoing": 2,
     "withResults": 21,
     "byPhase": {
-      "phase3": {
-        "completed": 10,
-        "terminated": 5,
-        "total": 17,
-        "completionRatePct": 67
-      },
       "other": {
         "completed": 1,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 10,
+        "terminated": 5,
+        "total": 17,
+        "completionRatePct": 67
       },
       "phase2": {
         "completed": 12,
@@ -101,21 +101,6 @@
   },
   "events": [
     {
-      "id": "ct-KYNB-NCT02652819",
-      "ticker": "KYNB",
-      "date": "2017-01-24",
-      "title": "FG-4592 for Treatment of Anemia in Subjects With Chronic Kidney Disease Not on Dialysis",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Anemia · 154 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02652819",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02652819",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-KYNB-NCT02652806",
       "ticker": "KYNB",
       "date": "2017-01-24",
@@ -127,6 +112,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT02652806",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02652806",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-KYNB-NCT02652819",
+      "ticker": "KYNB",
+      "date": "2017-01-24",
+      "title": "FG-4592 for Treatment of Anemia in Subjects With Chronic Kidney Disease Not on Dialysis",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Anemia · 154 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02652819",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02652819",
       "origin": "registry",
       "status": "past"
     },
@@ -428,21 +428,6 @@
       "source": "ClinicalTrials.gov NCT03941093",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03941093",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KYNB-0000950170-25-083676",
-      "ticker": "KYNB",
-      "date": "2025-06-09",
-      "title": "8-K filed: Material agreement, Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 5.02, 5.07, 9.01. Material agreement; Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/921299/000095017025083676/fgen-20250604.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

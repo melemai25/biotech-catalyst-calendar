@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 3,
   "phase2": 2,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-09-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 278
+    "daysToNextCatalyst": 277
   },
   "trialStats": {
     "completed": 7,
@@ -70,18 +70,6 @@
     "ongoing": 8,
     "withResults": 5,
     "byPhase": {
-      "phase2": {
-        "completed": 4,
-        "terminated": 1,
-        "total": 7,
-        "completionRatePct": 80
-      },
-      "phase1": {
-        "completed": 1,
-        "terminated": 1,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 1,
         "terminated": 0,
@@ -92,6 +80,18 @@
         "completed": 1,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 4,
+        "terminated": 1,
+        "total": 7,
+        "completionRatePct": 80
+      },
+      "phase1": {
+        "completed": 1,
+        "terminated": 1,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -158,36 +158,6 @@
       "source": "ClinicalTrials.gov NCT05980598",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05980598",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ASND-0001193125-25-137803",
-      "ticker": "ASND",
-      "date": "2025-06-09",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312525137803/d77858d6k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ASND-0001193125-25-137801",
-      "ticker": "ASND",
-      "date": "2025-06-09",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-09",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312525137801/d22089d6k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -1177,6 +1147,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526492203/d130094d6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ASND-0001193125-26-493920",
+      "ticker": "ASND",
+      "date": "2026-12-11",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-11",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526493920/d122456d6k.htm",
       "origin": "edgar",
       "status": "past"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 40,
   "phase3": 23,
   "phase2": 17,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,46 +53,46 @@
     "fcfMarginPct": 12.4,
     "marketCapUsd": null,
     "entityName": "INCYTE CORPORATION",
-    "activeTrials": 219,
-    "phase3Count": 50,
-    "phase2Count": 98,
+    "activeTrials": 220,
+    "phase3Count": 51,
+    "phase2Count": 97,
     "leadPhase": 4,
-    "upcomingCount": 38,
+    "upcomingCount": 39,
     "nextCatalystDate": "2026-12-26",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 15
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 144,
     "terminated": 68,
     "withdrawn": 11,
     "suspended": 0,
-    "ongoing": 66,
+    "ongoing": 67,
     "withResults": 128,
     "byPhase": {
-      "phase1": {
-        "completed": 48,
-        "terminated": 14,
-        "total": 80,
-        "completionRatePct": 77
-      },
       "phase2": {
         "completed": 67,
         "terminated": 44,
-        "total": 129,
+        "total": 128,
         "completionRatePct": 60
+      },
+      "phase1": {
+        "completed": 48,
+        "terminated": 14,
+        "total": 81,
+        "completionRatePct": 77
+      },
+      "phase3": {
+        "completed": 25,
+        "terminated": 9,
+        "total": 63,
+        "completionRatePct": 74
       },
       "other": {
         "completed": 4,
         "terminated": 1,
         "total": 18,
         "completionRatePct": 80
-      },
-      "phase3": {
-        "completed": 25,
-        "terminated": 9,
-        "total": 62,
-        "completionRatePct": 74
       }
     },
     "concluded": 223,
@@ -191,21 +191,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT02431260",
-      "ticker": "INCY",
-      "date": "2018-01-31",
-      "title": "An Open-Label, Dose-Escalation Study of INCB054329 in Patients With Advanced Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Solid Tumors and Hematologic Malignancy · 69 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02431260",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02431260",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT02953678",
       "ticker": "INCY",
       "date": "2018-01-31",
@@ -217,6 +202,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02953678",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02953678",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT02431260",
+      "ticker": "INCY",
+      "date": "2018-01-31",
+      "title": "An Open-Label, Dose-Escalation Study of INCB054329 in Patients With Advanced Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Solid Tumors and Hematologic Malignancy · 69 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02431260",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02431260",
       "origin": "registry",
       "status": "past"
     },
@@ -1151,21 +1151,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT02872714",
-      "ticker": "INCY",
-      "date": "2022-02-01",
-      "title": "A Study to Evaluate the Efficacy and Safety of Pemigatinib (INCB054828) in Subjects With Urothelial Carcinoma - (FIGHT-201)",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "UC (Urothelial Cancer) · 263 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02872714",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02872714",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT02924376",
       "ticker": "INCY",
       "date": "2022-02-01",
@@ -1177,6 +1162,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02924376",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02924376",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT02872714",
+      "ticker": "INCY",
+      "date": "2022-02-01",
+      "title": "A Study to Evaluate the Efficacy and Safety of Pemigatinib (INCB054828) in Subjects With Urothelial Carcinoma - (FIGHT-201)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "UC (Urothelial Cancer) · 263 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02872714",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02872714",
       "origin": "registry",
       "status": "past"
     },
@@ -2906,21 +2906,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT05888844",
-      "ticker": "INCY",
-      "date": "2026-09-28",
-      "title": "A Study to Evaluate INCB099280 in Participants With Advanced Cutaneous Squamous Cell Carcinoma",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Cutaneous Squamous Cell Carcinoma · 63 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05888844",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05888844",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT06516965",
       "ticker": "INCY",
       "date": "2026-09-28",
@@ -2932,6 +2917,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06516965",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06516965",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT05888844",
+      "ticker": "INCY",
+      "date": "2026-09-28",
+      "title": "A Study to Evaluate INCB099280 in Participants With Advanced Cutaneous Squamous Cell Carcinoma",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Cutaneous Squamous Cell Carcinoma · 63 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05888844",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05888844",
       "origin": "registry",
       "status": "past"
     },
@@ -3088,7 +3088,7 @@
     {
       "id": "ct-INCY-NCT05851443",
       "ticker": "INCY",
-      "date": "2026-11-20",
+      "date": "2026-11-18",
       "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Inadequately Controlled Moderate to Severe Asthma",
       "type": "Trial Milestone",
       "phase": "Phase 2",
@@ -3311,21 +3311,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-INCY-NCT05090891",
-      "ticker": "INCY",
-      "date": "2027-07-30",
-      "title": "To Assess the Efficacy, Safety, and Tolerability of INCB000928 in Participants With Fibrodysplasia Ossificans Progressiva",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Fibrodysplasia Ossificans Progressiva (FOP) · 98 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05090891",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05090891",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-INCY-NCT06465433",
       "ticker": "INCY",
       "date": "2027-08-29",
@@ -3397,6 +3382,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07214779",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07214779",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-INCY-NCT07989059",
+      "ticker": "INCY",
+      "date": "2027-10-18",
+      "title": "A Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of INCA039234 Following Subcutaneous Administration in Healthy Adult Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 60 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07989059",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07989059",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -3667,6 +3667,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06615050",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06615050",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-INCY-NCT07989449",
+      "ticker": "INCY",
+      "date": "2031-01-31",
+      "title": "A Study to Evaluate INCA033989 Versus Best Available Therapy in Participants With Myelofibrosis and a CALR Mutation Previously Treated With JAK Inhibitors",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Myelofibrosis · 406 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07989449",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07989449",
       "origin": "registry",
       "status": "upcoming"
     },

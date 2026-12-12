@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -67,39 +67,39 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526472631/d159724d424b5.htm"
       }
     ],
-    "activeTrials": 11,
+    "activeTrials": 12,
     "phase3Count": 0,
     "phase2Count": 3,
     "leadPhase": 2,
-    "upcomingCount": 5,
+    "upcomingCount": 6,
     "nextCatalystDate": "2027-01-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 27
+    "daysToNextCatalyst": 26
   },
   "trialStats": {
     "completed": 8,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 4,
+    "ongoing": 5,
     "withResults": 0,
     "byPhase": {
       "phase1": {
         "completed": 7,
         "terminated": 0,
-        "total": 8,
+        "total": 9,
         "completionRatePct": 100
-      },
-      "other": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
       },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -541,6 +541,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001815442&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-KYMR-NCT07990203",
+      "ticker": "KYMR",
+      "date": "2027-01-15",
+      "title": "A Clinical Trial to Look at How KT-621 is Absorbed, Processed, and Eliminated From The Body in Healthy Male Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 12 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07990203",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07990203",
+      "origin": "registry",
       "status": "upcoming"
     },
     {

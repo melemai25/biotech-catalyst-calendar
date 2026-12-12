@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 5,
   "phase2": 0,
-  "generatedDate": "2026-12-11",
+  "generatedDate": "2026-12-12",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,29 +53,23 @@
     "fcfMarginPct": -41.3,
     "marketCapUsd": null,
     "entityName": "INSMED INC",
-    "activeTrials": 33,
-    "phase3Count": 11,
+    "activeTrials": 34,
+    "phase3Count": 12,
     "phase2Count": 10,
     "leadPhase": 3,
-    "upcomingCount": 8,
+    "upcomingCount": 9,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 20
+    "daysToNextCatalyst": 19
   },
   "trialStats": {
     "completed": 36,
     "terminated": 3,
     "withdrawn": 1,
     "suspended": 0,
-    "ongoing": 11,
+    "ongoing": 12,
     "withResults": 17,
     "byPhase": {
-      "phase2": {
-        "completed": 13,
-        "terminated": 3,
-        "total": 16,
-        "completionRatePct": 81
-      },
       "phase1": {
         "completed": 14,
         "terminated": 0,
@@ -85,7 +79,7 @@
       "phase3": {
         "completed": 9,
         "terminated": 0,
-        "total": 15,
+        "total": 16,
         "completionRatePct": 100
       },
       "other": {
@@ -93,6 +87,12 @@
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 13,
+        "terminated": 3,
+        "total": 16,
+        "completionRatePct": 81
       }
     },
     "concluded": 40,
@@ -862,6 +862,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07805785",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07805785",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-INSM-NCT07987382",
+      "ticker": "INSM",
+      "date": "2030-12-23",
+      "title": "An Open-Label Extension (OLE) Study of Treprostinil Palmitil Inhalation Powder (TPIP) for Treatment of Pulmonary Arterial Hypertension (PAH)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Pulmonary Arterial Hypertension · 344 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07987382",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07987382",
       "origin": "registry",
       "status": "upcoming"
     },
