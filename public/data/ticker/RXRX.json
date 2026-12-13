@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-12",
+  "generatedDate": "2026-12-13",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 31
+    "daysToNextCatalyst": 30
   },
   "trialStats": {
     "completed": 1,
@@ -130,21 +130,6 @@
       "source": "ClinicalTrials.gov NCT06536465",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06536465",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RXRX-0001193125-25-138138",
-      "ticker": "RXRX",
-      "date": "2025-06-10",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 2.05, 7.01, 9.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-10",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000119312525138138/d80288d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
