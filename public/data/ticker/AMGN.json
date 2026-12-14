@@ -11,7 +11,7 @@
   "activeTrials": 66,
   "phase3": 49,
   "phase2": 17,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": 24.6,
     "marketCapUsd": null,
     "entityName": "Amgen Inc.",
-    "activeTrials": 139,
+    "activeTrials": 138,
     "phase3Count": 49,
     "phase2Count": 30,
     "leadPhase": 4,
     "upcomingCount": 30,
     "nextCatalystDate": "2027-01-21",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 39
+    "daysToNextCatalyst": 38
   },
   "trialStats": {
     "completed": 283,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 66
   },
   "events": [
-    {
-      "id": "ct-AMGN-NCT02437916",
-      "ticker": "AMGN",
-      "date": "2016-12-12",
-      "title": "Safety Study of AMG 228 to Treat Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Malignancy, Advanced Solid Tumors, Cancer · 30 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02437916",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02437916",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-AMGN-NCT01744782",
       "ticker": "AMGN",

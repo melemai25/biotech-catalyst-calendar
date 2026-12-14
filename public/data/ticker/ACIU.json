@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "CHF",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 2
+    "daysToNextCatalyst": 1
   },
   "trialStats": {
     "completed": 2,
@@ -122,21 +122,6 @@
       "source": "ClinicalTrials.gov NCT04445831",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04445831",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ACIU-0000950103-25-007254",
-      "ticker": "ACIU",
-      "date": "2025-06-11",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651625/000095010325007254/dp230006_6k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

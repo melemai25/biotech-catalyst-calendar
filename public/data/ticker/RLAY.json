@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 52
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 1,
@@ -107,21 +107,6 @@
       "source": "ClinicalTrials.gov NCT05759949",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05759949",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RLAY-0001193125-25-139146",
-      "ticker": "RLAY",
-      "date": "2025-06-11",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312525139146/d948938d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

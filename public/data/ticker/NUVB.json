@@ -11,7 +11,7 @@
   "activeTrials": 8,
   "phase3": 4,
   "phase2": 4,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 31
+    "daysToNextCatalyst": 30
   },
   "trialStats": {
     "completed": 4,
@@ -233,21 +233,6 @@
       "source": "ClinicalTrials.gov NCT04919811",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04919811",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-NUVB-0001193125-25-139164",
-      "ticker": "NUVB",
-      "date": "2025-06-11",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1811063/000119312525139164/d932856d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

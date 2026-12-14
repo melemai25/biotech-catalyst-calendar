@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-22",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 71
+    "daysToNextCatalyst": 70
   },
   "trialStats": {
     "completed": 4,
@@ -152,21 +152,6 @@
       "source": "ClinicalTrials.gov NCT03633799",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03633799",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AWHL-0001641172-25-014701",
-      "ticker": "AWHL",
-      "date": "2025-06-11",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/926617/000164117225014701/form8-k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

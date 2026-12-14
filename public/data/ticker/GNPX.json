@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 367
+    "daysToNextCatalyst": 366
   },
   "trialStats": {
     "completed": 0,
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT05062980",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05062980",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GNPX-0001437749-25-020102",
-      "ticker": "GNPX",
-      "date": "2025-06-11",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 8.01, 9.01. Material agreement; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1595248/000143774925020102/gnpx20250606c_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

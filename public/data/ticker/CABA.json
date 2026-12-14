@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-28",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 46
+    "daysToNextCatalyst": 45
   },
   "trialStats": {
     "completed": 0,
@@ -94,21 +94,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-CABA-0001193125-25-138737",
-      "ticker": "CABA",
-      "date": "2025-06-11",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.02, 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000119312525138737/d78097d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-CABA-0001193125-25-139517",
       "ticker": "CABA",

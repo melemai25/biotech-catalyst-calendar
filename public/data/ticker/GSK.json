@@ -11,7 +11,7 @@
   "activeTrials": 135,
   "phase3": 72,
   "phase2": 63,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "GBP",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 19,
     "nextCatalystDate": "2026-12-25",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 12
+    "daysToNextCatalyst": 11
   },
   "trialStats": {
     "completed": 378,
@@ -997,36 +997,6 @@
       "source": "ClinicalTrials.gov NCT05382312",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05382312",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006822",
-      "ticker": "GSK",
-      "date": "2025-06-11",
-      "title": "6-K filed: Corporate announcement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Corporate announcement. DIRECTOR/PDMR SHAREHOLDING.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006822/a2664m.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-006802",
-      "ticker": "GSK",
-      "date": "2025-06-11",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TRANSACTION IN OWN SHARES.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425006802/a2842m.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-13",
+  "generatedDate": "2026-12-14",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 229
+    "daysToNextCatalyst": 228
   },
   "trialStats": {
     "completed": 10,
@@ -158,21 +158,6 @@
       "source": "ClinicalTrials.gov NCT04215146",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04215146",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ONCY-0001129928-25-000038",
-      "ticker": "ONCY",
-      "date": "2025-06-11",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1129928/000112992825000038/form6kceoannouncement.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
