@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-01-17",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 33
   },
   "trialStats": {
     "completed": 0,
@@ -454,6 +454,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-03",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526486956/d175912d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-TNGX-0001193125-26-496187",
+      "ticker": "TNGX",
+      "date": "2026-12-14",
+      "title": "8-K/A filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K/A, items 5.02. Leadership change. 8-K/A.",
+      "result": null,
+      "source": "SEC EDGAR 8-K/A 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819133/000119312526496187/d161794d8ka.htm",
       "origin": "edgar",
       "status": "past"
     },

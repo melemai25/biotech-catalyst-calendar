@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 1,
     "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 6,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 5,
+    "nextCatalystDate": "2027-02-17",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 64
   },
   "trialStats": {
     "completed": 4,
@@ -392,7 +392,7 @@
       "source": "ClinicalTrials.gov NCT06816992",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06816992",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-ORIC-next-earnings",

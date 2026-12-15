@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -65,10 +65,10 @@
     "phase3Count": 1,
     "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 2,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 1,
+    "nextCatalystDate": "2027-01-19",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 35
   },
   "trialStats": {
     "completed": 0,
@@ -78,15 +78,15 @@
     "ongoing": 1,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 1,
+        "total": 1,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
         "total": 1,
         "completionRatePct": null
       }
@@ -469,7 +469,7 @@
       "source": "ClinicalTrials.gov NCT06274801",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06274801",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-GOSS-next-earnings",

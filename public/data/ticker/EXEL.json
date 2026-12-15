@@ -11,7 +11,7 @@
   "activeTrials": 11,
   "phase3": 9,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 11,
     "phase2Count": 4,
     "leadPhase": 4,
-    "upcomingCount": 13,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 12,
+    "nextCatalystDate": "2027-01-21",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 37
   },
   "trialStats": {
     "completed": 18,
@@ -70,12 +70,6 @@
     "ongoing": 23,
     "withResults": 15,
     "byPhase": {
-      "phase3": {
-        "completed": 4,
-        "terminated": 1,
-        "total": 15,
-        "completionRatePct": 80
-      },
       "phase1": {
         "completed": 10,
         "terminated": 11,
@@ -87,6 +81,12 @@
         "terminated": 2,
         "total": 8,
         "completionRatePct": 67
+      },
+      "phase3": {
+        "completed": 4,
+        "terminated": 1,
+        "total": 15,
+        "completionRatePct": 80
       },
       "other": {
         "completed": 0,
@@ -533,7 +533,7 @@
       "source": "ClinicalTrials.gov NCT05678673",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05678673",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-EXEL-next-earnings",

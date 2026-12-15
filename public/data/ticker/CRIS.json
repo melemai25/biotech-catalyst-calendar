@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 62
+    "daysToNextCatalyst": 61
   },
   "trialStats": {
     "completed": 8,
@@ -429,6 +429,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926131051/tm2630388d1_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CRIS-0001104659-26-136781",
+      "ticker": "CRIS",
+      "date": "2026-12-14",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926136781/tm2631835d1_8k.htm",
       "origin": "edgar",
       "status": "past"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-28",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 45
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 0,
@@ -70,16 +70,16 @@
     "ongoing": 6,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 4,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       },
       "phase1": {
@@ -94,21 +94,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-CABA-0001193125-25-139517",
-      "ticker": "CABA",
-      "date": "2025-06-12",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000119312525139517/d828604d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-CABA-0000950170-25-104570",
       "ticker": "CABA",
@@ -376,6 +361,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-20261109.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CABA-0001193125-26-495254",
+      "ticker": "CABA",
+      "date": "2026-12-14",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

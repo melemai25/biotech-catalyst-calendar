@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 30
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 2,
@@ -182,21 +182,6 @@
       "source": "ClinicalTrials.gov NCT05128942",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05128942",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SPRB-0000950170-25-085144",
-      "ticker": "SPRB",
-      "date": "2025-06-12",
-      "title": "8-K filed: Listing / standard notice, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 3.01, 8.01, 9.01. Listing / standard notice; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1683553/000095017025085144/sprb-20250609.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

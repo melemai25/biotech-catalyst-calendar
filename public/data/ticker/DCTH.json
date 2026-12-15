@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 2,
     "phase2Count": 3,
     "leadPhase": 3,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2027-01-18",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 3,
@@ -70,16 +70,16 @@
     "ongoing": 6,
     "withResults": 1,
     "byPhase": {
-      "phase3": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 1,
         "terminated": 1,
         "total": 5,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 4,
         "completionRatePct": null
       },
       "other": {
@@ -317,7 +317,7 @@
       "source": "ClinicalTrials.gov NCT06607458",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06607458",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-DCTH-next-earnings",

@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 7,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 26,
     "phase2Count": 5,
     "leadPhase": 4,
-    "upcomingCount": 12,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 10,
+    "nextCatalystDate": "2027-01-11",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 27
   },
   "trialStats": {
     "completed": 20,
@@ -76,12 +76,6 @@
         "total": 28,
         "completionRatePct": 94
       },
-      "phase2": {
-        "completed": 3,
-        "terminated": 1,
-        "total": 5,
-        "completionRatePct": 75
-      },
       "other": {
         "completed": 1,
         "terminated": 0,
@@ -93,6 +87,12 @@
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 3,
+        "terminated": 1,
+        "total": 5,
+        "completionRatePct": 75
       }
     },
     "concluded": 22,
@@ -668,7 +668,7 @@
       "source": "ClinicalTrials.gov NCT06413433",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06413433",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-AXSM-NCT06568367",
@@ -683,7 +683,7 @@
       "source": "ClinicalTrials.gov NCT06568367",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06568367",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-AXSM-next-earnings",
@@ -698,6 +698,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579428&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AXSM-NCT06878976",
+      "ticker": "AXSM",
+      "date": "2027-12-15",
+      "title": "A Study to Assess the Long-term Safety and Efficacy of Solriamfetol in Subjects With Binge Eating Disorder",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Binge-Eating Disorder · 236 participants · Status: Enrolling By Invitation",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06878976",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06878976",
+      "origin": "registry",
       "status": "upcoming"
     },
     {
@@ -727,21 +742,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07773883",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07773883",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-AXSM-NCT06878976",
-      "ticker": "AXSM",
-      "date": "2027-12-15",
-      "title": "A Study to Assess the Long-term Safety and Efficacy of Solriamfetol in Subjects With Binge Eating Disorder",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Binge-Eating Disorder · 236 participants · Status: Enrolling By Invitation",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06878976",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06878976",
       "origin": "registry",
       "status": "upcoming"
     },

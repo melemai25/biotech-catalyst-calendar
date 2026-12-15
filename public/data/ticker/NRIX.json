@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 30
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 3,
@@ -137,21 +137,6 @@
       "source": "ClinicalTrials.gov NCT06691828",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06691828",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-NRIX-0001549595-25-000086",
-      "ticker": "NRIX",
-      "date": "2025-06-12",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1549595/000154959525000086/nrix-20250612.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

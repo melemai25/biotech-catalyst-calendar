@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-09",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 6,
@@ -76,6 +76,12 @@
         "total": 8,
         "completionRatePct": 86
       },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
       "phase1": {
         "completed": 0,
         "terminated": 0,
@@ -83,12 +89,6 @@
         "completionRatePct": null
       },
       "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
-      "other": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
@@ -472,6 +472,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926130730/capr-20261120x8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CAPR-0001104659-26-136787",
+      "ticker": "CAPR",
+      "date": "2026-12-14",
+      "title": "8-K filed: Leadership change, Reg FD disclosure",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 7.01, 9.01. Leadership change; Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-20261211x8k.htm",
       "origin": "edgar",
       "status": "past"
     },

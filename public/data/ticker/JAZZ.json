@@ -11,7 +11,7 @@
   "activeTrials": 13,
   "phase3": 7,
   "phase2": 6,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 20,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 17
+    "daysToNextCatalyst": 16
   },
   "trialStats": {
     "completed": 133,
@@ -68,19 +68,19 @@
     "withdrawn": 11,
     "suspended": 0,
     "ongoing": 34,
-    "withResults": 113,
+    "withResults": 114,
     "byPhase": {
-      "phase2": {
-        "completed": 40,
-        "terminated": 12,
-        "total": 67,
-        "completionRatePct": 77
-      },
       "phase3": {
         "completed": 56,
         "terminated": 10,
         "total": 74,
         "completionRatePct": 85
+      },
+      "phase2": {
+        "completed": 40,
+        "terminated": 12,
+        "total": 67,
+        "completionRatePct": 77
       },
       "other": {
         "completed": 18,
@@ -97,7 +97,7 @@
     },
     "concluded": 172,
     "completionRatePct": 77,
-    "resultsPostedPct": 85
+    "resultsPostedPct": 86
   },
   "events": [
     {
@@ -1159,7 +1159,7 @@
       "phase": "Phase 4",
       "estimated": false,
       "summary": "Tuberous Sclerosis Complex Associated Neuropsychiatric Disease · 79 participants · Status: Completed",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05864846",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05864846",
       "origin": "registry",

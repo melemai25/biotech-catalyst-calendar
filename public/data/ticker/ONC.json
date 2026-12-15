@@ -11,7 +11,7 @@
   "activeTrials": 27,
   "phase3": 15,
   "phase2": 12,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 52,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 17
+    "daysToNextCatalyst": 16
   },
   "trialStats": {
     "completed": 6,
@@ -70,28 +70,28 @@
     "ongoing": 59,
     "withResults": 1,
     "byPhase": {
-      "phase1": {
-        "completed": 5,
-        "terminated": 5,
-        "total": 38,
-        "completionRatePct": 50
-      },
-      "phase3": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 17,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 14,
         "completionRatePct": null
       },
+      "phase1": {
+        "completed": 5,
+        "terminated": 5,
+        "total": 38,
+        "completionRatePct": 50
+      },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 17,
         "completionRatePct": null
       }
     },
@@ -521,21 +521,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT06637501",
-      "ticker": "ONC",
-      "date": "2026-11-15",
-      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06637501",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ONC-NCT04973605",
       "ticker": "ONC",
       "date": "2026-11-15",
@@ -547,6 +532,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04973605",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04973605",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ONC-NCT06637501",
+      "ticker": "ONC",
+      "date": "2026-11-15",
+      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06637501",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
       "origin": "registry",
       "status": "past"
     },
@@ -581,21 +581,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT04170283",
-      "ticker": "ONC",
-      "date": "2026-12-31",
-      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04170283",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06625593",
       "ticker": "ONC",
       "date": "2026-12-31",
@@ -607,6 +592,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06625593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT04170283",
+      "ticker": "ONC",
+      "date": "2026-12-31",
+      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04170283",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -956,6 +956,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-ONC-NCT06589596",
+      "ticker": "ONC",
+      "date": "2028-08-31",
+      "title": "An Investigational Study of BGB-58067 As a Single Agent and in Combination With Anticancer Agents in Participants With Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 695 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06589596",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06589596",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-ONC-NCT06742996",
       "ticker": "ONC",
       "date": "2028-08-31",
@@ -986,17 +1001,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06589596",
+      "id": "ct-ONC-NCT06598800",
       "ticker": "ONC",
-      "date": "2028-08-31",
-      "title": "An Investigational Study of BGB-58067 As a Single Agent and in Combination With Anticancer Agents in Participants With Advanced Solid Tumors",
+      "date": "2028-09-30",
+      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 695 participants · Status: Recruiting",
+      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06589596",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06589596",
+      "source": "ClinicalTrials.gov NCT06598800",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1027,21 +1042,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07619287",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-ONC-NCT06598800",
-      "ticker": "ONC",
-      "date": "2028-09-30",
-      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06598800",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1166,21 +1166,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06943872",
-      "ticker": "ONC",
-      "date": "2029-09-30",
-      "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 630 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06943872",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06943872",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07222267",
       "ticker": "ONC",
       "date": "2029-09-30",
@@ -1196,17 +1181,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07881211",
+      "id": "ct-ONC-NCT06943872",
       "ticker": "ONC",
-      "date": "2029-10-31",
-      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0050 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
+      "date": "2029-09-30",
+      "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
       "type": "Trial Milestone",
-      "phase": "Phase 1",
+      "phase": "Phase 3",
       "estimated": false,
-      "summary": "Diffuse Large B-Cell Lymphoma, B-Cell Malignancies · 70 participants · Status: Not Yet Recruiting",
+      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 630 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07881211",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07881211",
+      "source": "ClinicalTrials.gov NCT06943872",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06943872",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1226,17 +1211,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07811271",
+      "id": "ct-ONC-NCT07881211",
       "ticker": "ONC",
-      "date": "2029-11-30",
-      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
+      "date": "2029-10-31",
+      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0050 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
+      "summary": "Diffuse Large B-Cell Lymphoma, B-Cell Malignancies · 70 participants · Status: Not Yet Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07811271",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
+      "source": "ClinicalTrials.gov NCT07881211",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07881211",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1267,6 +1252,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06970743",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06970743",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT07811271",
+      "ticker": "ONC",
+      "date": "2029-11-30",
+      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07811271",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
       "origin": "registry",
       "status": "upcoming"
     },

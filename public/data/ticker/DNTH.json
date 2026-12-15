@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -71,10 +71,10 @@
     "phase3Count": 2,
     "phase2Count": 2,
     "leadPhase": 3,
-    "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 3,
+    "nextCatalystDate": "2027-01-11",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 27
   },
   "trialStats": {
     "completed": 0,
@@ -358,6 +358,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-DNTH-0001193125-26-495213",
+      "ticker": "DNTH",
+      "date": "2026-12-14",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000119312526495213/d176741d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-DNTH-NCT06537999",
       "ticker": "DNTH",
       "date": "2026-12-15",
@@ -370,7 +385,7 @@
       "source": "ClinicalTrials.gov NCT06537999",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06537999",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-DNTH-next-earnings",

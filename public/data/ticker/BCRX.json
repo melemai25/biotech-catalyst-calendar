@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 7,
     "phase2Count": 9,
     "leadPhase": 3,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2027-01-13",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 37,
@@ -70,6 +70,12 @@
     "ongoing": 4,
     "withResults": 21,
     "byPhase": {
+      "phase2": {
+        "completed": 18,
+        "terminated": 6,
+        "total": 24,
+        "completionRatePct": 75
+      },
       "phase1": {
         "completed": 12,
         "terminated": 2,
@@ -81,12 +87,6 @@
         "terminated": 3,
         "total": 14,
         "completionRatePct": 70
-      },
-      "phase2": {
-        "completed": 18,
-        "terminated": 6,
-        "total": 24,
-        "completionRatePct": 75
       },
       "other": {
         "completed": 0,
@@ -788,7 +788,7 @@
       "source": "ClinicalTrials.gov NCT06539507",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06539507",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-BCRX-next-earnings",

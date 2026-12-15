@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 3,
     "phase2Count": 4,
     "leadPhase": 3,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2027-01-08",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 24
   },
   "trialStats": {
     "completed": 11,
@@ -70,6 +70,12 @@
     "ongoing": 3,
     "withResults": 4,
     "byPhase": {
+      "phase3": {
+        "completed": 5,
+        "terminated": 0,
+        "total": 5,
+        "completionRatePct": 100
+      },
       "other": {
         "completed": 2,
         "terminated": 0,
@@ -81,12 +87,6 @@
         "terminated": 1,
         "total": 8,
         "completionRatePct": 80
-      },
-      "phase3": {
-        "completed": 5,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": 100
       },
       "phase1": {
         "completed": 0,
@@ -428,7 +428,7 @@
       "source": "ClinicalTrials.gov NCT07015437",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07015437",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-CERS-next-earnings",

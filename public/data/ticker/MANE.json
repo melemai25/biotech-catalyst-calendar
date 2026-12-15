@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 3,
     "phase2Count": 3,
     "leadPhase": 3,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2027-02-09",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 1,
@@ -70,16 +70,16 @@
     "ongoing": 4,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 1,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 3,
         "completionRatePct": null
       }
     },
@@ -296,7 +296,7 @@
       "source": "ClinicalTrials.gov NCT06972264",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06972264",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-MANE-next-earnings",

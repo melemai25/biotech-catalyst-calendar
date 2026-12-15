@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -65,10 +65,10 @@
     "phase3Count": 0,
     "phase2Count": 2,
     "leadPhase": 2,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 2,
+    "nextCatalystDate": "2027-02-18",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 65
   },
   "trialStats": {
     "completed": 0,
@@ -394,7 +394,7 @@
       "source": "ClinicalTrials.gov NCT05456256",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05456256",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-LTRN-next-earnings",

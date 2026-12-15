@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 54
+    "daysToNextCatalyst": 53
   },
   "trialStats": {
     "completed": 474,
@@ -70,29 +70,29 @@
     "ongoing": 2,
     "withResults": 264,
     "byPhase": {
-      "phase3": {
-        "completed": 280,
-        "terminated": 12,
-        "total": 297,
-        "completionRatePct": 96
-      },
       "other": {
         "completed": 143,
         "terminated": 7,
         "total": 154,
         "completionRatePct": 95
       },
-      "phase2": {
-        "completed": 31,
-        "terminated": 2,
-        "total": 35,
-        "completionRatePct": 94
+      "phase3": {
+        "completed": 280,
+        "terminated": 12,
+        "total": 297,
+        "completionRatePct": 96
       },
       "phase1": {
         "completed": 20,
         "terminated": 0,
         "total": 20,
         "completionRatePct": 100
+      },
+      "phase2": {
+        "completed": 31,
+        "terminated": 2,
+        "total": 35,
+        "completionRatePct": 94
       }
     },
     "concluded": 504,
@@ -398,21 +398,6 @@
       "source": "ClinicalTrials.gov NCT05560646",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05560646",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-OGN-0001104659-25-058900",
-      "ticker": "OGN",
-      "date": "2025-06-12",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07, 9.01. Leadership change. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821825/000110465925058900/tm2517792d2_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 0,
     "phase2Count": 4,
     "leadPhase": 2,
-    "upcomingCount": 7,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 6,
+    "nextCatalystDate": "2027-01-12",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 0,
@@ -464,6 +464,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-CGEM-0001193125-26-495209",
+      "ticker": "CGEM",
+      "date": "2026-12-14",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526495209/cgem-20261213.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-CGEM-NCT06613360",
       "ticker": "CGEM",
       "date": "2026-12-15",
@@ -476,7 +491,7 @@
       "source": "ClinicalTrials.gov NCT06613360",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06613360",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-CGEM-next-earnings",

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 1,
@@ -82,18 +82,18 @@
     "withdrawn": 0,
     "suspended": 0,
     "ongoing": 3,
-    "withResults": 2,
+    "withResults": 3,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 2,
-        "total": 6,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 0,
         "terminated": 1,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 1,
+        "terminated": 2,
+        "total": 6,
         "completionRatePct": null
       }
     },
@@ -186,7 +186,7 @@
       "phase": "Phase 2/Phase 3",
       "estimated": false,
       "summary": "Neurofibromatosis Type 2 · 25 participants · Status: Terminated",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05130866",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05130866",
       "origin": "registry",

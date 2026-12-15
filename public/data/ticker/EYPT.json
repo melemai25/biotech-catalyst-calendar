@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 31
+    "daysToNextCatalyst": 30
   },
   "trialStats": {
     "completed": 10,
@@ -82,16 +82,16 @@
         "total": 6,
         "completionRatePct": 83
       },
-      "other": {
-        "completed": 1,
-        "terminated": 1,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 1,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 1,
+        "terminated": 1,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -712,6 +712,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-02",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526485186/eypt-20261201.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-EYPT-0001193125-26-495226",
+      "ticker": "EYPT",
+      "date": "2026-12-14",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-20261214.htm",
       "origin": "edgar",
       "status": "past"
     },

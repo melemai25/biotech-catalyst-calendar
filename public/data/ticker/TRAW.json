@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -71,10 +71,10 @@
     "phase3Count": 3,
     "phase2Count": 5,
     "leadPhase": 3,
-    "upcomingCount": 2,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 1,
+    "nextCatalystDate": "2027-02-15",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 62
   },
   "trialStats": {
     "completed": 25,
@@ -84,17 +84,17 @@
     "ongoing": 5,
     "withResults": 1,
     "byPhase": {
-      "phase1": {
-        "completed": 13,
-        "terminated": 2,
-        "total": 18,
-        "completionRatePct": 87
-      },
       "phase3": {
         "completed": 3,
         "terminated": 1,
         "total": 4,
         "completionRatePct": 75
+      },
+      "phase1": {
+        "completed": 13,
+        "terminated": 2,
+        "total": 18,
+        "completionRatePct": 87
       },
       "phase2": {
         "completed": 9,
@@ -706,7 +706,7 @@
       "source": "ClinicalTrials.gov NCT07371650",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07371650",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-TRAW-next-earnings",

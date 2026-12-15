@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 2,
     "phase2Count": 6,
     "leadPhase": 3,
-    "upcomingCount": 2,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 1,
+    "nextCatalystDate": "2027-02-07",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 54
   },
   "trialStats": {
     "completed": 16,
@@ -70,17 +70,17 @@
     "ongoing": 3,
     "withResults": 9,
     "byPhase": {
-      "phase1": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 8,
         "terminated": 3,
         "total": 11,
         "completionRatePct": 73
+      },
+      "phase1": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       },
       "phase2": {
         "completed": 6,
@@ -473,7 +473,7 @@
       "source": "ClinicalTrials.gov NCT06298955",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06298955",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-OMER-next-earnings",

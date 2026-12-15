@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 62
+    "daysToNextCatalyst": 61
   },
   "trialStats": {
     "completed": 6,
@@ -70,17 +70,17 @@
     "ongoing": 4,
     "withResults": 6,
     "byPhase": {
-      "phase3": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 4,
         "terminated": 0,
         "total": 5,
         "completionRatePct": 100
+      },
+      "phase3": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 5,
+        "completionRatePct": null
       }
     },
     "concluded": 6,
@@ -176,21 +176,6 @@
       "source": "ClinicalTrials.gov NCT05188729",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05188729",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-VRCA-0001193125-25-139959",
-      "ticker": "VRCA",
-      "date": "2025-06-12",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1660334/000119312525139959/d949783d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,27 +53,27 @@
     "fcfMarginPct": -271.6,
     "marketCapUsd": null,
     "entityName": "Beam Therapeutics Inc.",
-    "activeTrials": 5,
+    "activeTrials": 6,
     "phase3Count": 0,
-    "phase2Count": 4,
+    "phase2Count": 5,
     "leadPhase": 2,
     "upcomingCount": 5,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "nextCatalystDate": "2027-01-14",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 30
   },
   "trialStats": {
     "completed": 0,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 6,
+    "ongoing": 7,
     "withResults": 0,
     "byPhase": {
       "phase2": {
         "completed": 0,
         "terminated": 0,
-        "total": 4,
+        "total": 5,
         "completionRatePct": null
       },
       "phase1": {
@@ -272,7 +272,7 @@
       "source": "ClinicalTrials.gov NCT05885464",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05885464",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-BEAM-next-earnings",
@@ -331,6 +331,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06389877",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06389877",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BEAM-NCT07993401",
+      "ticker": "BEAM",
+      "date": "2030-05-30",
+      "title": "A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU)",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Phenylketonuria (PKU) · 86 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07993401",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07993401",
       "origin": "registry",
       "status": "upcoming"
     }

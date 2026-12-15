@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -71,10 +71,10 @@
     "phase3Count": 3,
     "phase2Count": 4,
     "leadPhase": 3,
-    "upcomingCount": 3,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 1,
+    "nextCatalystDate": "2027-01-16",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 32
   },
   "trialStats": {
     "completed": 27,
@@ -84,11 +84,11 @@
     "ongoing": 2,
     "withResults": 4,
     "byPhase": {
-      "phase2": {
-        "completed": 2,
-        "terminated": 2,
-        "total": 5,
-        "completionRatePct": 50
+      "phase1": {
+        "completed": 23,
+        "terminated": 1,
+        "total": 25,
+        "completionRatePct": 96
       },
       "phase3": {
         "completed": 2,
@@ -96,11 +96,11 @@
         "total": 3,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 23,
-        "terminated": 1,
-        "total": 25,
-        "completionRatePct": 96
+      "phase2": {
+        "completed": 2,
+        "terminated": 2,
+        "total": 5,
+        "completionRatePct": 50
       }
     },
     "concluded": 31,
@@ -694,21 +694,6 @@
       "status": "past"
     },
     {
-      "id": "ct-AVIR-NCT07728487",
-      "ticker": "AVIR",
-      "date": "2026-12-15",
-      "title": "Study of AT-587 in Healthy Subjects",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Hepatitis E · 62 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07728487",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07728487",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-AVIR-NCT07037277",
       "ticker": "AVIR",
       "date": "2026-12-15",
@@ -721,7 +706,22 @@
       "source": "ClinicalTrials.gov NCT07037277",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07037277",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "ct-AVIR-NCT07728487",
+      "ticker": "AVIR",
+      "date": "2026-12-15",
+      "title": "Study of AT-587 in Healthy Subjects",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Hepatitis E · 62 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07728487",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07728487",
+      "origin": "registry",
+      "status": "past"
     },
     {
       "id": "edgar-AVIR-next-earnings",

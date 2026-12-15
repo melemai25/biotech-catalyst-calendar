@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-25",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 42
+    "daysToNextCatalyst": 41
   },
   "trialStats": {
     "completed": 0,
@@ -345,7 +345,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Endometrial Adenocarcinoma · 350 participants · Status: Recruiting",
+      "summary": "Endometrial Adenocarcinoma · 350 participants · Status: Active Not Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT05548296",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05548296",

@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-14",
+  "generatedDate": "2026-12-15",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -58,7 +58,7 @@
         "date": "2026-10-22",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1724521/000119312526428916/d117931d424b5.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1724521/000119312526428916/d117931dexfilingfees.htm"
       },
       {
         "date": "2026-10-21",
@@ -71,10 +71,10 @@
     "phase3Count": 4,
     "phase2Count": 5,
     "leadPhase": 3,
-    "upcomingCount": 8,
-    "nextCatalystDate": "2026-12-15",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 7,
+    "nextCatalystDate": "2027-01-20",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 36
   },
   "trialStats": {
     "completed": 26,
@@ -84,16 +84,16 @@
     "ongoing": 7,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 5,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": 100
-      },
       "phase1": {
         "completed": 20,
         "terminated": 0,
         "total": 24,
+        "completionRatePct": 100
+      },
+      "phase2": {
+        "completed": 5,
+        "terminated": 0,
+        "total": 5,
         "completionRatePct": 100
       },
       "phase3": {
@@ -331,21 +331,6 @@
       "source": "ClinicalTrials.gov NCT03628677",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03628677",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RCUS-0001724521-25-000078",
-      "ticker": "RCUS",
-      "date": "2025-06-12",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.07, 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452125000078/rcus-20250610.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -781,7 +766,7 @@
       "source": "ClinicalTrials.gov NCT07662057",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07662057",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-RCUS-next-earnings",
