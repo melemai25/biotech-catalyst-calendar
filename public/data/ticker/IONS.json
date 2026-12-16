@@ -53,9 +53,9 @@
     "fcfMarginPct": -64.2,
     "marketCapUsd": null,
     "entityName": "Ionis Pharmaceuticals, Inc.",
-    "activeTrials": 71,
+    "activeTrials": 69,
     "phase3Count": 22,
-    "phase2Count": 29,
+    "phase2Count": 27,
     "leadPhase": 3,
     "upcomingCount": 18,
     "nextCatalystDate": "2027-01-23",
@@ -70,29 +70,29 @@
     "ongoing": 25,
     "withResults": 23,
     "byPhase": {
-      "phase1": {
-        "completed": 23,
-        "terminated": 1,
-        "total": 27,
-        "completionRatePct": 96
-      },
       "phase2": {
         "completed": 44,
         "terminated": 4,
         "total": 55,
         "completionRatePct": 92
       },
-      "phase3": {
-        "completed": 15,
-        "terminated": 0,
-        "total": 26,
-        "completionRatePct": 100
+      "phase1": {
+        "completed": 23,
+        "terminated": 1,
+        "total": 27,
+        "completionRatePct": 96
       },
       "other": {
         "completed": 5,
         "terminated": 1,
         "total": 12,
         "completionRatePct": 83
+      },
+      "phase3": {
+        "completed": 15,
+        "terminated": 0,
+        "total": 26,
+        "completionRatePct": 100
       }
     },
     "concluded": 95,
@@ -100,36 +100,6 @@
     "resultsPostedPct": 26
   },
   "events": [
-    {
-      "id": "ct-IONS-NCT02824003",
-      "ticker": "IONS",
-      "date": "2016-12-15",
-      "title": "Study to Evaluate the Effect of ISIS GCGRRx on Hepatic Lipid and Glycogen Content in Type 2 Diabetes",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Type 2 Diabetes · 15 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02824003",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02824003",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-IONS-NCT02583919",
-      "ticker": "IONS",
-      "date": "2016-12-15",
-      "title": "Safety, Tolerability and Efficacy of ISIS-GCGRRx in Patients With Type 2 Diabetes",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Type 2 Diabetes · 79 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02583919",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02583919",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-IONS-NCT02211209",
       "ticker": "IONS",
@@ -1376,21 +1346,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT07604974",
-      "ticker": "IONS",
-      "date": "2027-09-15",
-      "title": "A Study to Assess the Safety, Tolerability and Efficacy of ION775",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Hypertriglyceridemia, Severe Hypertriglyceridemia · 72 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07604974",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07604974",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT06430385",
       "ticker": "IONS",
       "date": "2027-09-15",
@@ -1402,6 +1357,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06430385",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06430385",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT07604974",
+      "ticker": "IONS",
+      "date": "2027-09-15",
+      "title": "A Study to Assess the Safety, Tolerability and Efficacy of ION775",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Hypertriglyceridemia, Severe Hypertriglyceridemia · 72 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07604974",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07604974",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1496,21 +1466,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT05667493",
-      "ticker": "IONS",
-      "date": "2029-08-15",
-      "title": "An Extension Study to Assess Long-Term Safety of Eplontersen in Adults With Transthyretin-Mediated Amyloid Cardiomyopathy (ATTR-CM)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Transthyretin-Mediated Amyloid Cardiomyopathy (ATTR CM) · 1,400 participants · Status: Enrolling By Invitation",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05667493",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05667493",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT05071300",
       "ticker": "IONS",
       "date": "2029-08-15",
@@ -1522,6 +1477,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05071300",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05071300",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT05667493",
+      "ticker": "IONS",
+      "date": "2029-08-15",
+      "title": "An Extension Study to Assess Long-Term Safety of Eplontersen in Adults With Transthyretin-Mediated Amyloid Cardiomyopathy (ATTR-CM)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Transthyretin-Mediated Amyloid Cardiomyopathy (ATTR CM) · 1,400 participants · Status: Enrolling By Invitation",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05667493",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05667493",
       "origin": "registry",
       "status": "upcoming"
     },

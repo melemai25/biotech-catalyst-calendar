@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T05:04:23.854Z",
+  "generatedAt": "2026-12-16T20:20:19.498Z",
   "generatedDate": "2026-12-16",
   "tickerCount": 301,
-  "totalEvents": 12979,
+  "totalEvents": 13045,
   "tickers": {
     "AZN": {
       "name": "ASTRAZENECA PLC",
@@ -12,12 +12,12 @@
       "activeTrials": 318,
       "phase3": 191,
       "counts": {
-        "total": 292,
-        "registry": 135,
+        "total": 279,
+        "registry": 122,
         "edgar": 157,
-        "upcoming": 40
+        "upcoming": 30
       },
-      "nextDate": "2027-01-08",
+      "nextDate": "2026-12-31",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "ifrs-full",
@@ -91,51 +91,51 @@
             "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019420/tm267138-2_424b2.htm"
           }
         ],
-        "activeTrials": 135,
-        "phase3Count": 40,
-        "phase2Count": 36,
+        "activeTrials": 122,
+        "phase3Count": 36,
+        "phase2Count": 34,
         "leadPhase": 4,
-        "upcomingCount": 40,
-        "nextCatalystDate": "2027-01-08",
+        "upcomingCount": 30,
+        "nextCatalystDate": "2026-12-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 23
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
-        "completed": 331,
-        "terminated": 24,
-        "withdrawn": 7,
-        "suspended": 2,
-        "ongoing": 79,
-        "withResults": 117,
+        "completed": 326,
+        "terminated": 30,
+        "withdrawn": 6,
+        "suspended": 1,
+        "ongoing": 69,
+        "withResults": 116,
         "byPhase": {
-          "phase2": {
-            "completed": 54,
-            "terminated": 3,
-            "total": 79,
-            "completionRatePct": 95
-          },
-          "other": {
-            "completed": 117,
-            "terminated": 4,
-            "total": 148,
-            "completionRatePct": 97
-          },
-          "phase3": {
-            "completed": 74,
-            "terminated": 7,
-            "total": 110,
+          "phase1": {
+            "completed": 98,
+            "terminated": 10,
+            "total": 116,
             "completionRatePct": 91
           },
-          "phase1": {
-            "completed": 86,
-            "terminated": 10,
-            "total": 106,
-            "completionRatePct": 90
+          "phase3": {
+            "completed": 58,
+            "terminated": 6,
+            "total": 91,
+            "completionRatePct": 91
+          },
+          "phase2": {
+            "completed": 60,
+            "terminated": 6,
+            "total": 81,
+            "completionRatePct": 91
+          },
+          "other": {
+            "completed": 110,
+            "terminated": 8,
+            "total": 144,
+            "completionRatePct": 93
           }
         },
         "concluded": 362,
-        "completionRatePct": 91,
-        "resultsPostedPct": 35
+        "completionRatePct": 90,
+        "resultsPostedPct": 36
       },
       "error": null
     },
@@ -147,12 +147,12 @@
       "activeTrials": 199,
       "phase3": 111,
       "counts": {
-        "total": 113,
-        "registry": 100,
+        "total": 121,
+        "registry": 108,
         "edgar": 13,
-        "upcoming": 28
+        "upcoming": 27
       },
-      "nextDate": "2027-01-29",
+      "nextDate": "2027-01-30",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -194,51 +194,51 @@
         "fcfMarginPct": 21.9,
         "marketCapUsd": null,
         "entityName": "Merck & Co., Inc.",
-        "activeTrials": 100,
+        "activeTrials": 108,
         "phase3Count": 39,
-        "phase2Count": 27,
+        "phase2Count": 34,
         "leadPhase": 4,
-        "upcomingCount": 28,
-        "nextCatalystDate": "2027-01-29",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 44
+        "upcomingCount": 27,
+        "nextCatalystDate": "2027-01-30",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 45
       },
       "trialStats": {
-        "completed": 229,
-        "terminated": 40,
-        "withdrawn": 7,
+        "completed": 225,
+        "terminated": 45,
+        "withdrawn": 6,
         "suspended": 0,
-        "ongoing": 35,
-        "withResults": 181,
+        "ongoing": 33,
+        "withResults": 194,
         "byPhase": {
           "phase3": {
-            "completed": 85,
-            "terminated": 15,
-            "total": 115,
-            "completionRatePct": 85
-          },
-          "phase2": {
-            "completed": 43,
-            "terminated": 13,
-            "total": 72,
-            "completionRatePct": 77
+            "completed": 69,
+            "terminated": 10,
+            "total": 98,
+            "completionRatePct": 87
           },
           "phase1": {
-            "completed": 71,
-            "terminated": 7,
-            "total": 86,
-            "completionRatePct": 91
+            "completed": 67,
+            "terminated": 10,
+            "total": 83,
+            "completionRatePct": 87
+          },
+          "phase2": {
+            "completed": 51,
+            "terminated": 19,
+            "total": 83,
+            "completionRatePct": 73
           },
           "other": {
-            "completed": 30,
-            "terminated": 5,
-            "total": 38,
+            "completed": 38,
+            "terminated": 6,
+            "total": 45,
             "completionRatePct": 86
           }
         },
         "concluded": 276,
-        "completionRatePct": 83,
-        "resultsPostedPct": 79
+        "completionRatePct": 82,
+        "resultsPostedPct": 86
       },
       "error": null
     },
@@ -250,12 +250,12 @@
       "activeTrials": 188,
       "phase3": 92,
       "counts": {
-        "total": 193,
-        "registry": 169,
+        "total": 225,
+        "registry": 201,
         "edgar": 24,
-        "upcoming": 43
+        "upcoming": 40
       },
-      "nextDate": "2026-12-21",
+      "nextDate": "2026-12-25",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "ifrs-full",
@@ -302,7 +302,7 @@
             "date": "2026-11-10",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926125262/tm2629242-3_424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926125262/tm2629242d3_ex-filingfees.htm"
           },
           {
             "date": "2026-11-09",
@@ -314,7 +314,7 @@
             "date": "2026-03-17",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926029551/tm268725-2_424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926029551/tm268725d2_ex-filingfees.htm"
           },
           {
             "date": "2026-03-16",
@@ -323,51 +323,51 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926028048/tm268725-1_424b5.htm"
           }
         ],
-        "activeTrials": 169,
-        "phase3Count": 58,
-        "phase2Count": 61,
+        "activeTrials": 201,
+        "phase3Count": 74,
+        "phase2Count": 79,
         "leadPhase": 4,
-        "upcomingCount": 43,
-        "nextCatalystDate": "2026-12-21",
+        "upcomingCount": 40,
+        "nextCatalystDate": "2026-12-25",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 5
+        "daysToNextCatalyst": 9
       },
       "trialStats": {
-        "completed": 341,
-        "terminated": 82,
-        "withdrawn": 20,
+        "completed": 336,
+        "terminated": 88,
+        "withdrawn": 12,
         "suspended": 0,
-        "ongoing": 72,
-        "withResults": 228,
+        "ongoing": 81,
+        "withResults": 251,
         "byPhase": {
-          "phase2": {
-            "completed": 98,
-            "terminated": 34,
-            "total": 148,
-            "completionRatePct": 74
-          },
-          "phase3": {
+          "other": {
             "completed": 100,
-            "terminated": 18,
-            "total": 145,
-            "completionRatePct": 85
+            "terminated": 15,
+            "total": 152,
+            "completionRatePct": 87
           },
           "phase1": {
-            "completed": 55,
-            "terminated": 15,
-            "total": 81,
-            "completionRatePct": 79
+            "completed": 44,
+            "terminated": 11,
+            "total": 64,
+            "completionRatePct": 80
           },
-          "other": {
-            "completed": 88,
-            "terminated": 15,
+          "phase2": {
+            "completed": 96,
+            "terminated": 43,
+            "total": 160,
+            "completionRatePct": 69
+          },
+          "phase3": {
+            "completed": 96,
+            "terminated": 19,
             "total": 141,
-            "completionRatePct": 85
+            "completionRatePct": 83
           }
         },
-        "concluded": 443,
+        "concluded": 436,
         "completionRatePct": 77,
-        "resultsPostedPct": 67
+        "resultsPostedPct": 75
       },
       "error": null
     },
@@ -379,10 +379,10 @@
       "activeTrials": 148,
       "phase3": 98,
       "counts": {
-        "total": 201,
-        "registry": 190,
+        "total": 208,
+        "registry": 197,
         "edgar": 11,
-        "upcoming": 42
+        "upcoming": 40
       },
       "nextDate": "2027-01-15",
       "metrics": {
@@ -426,50 +426,50 @@
         "fcfMarginPct": 35.4,
         "marketCapUsd": null,
         "entityName": "ELI LILLY AND COMPANY",
-        "activeTrials": 190,
+        "activeTrials": 197,
         "phase3Count": 55,
-        "phase2Count": 29,
+        "phase2Count": 33,
         "leadPhase": 4,
-        "upcomingCount": 42,
+        "upcomingCount": 40,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 30
       },
       "trialStats": {
-        "completed": 346,
-        "terminated": 28,
-        "withdrawn": 8,
+        "completed": 352,
+        "terminated": 20,
+        "withdrawn": 5,
         "suspended": 0,
-        "ongoing": 57,
-        "withResults": 248,
+        "ongoing": 52,
+        "withResults": 254,
         "byPhase": {
-          "phase3": {
-            "completed": 94,
-            "terminated": 4,
-            "total": 123,
-            "completionRatePct": 96
-          },
-          "phase2": {
-            "completed": 87,
-            "terminated": 9,
-            "total": 108,
-            "completionRatePct": 91
-          },
           "phase1": {
-            "completed": 129,
-            "terminated": 15,
-            "total": 162,
-            "completionRatePct": 90
+            "completed": 158,
+            "terminated": 5,
+            "total": 181,
+            "completionRatePct": 97
           },
           "other": {
             "completed": 36,
-            "terminated": 0,
-            "total": 46,
-            "completionRatePct": 100
+            "terminated": 1,
+            "total": 43,
+            "completionRatePct": 97
+          },
+          "phase3": {
+            "completed": 82,
+            "terminated": 4,
+            "total": 111,
+            "completionRatePct": 95
+          },
+          "phase2": {
+            "completed": 76,
+            "terminated": 10,
+            "total": 94,
+            "completionRatePct": 88
           }
         },
-        "concluded": 382,
-        "completionRatePct": 91,
+        "concluded": 377,
+        "completionRatePct": 93,
         "resultsPostedPct": 72
       },
       "error": null
@@ -482,10 +482,10 @@
       "activeTrials": 145,
       "phase3": 98,
       "counts": {
-        "total": 102,
-        "registry": 88,
+        "total": 106,
+        "registry": 92,
         "edgar": 14,
-        "upcoming": 17
+        "upcoming": 23
       },
       "nextDate": "2026-12-31",
       "metrics": {
@@ -529,51 +529,51 @@
         "fcfMarginPct": 18.5,
         "marketCapUsd": null,
         "entityName": "PFIZER INC",
-        "activeTrials": 88,
-        "phase3Count": 19,
-        "phase2Count": 21,
+        "activeTrials": 92,
+        "phase3Count": 29,
+        "phase2Count": 19,
         "leadPhase": 4,
-        "upcomingCount": 17,
+        "upcomingCount": 23,
         "nextCatalystDate": "2026-12-31",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 15
       },
       "trialStats": {
-        "completed": 332,
-        "terminated": 55,
-        "withdrawn": 10,
+        "completed": 342,
+        "terminated": 49,
+        "withdrawn": 9,
         "suspended": 0,
-        "ongoing": 28,
-        "withResults": 193,
+        "ongoing": 35,
+        "withResults": 176,
         "byPhase": {
           "phase1": {
-            "completed": 114,
-            "terminated": 13,
-            "total": 132,
-            "completionRatePct": 90
+            "completed": 118,
+            "terminated": 15,
+            "total": 139,
+            "completionRatePct": 89
           },
           "other": {
-            "completed": 111,
-            "terminated": 13,
-            "total": 141,
-            "completionRatePct": 90
-          },
-          "phase2": {
-            "completed": 40,
-            "terminated": 18,
-            "total": 65,
-            "completionRatePct": 69
+            "completed": 97,
+            "terminated": 9,
+            "total": 124,
+            "completionRatePct": 92
           },
           "phase3": {
-            "completed": 67,
-            "terminated": 11,
-            "total": 87,
-            "completionRatePct": 86
+            "completed": 76,
+            "terminated": 10,
+            "total": 97,
+            "completionRatePct": 88
+          },
+          "phase2": {
+            "completed": 51,
+            "terminated": 15,
+            "total": 75,
+            "completionRatePct": 77
           }
         },
-        "concluded": 397,
-        "completionRatePct": 84,
-        "resultsPostedPct": 58
+        "concluded": 400,
+        "completionRatePct": 86,
+        "resultsPostedPct": 51
       },
       "error": null
     },
@@ -585,10 +585,10 @@
       "activeTrials": 134,
       "phase3": 82,
       "counts": {
-        "total": 124,
-        "registry": 110,
+        "total": 137,
+        "registry": 123,
         "edgar": 14,
-        "upcoming": 25
+        "upcoming": 20
       },
       "nextDate": "2026-12-27",
       "metrics": {
@@ -632,51 +632,51 @@
         "fcfMarginPct": 18.6,
         "marketCapUsd": null,
         "entityName": "BRISTOL-MYERS SQUIBB COMPANY",
-        "activeTrials": 110,
-        "phase3Count": 29,
-        "phase2Count": 33,
+        "activeTrials": 123,
+        "phase3Count": 27,
+        "phase2Count": 45,
         "leadPhase": 4,
-        "upcomingCount": 25,
+        "upcomingCount": 20,
         "nextCatalystDate": "2026-12-27",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 11
       },
       "trialStats": {
-        "completed": 235,
-        "terminated": 24,
-        "withdrawn": 20,
+        "completed": 208,
+        "terminated": 30,
+        "withdrawn": 14,
         "suspended": 0,
-        "ongoing": 55,
-        "withResults": 91,
+        "ongoing": 48,
+        "withResults": 92,
         "byPhase": {
-          "other": {
-            "completed": 51,
-            "terminated": 2,
-            "total": 84,
-            "completionRatePct": 96
-          },
-          "phase2": {
-            "completed": 56,
-            "terminated": 17,
-            "total": 87,
-            "completionRatePct": 77
+          "phase3": {
+            "completed": 30,
+            "terminated": 4,
+            "total": 56,
+            "completionRatePct": 88
           },
           "phase1": {
-            "completed": 81,
-            "terminated": 1,
-            "total": 94,
-            "completionRatePct": 99
+            "completed": 73,
+            "terminated": 9,
+            "total": 90,
+            "completionRatePct": 89
           },
-          "phase3": {
-            "completed": 47,
-            "terminated": 4,
-            "total": 69,
-            "completionRatePct": 92
+          "other": {
+            "completed": 52,
+            "terminated": 3,
+            "total": 79,
+            "completionRatePct": 95
+          },
+          "phase2": {
+            "completed": 53,
+            "terminated": 14,
+            "total": 75,
+            "completionRatePct": 79
           }
         },
-        "concluded": 279,
-        "completionRatePct": 84,
-        "resultsPostedPct": 39
+        "concluded": 252,
+        "completionRatePct": 83,
+        "resultsPostedPct": 44
       },
       "error": null
     },
@@ -688,12 +688,12 @@
       "activeTrials": 135,
       "phase3": 72,
       "counts": {
-        "total": 509,
-        "registry": 80,
+        "total": 496,
+        "registry": 67,
         "edgar": 429,
-        "upcoming": 14
+        "upcoming": 12
       },
-      "nextDate": "2027-03-17",
+      "nextDate": "2027-01-18",
       "metrics": {
         "reportingCurrency": "GBP",
         "taxonomy": "ifrs-full",
@@ -749,51 +749,51 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384490/d300978d424b2.htm"
           }
         ],
-        "activeTrials": 80,
-        "phase3Count": 19,
-        "phase2Count": 28,
+        "activeTrials": 67,
+        "phase3Count": 15,
+        "phase2Count": 26,
         "leadPhase": 4,
-        "upcomingCount": 14,
-        "nextCatalystDate": "2027-03-17",
+        "upcomingCount": 12,
+        "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 91
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
-        "completed": 363,
-        "terminated": 28,
+        "completed": 384,
+        "terminated": 20,
         "withdrawn": 14,
         "suspended": 0,
-        "ongoing": 23,
-        "withResults": 205,
+        "ongoing": 16,
+        "withResults": 206,
         "byPhase": {
-          "phase3": {
-            "completed": 100,
-            "terminated": 2,
-            "total": 108,
-            "completionRatePct": 98
-          },
-          "phase1": {
-            "completed": 108,
-            "terminated": 12,
-            "total": 132,
-            "completionRatePct": 90
-          },
           "other": {
-            "completed": 79,
-            "terminated": 3,
-            "total": 87,
-            "completionRatePct": 96
+            "completed": 98,
+            "terminated": 1,
+            "total": 106,
+            "completionRatePct": 99
+          },
+          "phase3": {
+            "completed": 87,
+            "terminated": 5,
+            "total": 99,
+            "completionRatePct": 95
           },
           "phase2": {
-            "completed": 76,
-            "terminated": 11,
-            "total": 101,
-            "completionRatePct": 87
+            "completed": 87,
+            "terminated": 9,
+            "total": 104,
+            "completionRatePct": 91
+          },
+          "phase1": {
+            "completed": 112,
+            "terminated": 5,
+            "total": 125,
+            "completionRatePct": 96
           }
         },
-        "concluded": 405,
-        "completionRatePct": 90,
-        "resultsPostedPct": 56
+        "concluded": 418,
+        "completionRatePct": 92,
+        "resultsPostedPct": 54
       },
       "error": null
     },
@@ -805,10 +805,10 @@
       "activeTrials": 119,
       "phase3": 78,
       "counts": {
-        "total": 304,
-        "registry": 290,
+        "total": 309,
+        "registry": 295,
         "edgar": 14,
-        "upcoming": 58
+        "upcoming": 56
       },
       "nextDate": "2026-12-30",
       "metrics": {
@@ -852,51 +852,51 @@
         "fcfMarginPct": 20.7,
         "marketCapUsd": null,
         "entityName": "Johnson & Johnson",
-        "activeTrials": 290,
-        "phase3Count": 74,
-        "phase2Count": 83,
+        "activeTrials": 295,
+        "phase3Count": 91,
+        "phase2Count": 87,
         "leadPhase": 4,
-        "upcomingCount": 58,
+        "upcomingCount": 56,
         "nextCatalystDate": "2026-12-30",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 14
       },
       "trialStats": {
-        "completed": 344,
-        "terminated": 41,
+        "completed": 354,
+        "terminated": 42,
         "withdrawn": 14,
-        "suspended": 1,
-        "ongoing": 102,
-        "withResults": 142,
+        "suspended": 0,
+        "ongoing": 97,
+        "withResults": 148,
         "byPhase": {
-          "other": {
-            "completed": 37,
-            "terminated": 2,
-            "total": 58,
-            "completionRatePct": 95
-          },
           "phase2": {
-            "completed": 74,
-            "terminated": 18,
-            "total": 120,
-            "completionRatePct": 80
+            "completed": 71,
+            "terminated": 13,
+            "total": 113,
+            "completionRatePct": 85
           },
-          "phase3": {
-            "completed": 53,
-            "terminated": 10,
-            "total": 104,
-            "completionRatePct": 84
+          "other": {
+            "completed": 43,
+            "terminated": 1,
+            "total": 62,
+            "completionRatePct": 98
           },
           "phase1": {
-            "completed": 180,
-            "terminated": 11,
-            "total": 220,
-            "completionRatePct": 94
+            "completed": 173,
+            "terminated": 14,
+            "total": 210,
+            "completionRatePct": 93
+          },
+          "phase3": {
+            "completed": 67,
+            "terminated": 14,
+            "total": 122,
+            "completionRatePct": 83
           }
         },
-        "concluded": 399,
+        "concluded": 410,
         "completionRatePct": 86,
-        "resultsPostedPct": 41
+        "resultsPostedPct": 42
       },
       "error": null
     },
@@ -908,10 +908,10 @@
       "activeTrials": 122,
       "phase3": 67,
       "counts": {
-        "total": 267,
-        "registry": 246,
+        "total": 246,
+        "registry": 225,
         "edgar": 21,
-        "upcoming": 65
+        "upcoming": 55
       },
       "nextDate": "2026-12-31",
       "metrics": {
@@ -955,51 +955,51 @@
         "fcfMarginPct": 28.6,
         "marketCapUsd": null,
         "entityName": "AbbVie Inc.",
-        "activeTrials": 246,
-        "phase3Count": 88,
-        "phase2Count": 73,
+        "activeTrials": 225,
+        "phase3Count": 80,
+        "phase2Count": 56,
         "leadPhase": 4,
-        "upcomingCount": 65,
+        "upcomingCount": 55,
         "nextCatalystDate": "2026-12-31",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 15
       },
       "trialStats": {
-        "completed": 318,
-        "terminated": 41,
-        "withdrawn": 10,
+        "completed": 329,
+        "terminated": 43,
+        "withdrawn": 11,
         "suspended": 1,
-        "ongoing": 111,
-        "withResults": 181,
+        "ongoing": 94,
+        "withResults": 192,
         "byPhase": {
           "other": {
-            "completed": 96,
-            "terminated": 4,
-            "total": 140,
-            "completionRatePct": 96
-          },
-          "phase2": {
-            "completed": 60,
-            "terminated": 19,
-            "total": 105,
-            "completionRatePct": 76
+            "completed": 116,
+            "terminated": 6,
+            "total": 157,
+            "completionRatePct": 95
           },
           "phase1": {
-            "completed": 77,
-            "terminated": 14,
-            "total": 115,
-            "completionRatePct": 85
+            "completed": 69,
+            "terminated": 17,
+            "total": 113,
+            "completionRatePct": 80
+          },
+          "phase2": {
+            "completed": 64,
+            "terminated": 17,
+            "total": 95,
+            "completionRatePct": 79
           },
           "phase3": {
-            "completed": 85,
-            "terminated": 4,
-            "total": 121,
+            "completed": 80,
+            "terminated": 3,
+            "total": 113,
             "completionRatePct": 96
           }
         },
-        "concluded": 369,
+        "concluded": 383,
         "completionRatePct": 86,
-        "resultsPostedPct": 57
+        "resultsPostedPct": 58
       },
       "error": null
     },
@@ -1011,12 +1011,12 @@
       "activeTrials": 106,
       "phase3": 53,
       "counts": {
-        "total": 187,
-        "registry": 116,
+        "total": 196,
+        "registry": 125,
         "edgar": 71,
-        "upcoming": 24
+        "upcoming": 17
       },
-      "nextDate": "2027-01-15",
+      "nextDate": "2027-02-17",
       "metrics": {
         "reportingCurrency": "EUR",
         "taxonomy": "ifrs-full",
@@ -1058,51 +1058,51 @@
         "fcfMarginPct": null,
         "marketCapUsd": null,
         "entityName": "Sanofi",
-        "activeTrials": 116,
-        "phase3Count": 41,
+        "activeTrials": 125,
+        "phase3Count": 40,
         "phase2Count": 39,
         "leadPhase": 4,
-        "upcomingCount": 24,
-        "nextCatalystDate": "2027-01-15",
+        "upcomingCount": 17,
+        "nextCatalystDate": "2027-02-17",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 30
+        "daysToNextCatalyst": 63
       },
       "trialStats": {
-        "completed": 331,
-        "terminated": 38,
-        "withdrawn": 4,
+        "completed": 315,
+        "terminated": 58,
+        "withdrawn": 3,
         "suspended": 0,
-        "ongoing": 39,
-        "withResults": 117,
+        "ongoing": 30,
+        "withResults": 120,
         "byPhase": {
-          "phase2": {
-            "completed": 80,
+          "phase1": {
+            "completed": 57,
             "terminated": 8,
-            "total": 105,
-            "completionRatePct": 91
-          },
-          "phase3": {
-            "completed": 124,
-            "terminated": 12,
-            "total": 149,
-            "completionRatePct": 91
-          },
-          "other": {
-            "completed": 79,
-            "terminated": 11,
-            "total": 101,
+            "total": 68,
             "completionRatePct": 88
           },
-          "phase1": {
-            "completed": 48,
-            "terminated": 7,
-            "total": 57,
+          "phase3": {
+            "completed": 113,
+            "terminated": 17,
+            "total": 139,
             "completionRatePct": 87
+          },
+          "phase2": {
+            "completed": 68,
+            "terminated": 28,
+            "total": 107,
+            "completionRatePct": 71
+          },
+          "other": {
+            "completed": 77,
+            "terminated": 5,
+            "total": 92,
+            "completionRatePct": 94
           }
         },
-        "concluded": 373,
-        "completionRatePct": 89,
-        "resultsPostedPct": 35
+        "concluded": 376,
+        "completionRatePct": 84,
+        "resultsPostedPct": 38
       },
       "error": null
     },
@@ -1114,12 +1114,12 @@
       "activeTrials": 66,
       "phase3": 49,
       "counts": {
-        "total": 153,
-        "registry": 141,
+        "total": 171,
+        "registry": 159,
         "edgar": 12,
-        "upcoming": 29
+        "upcoming": 38
       },
-      "nextDate": "2027-02-02",
+      "nextDate": "2027-01-10",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -1161,51 +1161,51 @@
         "fcfMarginPct": 24.6,
         "marketCapUsd": null,
         "entityName": "Amgen Inc.",
-        "activeTrials": 141,
-        "phase3Count": 49,
-        "phase2Count": 32,
+        "activeTrials": 159,
+        "phase3Count": 51,
+        "phase2Count": 35,
         "leadPhase": 4,
-        "upcomingCount": 29,
-        "nextCatalystDate": "2027-02-02",
-        "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 48
+        "upcomingCount": 38,
+        "nextCatalystDate": "2027-01-10",
+        "nextCatalystType": "Trial Milestone",
+        "daysToNextCatalyst": 25
       },
       "trialStats": {
-        "completed": 290,
+        "completed": 300,
         "terminated": 51,
         "withdrawn": 7,
         "suspended": 1,
-        "ongoing": 43,
-        "withResults": 200,
+        "ongoing": 45,
+        "withResults": 204,
         "byPhase": {
-          "phase2": {
-            "completed": 80,
-            "terminated": 25,
-            "total": 118,
-            "completionRatePct": 76
-          },
           "phase3": {
-            "completed": 77,
-            "terminated": 13,
-            "total": 110,
-            "completionRatePct": 86
+            "completed": 87,
+            "terminated": 8,
+            "total": 115,
+            "completionRatePct": 92
           },
-          "other": {
-            "completed": 60,
-            "terminated": 0,
-            "total": 69,
-            "completionRatePct": 100
+          "phase2": {
+            "completed": 85,
+            "terminated": 20,
+            "total": 117,
+            "completionRatePct": 81
           },
           "phase1": {
-            "completed": 73,
-            "terminated": 13,
-            "total": 95,
-            "completionRatePct": 85
+            "completed": 74,
+            "terminated": 19,
+            "total": 110,
+            "completionRatePct": 80
+          },
+          "other": {
+            "completed": 54,
+            "terminated": 4,
+            "total": 62,
+            "completionRatePct": 93
           }
         },
-        "concluded": 348,
-        "completionRatePct": 83,
-        "resultsPostedPct": 69
+        "concluded": 358,
+        "completionRatePct": 84,
+        "resultsPostedPct": 68
       },
       "error": null
     },
@@ -1217,12 +1217,12 @@
       "activeTrials": 88,
       "phase3": 37,
       "counts": {
-        "total": 209,
-        "registry": 197,
+        "total": 208,
+        "registry": 196,
         "edgar": 12,
-        "upcoming": 76
+        "upcoming": 74
       },
-      "nextDate": "2026-12-17",
+      "nextDate": "2026-12-29",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -1264,51 +1264,51 @@
         "fcfMarginPct": 22.6,
         "marketCapUsd": null,
         "entityName": "REGENERON PHARMACEUTICALS, INC.",
-        "activeTrials": 197,
-        "phase3Count": 59,
-        "phase2Count": 85,
+        "activeTrials": 196,
+        "phase3Count": 56,
+        "phase2Count": 89,
         "leadPhase": 4,
-        "upcomingCount": 76,
-        "nextCatalystDate": "2026-12-17",
+        "upcomingCount": 74,
+        "nextCatalystDate": "2026-12-29",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
-        "completed": 162,
-        "terminated": 33,
-        "withdrawn": 10,
+        "completed": 165,
+        "terminated": 32,
+        "withdrawn": 13,
         "suspended": 0,
-        "ongoing": 105,
-        "withResults": 103,
+        "ongoing": 99,
+        "withResults": 98,
         "byPhase": {
           "phase1": {
-            "completed": 61,
+            "completed": 64,
             "terminated": 8,
-            "total": 83,
-            "completionRatePct": 88
+            "total": 87,
+            "completionRatePct": 89
           },
           "phase3": {
-            "completed": 46,
-            "terminated": 8,
-            "total": 81,
-            "completionRatePct": 85
+            "completed": 42,
+            "terminated": 5,
+            "total": 74,
+            "completionRatePct": 89
           },
           "phase2": {
-            "completed": 39,
+            "completed": 42,
             "terminated": 16,
-            "total": 102,
-            "completionRatePct": 71
+            "total": 105,
+            "completionRatePct": 72
           },
           "other": {
-            "completed": 16,
-            "terminated": 1,
-            "total": 44,
-            "completionRatePct": 94
+            "completed": 17,
+            "terminated": 3,
+            "total": 43,
+            "completionRatePct": 85
           }
         },
-        "concluded": 205,
+        "concluded": 210,
         "completionRatePct": 79,
-        "resultsPostedPct": 64
+        "resultsPostedPct": 59
       },
       "error": null
     },
@@ -1320,8 +1320,8 @@
       "activeTrials": 68,
       "phase3": 44,
       "counts": {
-        "total": 159,
-        "registry": 104,
+        "total": 146,
+        "registry": 91,
         "edgar": 55,
         "upcoming": 17
       },
@@ -1367,9 +1367,9 @@
         "fcfMarginPct": null,
         "marketCapUsd": null,
         "entityName": "Takeda Pharmaceutical Company Limited",
-        "activeTrials": 104,
-        "phase3Count": 43,
-        "phase2Count": 17,
+        "activeTrials": 91,
+        "phase3Count": 32,
+        "phase2Count": 23,
         "leadPhase": 4,
         "upcomingCount": 17,
         "nextCatalystDate": "2027-01-18",
@@ -1377,41 +1377,41 @@
         "daysToNextCatalyst": 33
       },
       "trialStats": {
-        "completed": 239,
-        "terminated": 25,
-        "withdrawn": 11,
+        "completed": 235,
+        "terminated": 20,
+        "withdrawn": 16,
         "suspended": 0,
-        "ongoing": 33,
-        "withResults": 166,
+        "ongoing": 36,
+        "withResults": 165,
         "byPhase": {
-          "other": {
-            "completed": 78,
+          "phase1": {
+            "completed": 40,
             "terminated": 4,
-            "total": 101,
-            "completionRatePct": 95
-          },
-          "phase3": {
-            "completed": 78,
-            "terminated": 12,
-            "total": 102,
-            "completionRatePct": 87
-          },
-          "phase2": {
-            "completed": 32,
-            "terminated": 3,
-            "total": 42,
+            "total": 49,
             "completionRatePct": 91
           },
-          "phase1": {
-            "completed": 51,
-            "terminated": 6,
-            "total": 63,
-            "completionRatePct": 89
+          "phase2": {
+            "completed": 41,
+            "terminated": 7,
+            "total": 58,
+            "completionRatePct": 85
+          },
+          "phase3": {
+            "completed": 69,
+            "terminated": 8,
+            "total": 87,
+            "completionRatePct": 90
+          },
+          "other": {
+            "completed": 85,
+            "terminated": 1,
+            "total": 113,
+            "completionRatePct": 99
           }
         },
-        "concluded": 275,
+        "concluded": 271,
         "completionRatePct": 87,
-        "resultsPostedPct": 69
+        "resultsPostedPct": 70
       },
       "error": null
     },
@@ -1423,12 +1423,12 @@
       "activeTrials": 57,
       "phase3": 46,
       "counts": {
-        "total": 243,
-        "registry": 144,
+        "total": 263,
+        "registry": 164,
         "edgar": 99,
-        "upcoming": 45
+        "upcoming": 48
       },
-      "nextDate": "2027-01-25",
+      "nextDate": "2027-01-19",
       "metrics": {
         "reportingCurrency": "DKK",
         "taxonomy": "ifrs-full",
@@ -1470,50 +1470,50 @@
         "fcfMarginPct": 19.1,
         "marketCapUsd": null,
         "entityName": "NOVO NORDISK A/S",
-        "activeTrials": 144,
-        "phase3Count": 57,
-        "phase2Count": 12,
+        "activeTrials": 164,
+        "phase3Count": 64,
+        "phase2Count": 15,
         "leadPhase": 4,
-        "upcomingCount": 45,
-        "nextCatalystDate": "2027-01-25",
+        "upcomingCount": 48,
+        "nextCatalystDate": "2027-01-19",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
-        "completed": 394,
+        "completed": 400,
         "terminated": 14,
-        "withdrawn": 9,
+        "withdrawn": 5,
         "suspended": 0,
-        "ongoing": 62,
-        "withResults": 96,
+        "ongoing": 67,
+        "withResults": 95,
         "byPhase": {
-          "other": {
-            "completed": 148,
-            "terminated": 3,
-            "total": 174,
-            "completionRatePct": 98
+          "phase3": {
+            "completed": 102,
+            "terminated": 7,
+            "total": 134,
+            "completionRatePct": 94
           },
           "phase1": {
-            "completed": 110,
-            "terminated": 2,
-            "total": 134,
+            "completed": 126,
+            "terminated": 3,
+            "total": 154,
             "completionRatePct": 98
           },
-          "phase2": {
-            "completed": 32,
-            "terminated": 3,
-            "total": 39,
-            "completionRatePct": 91
+          "other": {
+            "completed": 137,
+            "terminated": 1,
+            "total": 155,
+            "completionRatePct": 99
           },
-          "phase3": {
-            "completed": 104,
-            "terminated": 6,
-            "total": 132,
-            "completionRatePct": 95
+          "phase2": {
+            "completed": 35,
+            "terminated": 3,
+            "total": 43,
+            "completionRatePct": 92
           }
         },
-        "concluded": 417,
-        "completionRatePct": 94,
+        "concluded": 419,
+        "completionRatePct": 95,
         "resultsPostedPct": 24
       },
       "error": null
@@ -1526,10 +1526,10 @@
       "activeTrials": 57,
       "phase3": 27,
       "counts": {
-        "total": 132,
-        "registry": 119,
+        "total": 146,
+        "registry": 133,
         "edgar": 13,
-        "upcoming": 26
+        "upcoming": 21
       },
       "nextDate": "2027-01-23",
       "metrics": {
@@ -1573,49 +1573,49 @@
         "fcfMarginPct": 44.5,
         "marketCapUsd": null,
         "entityName": "GILEAD SCIENCES, INC.",
-        "activeTrials": 119,
-        "phase3Count": 47,
-        "phase2Count": 54,
+        "activeTrials": 133,
+        "phase3Count": 53,
+        "phase2Count": 60,
         "leadPhase": 4,
-        "upcomingCount": 26,
+        "upcomingCount": 21,
         "nextCatalystDate": "2027-01-23",
         "nextCatalystType": "Earnings",
         "daysToNextCatalyst": 38
       },
       "trialStats": {
-        "completed": 222,
-        "terminated": 58,
-        "withdrawn": 8,
+        "completed": 231,
+        "terminated": 59,
+        "withdrawn": 9,
         "suspended": 0,
-        "ongoing": 40,
-        "withResults": 183,
+        "ongoing": 38,
+        "withResults": 189,
         "byPhase": {
-          "other": {
-            "completed": 33,
-            "terminated": 7,
-            "total": 45,
-            "completionRatePct": 83
-          },
           "phase2": {
-            "completed": 83,
-            "terminated": 18,
-            "total": 120,
-            "completionRatePct": 82
+            "completed": 82,
+            "terminated": 28,
+            "total": 130,
+            "completionRatePct": 75
           },
           "phase3": {
-            "completed": 66,
-            "terminated": 21,
-            "total": 99,
-            "completionRatePct": 76
+            "completed": 70,
+            "terminated": 16,
+            "total": 102,
+            "completionRatePct": 81
           },
           "phase1": {
-            "completed": 40,
+            "completed": 43,
             "terminated": 12,
-            "total": 64,
-            "completionRatePct": 77
+            "total": 61,
+            "completionRatePct": 78
+          },
+          "other": {
+            "completed": 36,
+            "terminated": 3,
+            "total": 44,
+            "completionRatePct": 92
           }
         },
-        "concluded": 288,
+        "concluded": 299,
         "completionRatePct": 77,
         "resultsPostedPct": 82
       },
@@ -1693,6 +1693,12 @@
         "ongoing": 66,
         "withResults": 128,
         "byPhase": {
+          "phase3": {
+            "completed": 25,
+            "terminated": 9,
+            "total": 63,
+            "completionRatePct": 74
+          },
           "phase2": {
             "completed": 67,
             "terminated": 44,
@@ -1710,12 +1716,6 @@
             "terminated": 1,
             "total": 18,
             "completionRatePct": 80
-          },
-          "phase3": {
-            "completed": 25,
-            "terminated": 9,
-            "total": 63,
-            "completionRatePct": 74
           }
         },
         "concluded": 224,
@@ -1802,12 +1802,6 @@
             "total": 25,
             "completionRatePct": 69
           },
-          "other": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 10,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 11,
             "terminated": 4,
@@ -1819,6 +1813,12 @@
             "terminated": 0,
             "total": 19,
             "completionRatePct": 100
+          },
+          "other": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 10,
+            "completionRatePct": null
           }
         },
         "concluded": 45,
@@ -1835,10 +1835,10 @@
       "activeTrials": 27,
       "phase3": 15,
       "counts": {
-        "total": 84,
-        "registry": 69,
+        "total": 85,
+        "registry": 70,
         "edgar": 15,
-        "upcoming": 53
+        "upcoming": 54
       },
       "nextDate": "2026-12-31",
       "metrics": {
@@ -1882,11 +1882,11 @@
         "fcfMarginPct": 21.9,
         "marketCapUsd": null,
         "entityName": "BEONE MEDICINES LTD.",
-        "activeTrials": 69,
-        "phase3Count": 17,
+        "activeTrials": 70,
+        "phase3Count": 18,
         "phase2Count": 15,
         "leadPhase": 3,
-        "upcomingCount": 53,
+        "upcomingCount": 54,
         "nextCatalystDate": "2026-12-31",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 15
@@ -1896,7 +1896,7 @@
         "terminated": 5,
         "withdrawn": 0,
         "suspended": 0,
-        "ongoing": 59,
+        "ongoing": 60,
         "withResults": 1,
         "byPhase": {
           "phase1": {
@@ -1905,16 +1905,16 @@
             "total": 38,
             "completionRatePct": 50
           },
-          "phase3": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 17,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 14,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 18,
             "completionRatePct": null
           },
           "other": {
@@ -2002,10 +2002,10 @@
         "ongoing": 26,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 17,
+          "phase2": {
+            "completed": 7,
             "terminated": 0,
-            "total": 27,
+            "total": 10,
             "completionRatePct": 100
           },
           "other": {
@@ -2014,10 +2014,10 @@
             "total": 48,
             "completionRatePct": 100
           },
-          "phase2": {
-            "completed": 7,
+          "phase3": {
+            "completed": 17,
             "terminated": 0,
-            "total": 10,
+            "total": 27,
             "completionRatePct": 100
           },
           "phase1": {
@@ -2041,10 +2041,10 @@
       "activeTrials": 18,
       "phase3": 14,
       "counts": {
-        "total": 168,
-        "registry": 153,
+        "total": 173,
+        "registry": 158,
         "edgar": 15,
-        "upcoming": 20
+        "upcoming": 24
       },
       "nextDate": "2027-02-02",
       "metrics": {
@@ -2088,33 +2088,39 @@
         "fcfMarginPct": 20.1,
         "marketCapUsd": null,
         "entityName": "BIOGEN INC.",
-        "activeTrials": 153,
-        "phase3Count": 51,
-        "phase2Count": 39,
+        "activeTrials": 158,
+        "phase3Count": 54,
+        "phase2Count": 42,
         "leadPhase": 4,
-        "upcomingCount": 20,
+        "upcomingCount": 24,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Trial Milestone",
         "daysToNextCatalyst": 48
       },
       "trialStats": {
-        "completed": 318,
-        "terminated": 84,
-        "withdrawn": 17,
+        "completed": 322,
+        "terminated": 79,
+        "withdrawn": 11,
         "suspended": 0,
-        "ongoing": 40,
-        "withResults": 115,
+        "ongoing": 46,
+        "withResults": 119,
         "byPhase": {
           "phase1": {
-            "completed": 123,
-            "terminated": 15,
-            "total": 144,
-            "completionRatePct": 89
+            "completed": 125,
+            "terminated": 11,
+            "total": 141,
+            "completionRatePct": 92
+          },
+          "phase2": {
+            "completed": 60,
+            "terminated": 28,
+            "total": 99,
+            "completionRatePct": 68
           },
           "phase3": {
             "completed": 46,
             "terminated": 24,
-            "total": 88,
+            "total": 89,
             "completionRatePct": 66
           },
           "other": {
@@ -2122,17 +2128,11 @@
             "terminated": 16,
             "total": 129,
             "completionRatePct": 85
-          },
-          "phase2": {
-            "completed": 58,
-            "terminated": 29,
-            "total": 98,
-            "completionRatePct": 67
           }
         },
-        "concluded": 419,
-        "completionRatePct": 76,
-        "resultsPostedPct": 36
+        "concluded": 412,
+        "completionRatePct": 78,
+        "resultsPostedPct": 37
       },
       "error": null
     },
@@ -2202,10 +2202,10 @@
       },
       "trialStats": {
         "completed": 36,
-        "terminated": 6,
+        "terminated": 7,
         "withdrawn": 2,
         "suspended": 0,
-        "ongoing": 33,
+        "ongoing": 32,
         "withResults": 30,
         "byPhase": {
           "phase2": {
@@ -2228,13 +2228,13 @@
           },
           "phase1": {
             "completed": 8,
-            "terminated": 0,
+            "terminated": 1,
             "total": 15,
-            "completionRatePct": 100
+            "completionRatePct": 89
           }
         },
-        "concluded": 44,
-        "completionRatePct": 82,
+        "concluded": 45,
+        "completionRatePct": 80,
         "resultsPostedPct": 83
       },
       "error": null
@@ -2247,8 +2247,8 @@
       "activeTrials": 16,
       "phase3": 11,
       "counts": {
-        "total": 99,
-        "registry": 71,
+        "total": 97,
+        "registry": 69,
         "edgar": 28,
         "upcoming": 18
       },
@@ -2294,9 +2294,9 @@
         "fcfMarginPct": -64.2,
         "marketCapUsd": null,
         "entityName": "Ionis Pharmaceuticals, Inc.",
-        "activeTrials": 71,
+        "activeTrials": 69,
         "phase3Count": 22,
-        "phase2Count": 29,
+        "phase2Count": 27,
         "leadPhase": 3,
         "upcomingCount": 18,
         "nextCatalystDate": "2027-01-23",
@@ -2311,29 +2311,29 @@
         "ongoing": 25,
         "withResults": 23,
         "byPhase": {
-          "phase1": {
-            "completed": 23,
-            "terminated": 1,
-            "total": 27,
-            "completionRatePct": 96
-          },
           "phase2": {
             "completed": 44,
             "terminated": 4,
             "total": 55,
             "completionRatePct": 92
           },
-          "phase3": {
-            "completed": 15,
-            "terminated": 0,
-            "total": 26,
-            "completionRatePct": 100
+          "phase1": {
+            "completed": 23,
+            "terminated": 1,
+            "total": 27,
+            "completionRatePct": 96
           },
           "other": {
             "completed": 5,
             "terminated": 1,
             "total": 12,
             "completionRatePct": 83
+          },
+          "phase3": {
+            "completed": 15,
+            "terminated": 0,
+            "total": 26,
+            "completionRatePct": 100
           }
         },
         "concluded": 95,
@@ -2350,8 +2350,8 @@
       "activeTrials": 16,
       "phase3": 11,
       "counts": {
-        "total": 80,
-        "registry": 68,
+        "total": 79,
+        "registry": 67,
         "edgar": 12,
         "upcoming": 19
       },
@@ -2397,9 +2397,9 @@
         "fcfMarginPct": 28.1,
         "marketCapUsd": null,
         "entityName": "NEUROCRINE BIOSCIENCES, INC.",
-        "activeTrials": 68,
+        "activeTrials": 67,
         "phase3Count": 20,
-        "phase2Count": 30,
+        "phase2Count": 29,
         "leadPhase": 4,
         "upcomingCount": 19,
         "nextCatalystDate": "2027-01-31",
@@ -2414,6 +2414,12 @@
         "ongoing": 21,
         "withResults": 42,
         "byPhase": {
+          "phase3": {
+            "completed": 6,
+            "terminated": 3,
+            "total": 23,
+            "completionRatePct": 67
+          },
           "phase2": {
             "completed": 24,
             "terminated": 7,
@@ -2425,12 +2431,6 @@
             "terminated": 1,
             "total": 22,
             "completionRatePct": 95
-          },
-          "phase3": {
-            "completed": 6,
-            "terminated": 3,
-            "total": 23,
-            "completionRatePct": 67
           },
           "other": {
             "completed": 5,
@@ -2517,6 +2517,12 @@
         "ongoing": 21,
         "withResults": 31,
         "byPhase": {
+          "phase1": {
+            "completed": 18,
+            "terminated": 0,
+            "total": 19,
+            "completionRatePct": 100
+          },
           "phase2": {
             "completed": 15,
             "terminated": 2,
@@ -2534,12 +2540,6 @@
             "terminated": 0,
             "total": 8,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 18,
-            "terminated": 0,
-            "total": 19,
-            "completionRatePct": 100
           }
         },
         "concluded": 61,
@@ -2556,8 +2556,8 @@
       "activeTrials": 12,
       "phase3": 9,
       "counts": {
-        "total": 52,
-        "registry": 40,
+        "total": 51,
+        "registry": 39,
         "edgar": 12,
         "upcoming": 7
       },
@@ -2603,7 +2603,7 @@
         "fcfMarginPct": -238.5,
         "marketCapUsd": null,
         "entityName": "AGIOS PHARMACEUTICALS, INC.",
-        "activeTrials": 40,
+        "activeTrials": 39,
         "phase3Count": 12,
         "phase2Count": 6,
         "leadPhase": 4,
@@ -2626,10 +2626,10 @@
             "total": 29,
             "completionRatePct": 93
           },
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 5,
+          "other": {
+            "completed": 2,
+            "terminated": 1,
+            "total": 6,
             "completionRatePct": null
           },
           "phase3": {
@@ -2638,10 +2638,10 @@
             "total": 12,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 2,
-            "terminated": 1,
-            "total": 6,
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           }
         },
@@ -2723,17 +2723,17 @@
         "ongoing": 23,
         "withResults": 15,
         "byPhase": {
-          "phase3": {
-            "completed": 4,
-            "terminated": 1,
-            "total": 15,
-            "completionRatePct": 80
-          },
           "phase1": {
             "completed": 10,
             "terminated": 11,
             "total": 32,
             "completionRatePct": 48
+          },
+          "phase3": {
+            "completed": 4,
+            "terminated": 1,
+            "total": 15,
+            "completionRatePct": 80
           },
           "phase2": {
             "completed": 4,
@@ -2826,12 +2826,6 @@
         "ongoing": 36,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 3,
-            "total": 22,
-            "completionRatePct": 25
-          },
           "phase1": {
             "completed": 9,
             "terminated": 2,
@@ -2843,6 +2837,12 @@
             "terminated": 0,
             "total": 7,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 3,
+            "total": 22,
+            "completionRatePct": 25
           },
           "other": {
             "completed": 0,
@@ -2929,6 +2929,12 @@
         "ongoing": 18,
         "withResults": 22,
         "byPhase": {
+          "phase2": {
+            "completed": 14,
+            "terminated": 7,
+            "total": 25,
+            "completionRatePct": 67
+          },
           "phase3": {
             "completed": 4,
             "terminated": 4,
@@ -2940,12 +2946,6 @@
             "terminated": 5,
             "total": 22,
             "completionRatePct": 62
-          },
-          "phase2": {
-            "completed": 14,
-            "terminated": 7,
-            "total": 25,
-            "completionRatePct": 67
           },
           "phase1": {
             "completed": 1,
@@ -2968,8 +2968,8 @@
       "activeTrials": 13,
       "phase3": 7,
       "counts": {
-        "total": 105,
-        "registry": 84,
+        "total": 104,
+        "registry": 83,
         "edgar": 21,
         "upcoming": 20
       },
@@ -3015,8 +3015,8 @@
         "fcfMarginPct": 34.4,
         "marketCapUsd": null,
         "entityName": "Jazz Pharmaceuticals plc",
-        "activeTrials": 84,
-        "phase3Count": 29,
+        "activeTrials": 83,
+        "phase3Count": 28,
         "phase2Count": 37,
         "leadPhase": 4,
         "upcomingCount": 20,
@@ -3032,18 +3032,6 @@
         "ongoing": 34,
         "withResults": 114,
         "byPhase": {
-          "phase1": {
-            "completed": 19,
-            "terminated": 4,
-            "total": 29,
-            "completionRatePct": 83
-          },
-          "phase2": {
-            "completed": 40,
-            "terminated": 12,
-            "total": 67,
-            "completionRatePct": 77
-          },
           "phase3": {
             "completed": 56,
             "terminated": 10,
@@ -3055,6 +3043,18 @@
             "terminated": 2,
             "total": 36,
             "completionRatePct": 90
+          },
+          "phase1": {
+            "completed": 19,
+            "terminated": 4,
+            "total": 29,
+            "completionRatePct": 83
+          },
+          "phase2": {
+            "completed": 40,
+            "terminated": 12,
+            "total": 67,
+            "completionRatePct": 77
           }
         },
         "concluded": 172,
@@ -3149,16 +3149,16 @@
             "total": 7,
             "completionRatePct": null
           },
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
             "total": 7,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           },
           "other": {
@@ -3246,6 +3246,12 @@
         "ongoing": 29,
         "withResults": 46,
         "byPhase": {
+          "other": {
+            "completed": 16,
+            "terminated": 5,
+            "total": 35,
+            "completionRatePct": 76
+          },
           "phase2": {
             "completed": 22,
             "terminated": 12,
@@ -3257,12 +3263,6 @@
             "terminated": 2,
             "total": 27,
             "completionRatePct": 91
-          },
-          "other": {
-            "completed": 16,
-            "terminated": 5,
-            "total": 35,
-            "completionRatePct": 76
           },
           "phase1": {
             "completed": 4,
@@ -3355,12 +3355,6 @@
             "total": 28,
             "completionRatePct": 94
           },
-          "phase2": {
-            "completed": 3,
-            "terminated": 1,
-            "total": 5,
-            "completionRatePct": 75
-          },
           "other": {
             "completed": 1,
             "terminated": 0,
@@ -3372,6 +3366,12 @@
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 3,
+            "terminated": 1,
+            "total": 5,
+            "completionRatePct": 75
           }
         },
         "concluded": 22,
@@ -3388,8 +3388,8 @@
       "activeTrials": 16,
       "phase3": 2,
       "counts": {
-        "total": 73,
-        "registry": 48,
+        "total": 72,
+        "registry": 47,
         "edgar": 25,
         "upcoming": 13
       },
@@ -3449,9 +3449,9 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1326110/000119312526470955/d286740d8k.htm"
           }
         ],
-        "activeTrials": 48,
+        "activeTrials": 47,
         "phase3Count": 5,
-        "phase2Count": 30,
+        "phase2Count": 29,
         "leadPhase": 3,
         "upcomingCount": 13,
         "nextCatalystDate": "2027-03-15",
@@ -3466,12 +3466,6 @@
         "ongoing": 23,
         "withResults": 24,
         "byPhase": {
-          "phase1": {
-            "completed": 10,
-            "terminated": 4,
-            "total": 21,
-            "completionRatePct": 71
-          },
           "phase2": {
             "completed": 7,
             "terminated": 11,
@@ -3483,6 +3477,12 @@
             "terminated": 2,
             "total": 8,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 10,
+            "terminated": 4,
+            "total": 21,
+            "completionRatePct": 71
           },
           "other": {
             "completed": 0,
@@ -3569,11 +3569,11 @@
         "ongoing": 30,
         "withResults": 24,
         "byPhase": {
-          "other": {
-            "completed": 3,
-            "terminated": 2,
-            "total": 15,
-            "completionRatePct": 60
+          "phase2": {
+            "completed": 16,
+            "terminated": 5,
+            "total": 30,
+            "completionRatePct": 76
           },
           "phase1": {
             "completed": 14,
@@ -3581,17 +3581,17 @@
             "total": 24,
             "completionRatePct": 82
           },
-          "phase2": {
-            "completed": 16,
-            "terminated": 5,
-            "total": 30,
-            "completionRatePct": 76
-          },
           "phase3": {
             "completed": 10,
             "terminated": 0,
             "total": 15,
             "completionRatePct": 100
+          },
+          "other": {
+            "completed": 3,
+            "terminated": 2,
+            "total": 15,
+            "completionRatePct": 60
           }
         },
         "concluded": 54,
@@ -3783,11 +3783,11 @@
         "ongoing": 33,
         "withResults": 37,
         "byPhase": {
-          "other": {
-            "completed": 17,
-            "terminated": 1,
-            "total": 26,
-            "completionRatePct": 94
+          "phase2": {
+            "completed": 22,
+            "terminated": 3,
+            "total": 41,
+            "completionRatePct": 88
           },
           "phase1": {
             "completed": 19,
@@ -3795,17 +3795,17 @@
             "total": 31,
             "completionRatePct": 95
           },
+          "other": {
+            "completed": 17,
+            "terminated": 1,
+            "total": 26,
+            "completionRatePct": 94
+          },
           "phase3": {
             "completed": 20,
             "terminated": 1,
             "total": 23,
             "completionRatePct": 95
-          },
-          "phase2": {
-            "completed": 22,
-            "terminated": 3,
-            "total": 41,
-            "completionRatePct": 88
           }
         },
         "concluded": 88,
@@ -3886,6 +3886,12 @@
         "ongoing": 15,
         "withResults": 20,
         "byPhase": {
+          "phase1": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": 100
+          },
           "phase2": {
             "completed": 11,
             "terminated": 2,
@@ -3903,12 +3909,6 @@
             "terminated": 0,
             "total": 6,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": 100
           }
         },
         "concluded": 26,
@@ -3925,10 +3925,10 @@
       "activeTrials": 10,
       "phase3": 4,
       "counts": {
-        "total": 60,
-        "registry": 42,
+        "total": 56,
+        "registry": 38,
         "edgar": 18,
-        "upcoming": 12
+        "upcoming": 13
       },
       "nextDate": "2027-02-11",
       "metrics": {
@@ -3980,11 +3980,11 @@
             "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000063/arwr-20261104.htm"
           }
         ],
-        "activeTrials": 42,
+        "activeTrials": 38,
         "phase3Count": 8,
-        "phase2Count": 26,
+        "phase2Count": 22,
         "leadPhase": 3,
-        "upcomingCount": 12,
+        "upcomingCount": 13,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
         "daysToNextCatalyst": 57
@@ -4003,17 +4003,17 @@
             "total": 28,
             "completionRatePct": 55
           },
-          "phase1": {
-            "completed": 8,
-            "terminated": 2,
-            "total": 13,
-            "completionRatePct": 80
-          },
           "phase3": {
             "completed": 4,
             "terminated": 0,
             "total": 8,
             "completionRatePct": 100
+          },
+          "phase1": {
+            "completed": 8,
+            "terminated": 2,
+            "total": 13,
+            "completionRatePct": 80
           },
           "other": {
             "completed": 0,
@@ -4036,9 +4036,9 @@
       "activeTrials": 7,
       "phase3": 5,
       "counts": {
-        "total": 57,
+        "total": 58,
         "registry": 31,
-        "edgar": 26,
+        "edgar": 27,
         "upcoming": 9
       },
       "nextDate": "2027-01-18",
@@ -4203,17 +4203,17 @@
         "ongoing": 8,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 8,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 3,
             "terminated": 1,
             "total": 7,
             "completionRatePct": 75
+          },
+          "phase3": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 8,
+            "completionRatePct": null
           },
           "other": {
             "completed": 1,
@@ -4306,28 +4306,28 @@
         "ongoing": 10,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 4,
-            "terminated": 2,
-            "total": 7,
-            "completionRatePct": 67
-          },
           "phase2": {
             "completed": 0,
             "terminated": 1,
             "total": 7,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 4,
+            "terminated": 2,
+            "total": 7,
+            "completionRatePct": 67
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -4345,9 +4345,9 @@
       "activeTrials": 6,
       "phase3": 5,
       "counts": {
-        "total": 35,
+        "total": 36,
         "registry": 18,
-        "edgar": 17,
+        "edgar": 18,
         "upcoming": 8
       },
       "nextDate": "2027-01-15",
@@ -4409,12 +4409,6 @@
         "ongoing": 8,
         "withResults": 7,
         "byPhase": {
-          "phase1": {
-            "completed": 5,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 6,
             "terminated": 0,
@@ -4426,6 +4420,12 @@
             "terminated": 3,
             "total": 11,
             "completionRatePct": 25
+          },
+          "phase1": {
+            "completed": 5,
+            "terminated": 0,
+            "total": 5,
+            "completionRatePct": 100
           }
         },
         "concluded": 15,
@@ -4514,12 +4514,6 @@
         "ongoing": 7,
         "withResults": 3,
         "byPhase": {
-          "phase3": {
-            "completed": 1,
-            "terminated": 1,
-            "total": 8,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 1,
@@ -4530,6 +4524,12 @@
             "completed": 2,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 1,
+            "terminated": 1,
+            "total": 8,
             "completionRatePct": null
           }
         },
@@ -4617,12 +4617,6 @@
             "total": 10,
             "completionRatePct": 50
           },
-          "phase2": {
-            "completed": 5,
-            "terminated": 6,
-            "total": 14,
-            "completionRatePct": 45
-          },
           "phase1": {
             "completed": 7,
             "terminated": 4,
@@ -4634,6 +4628,12 @@
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 5,
+            "terminated": 6,
+            "total": 14,
+            "completionRatePct": 45
           }
         },
         "concluded": 29,
@@ -4714,6 +4714,12 @@
         "ongoing": 12,
         "withResults": 17,
         "byPhase": {
+          "phase2": {
+            "completed": 13,
+            "terminated": 3,
+            "total": 16,
+            "completionRatePct": 81
+          },
           "phase1": {
             "completed": 14,
             "terminated": 0,
@@ -4725,12 +4731,6 @@
             "terminated": 0,
             "total": 16,
             "completionRatePct": 100
-          },
-          "phase2": {
-            "completed": 13,
-            "terminated": 3,
-            "total": 16,
-            "completionRatePct": 81
           },
           "other": {
             "completed": 0,
@@ -4823,6 +4823,12 @@
             "total": 6,
             "completionRatePct": null
           },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
@@ -4833,12 +4839,6 @@
             "completed": 0,
             "terminated": 1,
             "total": 1,
-            "completionRatePct": null
-          },
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
             "completionRatePct": null
           }
         },
@@ -4926,13 +4926,13 @@
             "total": 2,
             "completionRatePct": null
           },
-          "other": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -4977,11 +4977,11 @@
         "ongoing": 7,
         "withResults": 20,
         "byPhase": {
-          "phase1": {
+          "phase3": {
             "completed": 3,
-            "terminated": 2,
-            "total": 5,
-            "completionRatePct": 60
+            "terminated": 0,
+            "total": 6,
+            "completionRatePct": null
           },
           "phase2": {
             "completed": 6,
@@ -4989,11 +4989,11 @@
             "total": 25,
             "completionRatePct": 38
           },
-          "phase3": {
+          "phase1": {
             "completed": 3,
-            "terminated": 0,
-            "total": 6,
-            "completionRatePct": null
+            "terminated": 2,
+            "total": 5,
+            "completionRatePct": 60
           },
           "other": {
             "completed": 0,
@@ -5088,17 +5088,17 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 4,
             "terminated": 0,
             "total": 4,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
           },
           "phase2": {
             "completed": 0,
@@ -5185,6 +5185,12 @@
         "ongoing": 4,
         "withResults": 2,
         "byPhase": {
+          "phase2": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
@@ -5195,12 +5201,6 @@
             "completed": 1,
             "terminated": 0,
             "total": 1,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 3,
             "completionRatePct": null
           }
         },
@@ -5317,8 +5317,8 @@
       "activeTrials": 10,
       "phase3": 1,
       "counts": {
-        "total": 39,
-        "registry": 19,
+        "total": 38,
+        "registry": 18,
         "edgar": 20,
         "upcoming": 7
       },
@@ -5378,7 +5378,7 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926115875/tm2627537-1_424b5.htm"
           }
         ],
-        "activeTrials": 19,
+        "activeTrials": 18,
         "phase3Count": 2,
         "phase2Count": 12,
         "leadPhase": 3,
@@ -5498,12 +5498,6 @@
             "total": 14,
             "completionRatePct": 100
           },
-          "other": {
-            "completed": 2,
-            "terminated": 1,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 5,
             "terminated": 0,
@@ -5515,6 +5509,12 @@
             "terminated": 0,
             "total": 8,
             "completionRatePct": 100
+          },
+          "other": {
+            "completed": 2,
+            "terminated": 1,
+            "total": 5,
+            "completionRatePct": null
           }
         },
         "concluded": 27,
@@ -5531,9 +5531,9 @@
       "activeTrials": 4,
       "phase3": 4,
       "counts": {
-        "total": 45,
+        "total": 46,
         "registry": 16,
-        "edgar": 29,
+        "edgar": 30,
         "upcoming": 3
       },
       "nextDate": "2027-01-14",
@@ -5698,12 +5698,6 @@
         "ongoing": 11,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
@@ -5711,6 +5705,12 @@
             "completionRatePct": null
           },
           "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 3,
@@ -5778,6 +5778,14 @@
         "fcfMarginPct": null,
         "marketCapUsd": null,
         "entityName": "KODIAK SCIENCES INC.",
+        "financingSinceCash": [
+          {
+            "date": "2026-12-16",
+            "form": "424B5",
+            "label": "Prospectus supplement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526498119/d184221d424b5.htm"
+          }
+        ],
         "activeTrials": 12,
         "phase3Count": 11,
         "phase2Count": 1,
@@ -5886,11 +5894,11 @@
         "ongoing": 4,
         "withResults": 35,
         "byPhase": {
-          "phase2": {
-            "completed": 19,
-            "terminated": 3,
-            "total": 22,
-            "completionRatePct": 86
+          "phase3": {
+            "completed": 11,
+            "terminated": 1,
+            "total": 17,
+            "completionRatePct": 92
           },
           "other": {
             "completed": 3,
@@ -5898,11 +5906,11 @@
             "total": 5,
             "completionRatePct": 75
           },
-          "phase3": {
-            "completed": 11,
-            "terminated": 1,
-            "total": 17,
-            "completionRatePct": 92
+          "phase2": {
+            "completed": 19,
+            "terminated": 3,
+            "total": 22,
+            "completionRatePct": 86
           },
           "phase1": {
             "completed": 2,
@@ -5989,7 +5997,19 @@
         "ongoing": 10,
         "withResults": 0,
         "byPhase": {
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
+          },
           "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 3,
@@ -5999,18 +6019,6 @@
             "completed": 2,
             "terminated": 0,
             "total": 4,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6092,17 +6100,17 @@
         "ongoing": 6,
         "withResults": 30,
         "byPhase": {
-          "phase2": {
-            "completed": 10,
-            "terminated": 3,
-            "total": 15,
-            "completionRatePct": 77
-          },
           "phase3": {
             "completed": 14,
             "terminated": 6,
             "total": 23,
             "completionRatePct": 70
+          },
+          "phase2": {
+            "completed": 10,
+            "terminated": 3,
+            "total": 15,
+            "completionRatePct": 77
           },
           "other": {
             "completed": 1,
@@ -6201,16 +6209,16 @@
             "total": 11,
             "completionRatePct": 100
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6292,12 +6300,6 @@
         "ongoing": 9,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
@@ -6308,6 +6310,12 @@
             "completed": 0,
             "terminated": 0,
             "total": 5,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6389,18 +6397,6 @@
         "ongoing": 9,
         "withResults": 3,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 1,
             "terminated": 1,
@@ -6411,6 +6407,18 @@
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6500,28 +6508,28 @@
         "ongoing": 9,
         "withResults": 3,
         "byPhase": {
-          "phase1": {
-            "completed": 17,
-            "terminated": 4,
-            "total": 22,
-            "completionRatePct": 81
-          },
           "phase2": {
             "completed": 9,
             "terminated": 5,
             "total": 16,
             "completionRatePct": 64
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 5,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 17,
+            "terminated": 4,
+            "total": 22,
+            "completionRatePct": 81
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6603,10 +6611,16 @@
         "ongoing": 8,
         "withResults": 5,
         "byPhase": {
-          "phase1": {
+          "other": {
             "completed": 1,
-            "terminated": 1,
-            "total": 2,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           },
           "phase2": {
@@ -6615,16 +6629,10 @@
             "total": 7,
             "completionRatePct": 80
           },
-          "phase3": {
+          "phase1": {
             "completed": 1,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 3,
+            "terminated": 1,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -6706,6 +6714,12 @@
         "ongoing": 4,
         "withResults": 21,
         "byPhase": {
+          "phase2": {
+            "completed": 15,
+            "terminated": 2,
+            "total": 19,
+            "completionRatePct": 88
+          },
           "phase3": {
             "completed": 7,
             "terminated": 2,
@@ -6717,12 +6731,6 @@
             "terminated": 2,
             "total": 9,
             "completionRatePct": 78
-          },
-          "phase2": {
-            "completed": 15,
-            "terminated": 2,
-            "total": 19,
-            "completionRatePct": 88
           }
         },
         "concluded": 37,
@@ -6803,6 +6811,12 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
+          "phase1": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 0,
             "terminated": 1,
@@ -6819,12 +6833,6 @@
             "completed": 0,
             "terminated": 0,
             "total": 2,
-            "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 1,
             "completionRatePct": null
           }
         },
@@ -6997,6 +7005,12 @@
         "ongoing": 6,
         "withResults": 0,
         "byPhase": {
+          "phase2": {
+            "completed": 0,
+            "terminated": 1,
+            "total": 5,
+            "completionRatePct": null
+          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
@@ -7007,12 +7021,6 @@
             "completed": 3,
             "terminated": 0,
             "total": 3,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 0,
-            "terminated": 1,
-            "total": 5,
             "completionRatePct": null
           }
         },
@@ -7094,17 +7102,17 @@
         "ongoing": 9,
         "withResults": 3,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 2,
             "total": 12,
             "completionRatePct": 50
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 1,
@@ -7300,10 +7308,10 @@
             "total": 3,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
-            "terminated": 3,
-            "total": 7,
+          "phase3": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           },
           "phase1": {
@@ -7312,10 +7320,10 @@
             "total": 9,
             "completionRatePct": 80
           },
-          "phase3": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 5,
+          "phase2": {
+            "completed": 0,
+            "terminated": 3,
+            "total": 7,
             "completionRatePct": null
           }
         },
@@ -7591,12 +7599,6 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 1,
@@ -7607,6 +7609,12 @@
             "completed": 1,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           },
           "phase1": {
@@ -7688,13 +7696,13 @@
             "date": "2026-10-08",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417984/d177446d424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417984/d177446dexfilingfees.htm"
           },
           {
             "date": "2026-10-08",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417977/d176371d424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417977/d176371dexfilingfees.htm"
           },
           {
             "date": "2026-10-06",
@@ -7732,16 +7740,16 @@
             "total": 5,
             "completionRatePct": 100
           },
-          "phase3": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -7839,8 +7847,8 @@
           }
         ],
         "activeTrials": 12,
-        "phase3Count": 6,
-        "phase2Count": 1,
+        "phase3Count": 5,
+        "phase2Count": 0,
         "leadPhase": 4,
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-27",
@@ -7848,41 +7856,41 @@
         "daysToNextCatalyst": 42
       },
       "trialStats": {
-        "completed": 264,
-        "terminated": 42,
-        "withdrawn": 13,
+        "completed": 274,
+        "terminated": 49,
+        "withdrawn": 11,
         "suspended": 2,
-        "ongoing": 56,
-        "withResults": 184,
+        "ongoing": 44,
+        "withResults": 212,
         "byPhase": {
           "other": {
-            "completed": 218,
-            "terminated": 33,
-            "total": 316,
-            "completionRatePct": 87
+            "completed": 232,
+            "terminated": 39,
+            "total": 323,
+            "completionRatePct": 86
           },
           "phase2": {
-            "completed": 8,
-            "terminated": 3,
-            "total": 13,
-            "completionRatePct": 73
+            "completed": 10,
+            "terminated": 4,
+            "total": 15,
+            "completionRatePct": 71
           },
           "phase3": {
-            "completed": 34,
+            "completed": 30,
             "terminated": 4,
-            "total": 41,
-            "completionRatePct": 89
+            "total": 36,
+            "completionRatePct": 88
           },
           "phase1": {
-            "completed": 4,
+            "completed": 2,
             "terminated": 2,
-            "total": 7,
-            "completionRatePct": 67
+            "total": 6,
+            "completionRatePct": 50
           }
         },
-        "concluded": 319,
-        "completionRatePct": 83,
-        "resultsPostedPct": 70
+        "concluded": 334,
+        "completionRatePct": 82,
+        "resultsPostedPct": 77
       },
       "error": null
     },
@@ -8166,11 +8174,11 @@
         "ongoing": 7,
         "withResults": 11,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
+          "phase2": {
+            "completed": 5,
+            "terminated": 1,
+            "total": 9,
+            "completionRatePct": 83
           },
           "phase3": {
             "completed": 1,
@@ -8178,17 +8186,17 @@
             "total": 4,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 5,
-            "terminated": 1,
-            "total": 9,
-            "completionRatePct": 83
-          },
           "phase1": {
             "completed": 6,
             "terminated": 1,
             "total": 8,
             "completionRatePct": 86
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
           }
         },
         "concluded": 15,
@@ -8269,11 +8277,11 @@
         "ongoing": 12,
         "withResults": 16,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
+          "phase1": {
+            "completed": 9,
+            "terminated": 7,
+            "total": 20,
+            "completionRatePct": 56
           },
           "phase2": {
             "completed": 11,
@@ -8281,17 +8289,17 @@
             "total": 19,
             "completionRatePct": 65
           },
-          "phase1": {
-            "completed": 9,
-            "terminated": 7,
-            "total": 20,
-            "completionRatePct": 56
-          },
           "phase3": {
             "completed": 4,
             "terminated": 1,
             "total": 9,
             "completionRatePct": 80
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
           }
         },
         "concluded": 40,
@@ -8372,6 +8380,12 @@
         "ongoing": 6,
         "withResults": 0,
         "byPhase": {
+          "phase1": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
@@ -8382,12 +8396,6 @@
             "completed": 0,
             "terminated": 0,
             "total": 2,
-            "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
             "completionRatePct": null
           }
         },
@@ -8572,16 +8580,16 @@
             "total": 11,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 2,
-            "terminated": 1,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 1,
+            "total": 4,
             "completionRatePct": null
           }
         },
@@ -8663,6 +8671,12 @@
         "ongoing": 5,
         "withResults": 2,
         "byPhase": {
+          "phase3": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 8,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
@@ -8673,12 +8687,6 @@
             "completed": 1,
             "terminated": 0,
             "total": 1,
-            "completionRatePct": null
-          },
-          "phase3": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 8,
             "completionRatePct": null
           }
         },
@@ -8885,16 +8893,16 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase3": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 1,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           }
         },
@@ -8976,18 +8984,6 @@
         "ongoing": 5,
         "withResults": 6,
         "byPhase": {
-          "phase3": {
-            "completed": 3,
-            "terminated": 1,
-            "total": 7,
-            "completionRatePct": 75
-          },
-          "other": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 6,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 1,
             "terminated": 0,
@@ -8999,6 +8995,18 @@
             "terminated": 1,
             "total": 5,
             "completionRatePct": 75
+          },
+          "phase3": {
+            "completed": 3,
+            "terminated": 1,
+            "total": 7,
+            "completionRatePct": 75
+          },
+          "other": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 6,
+            "completionRatePct": null
           }
         },
         "concluded": 15,
@@ -9112,8 +9120,8 @@
       "activeTrials": 4,
       "phase3": 2,
       "counts": {
-        "total": 72,
-        "registry": 10,
+        "total": 71,
+        "registry": 9,
         "edgar": 62,
         "upcoming": 2
       },
@@ -9185,9 +9193,9 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1536196/000121390026023875/ea0280098-424b3_canfite.htm"
           }
         ],
-        "activeTrials": 10,
+        "activeTrials": 9,
         "phase3Count": 4,
-        "phase2Count": 6,
+        "phase2Count": 5,
         "leadPhase": 3,
         "upcomingCount": 2,
         "nextCatalystDate": "2027-08-31",
@@ -9287,13 +9295,13 @@
             "date": "2026-10-30",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526439869/d98241d424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526439869/d98241dexfilingfees.htm"
           },
           {
             "date": "2026-10-30",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526439863/d348288d424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526439863/d348288dexfilingfees.htm"
           },
           {
             "date": "2026-10-27",
@@ -9325,10 +9333,10 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
+          "phase1": {
+            "completed": 0,
             "terminated": 0,
-            "total": 3,
+            "total": 1,
             "completionRatePct": null
           },
           "phase3": {
@@ -9337,10 +9345,10 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase1": {
-            "completed": 0,
+          "phase2": {
+            "completed": 2,
             "terminated": 0,
-            "total": 1,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -9422,11 +9430,11 @@
         "ongoing": 7,
         "withResults": 16,
         "byPhase": {
-          "other": {
-            "completed": 4,
+          "phase1": {
+            "completed": 3,
             "terminated": 0,
-            "total": 5,
-            "completionRatePct": 100
+            "total": 3,
+            "completionRatePct": null
           },
           "phase2": {
             "completed": 8,
@@ -9434,11 +9442,11 @@
             "total": 11,
             "completionRatePct": 100
           },
-          "phase1": {
-            "completed": 3,
+          "other": {
+            "completed": 4,
             "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
+            "total": 5,
+            "completionRatePct": 100
           },
           "phase3": {
             "completed": 8,
@@ -9525,17 +9533,17 @@
         "ongoing": 6,
         "withResults": 16,
         "byPhase": {
-          "phase1": {
-            "completed": 37,
-            "terminated": 0,
-            "total": 37,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 10,
             "terminated": 2,
             "total": 14,
             "completionRatePct": 83
+          },
+          "phase1": {
+            "completed": 37,
+            "terminated": 0,
+            "total": 37,
+            "completionRatePct": 100
           },
           "other": {
             "completed": 5,
@@ -9642,13 +9650,13 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
@@ -9741,17 +9749,17 @@
         "ongoing": 11,
         "withResults": 37,
         "byPhase": {
+          "other": {
+            "completed": 7,
+            "terminated": 1,
+            "total": 13,
+            "completionRatePct": 88
+          },
           "phase3": {
             "completed": 14,
             "terminated": 3,
             "total": 19,
             "completionRatePct": 82
-          },
-          "phase1": {
-            "completed": 10,
-            "terminated": 0,
-            "total": 10,
-            "completionRatePct": 100
           },
           "phase2": {
             "completed": 16,
@@ -9759,11 +9767,11 @@
             "total": 22,
             "completionRatePct": 94
           },
-          "other": {
-            "completed": 7,
-            "terminated": 1,
-            "total": 13,
-            "completionRatePct": 88
+          "phase1": {
+            "completed": 10,
+            "terminated": 0,
+            "total": 10,
+            "completionRatePct": 100
           }
         },
         "concluded": 53,
@@ -9955,16 +9963,16 @@
         "ongoing": 5,
         "withResults": 6,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 2,
             "terminated": 1,
             "total": 5,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 4,
             "completionRatePct": null
           },
           "phase1": {
@@ -10064,10 +10072,10 @@
             "total": 8,
             "completionRatePct": 50
           },
-          "phase3": {
+          "other": {
             "completed": 0,
             "terminated": 0,
-            "total": 2,
+            "total": 1,
             "completionRatePct": null
           },
           "phase1": {
@@ -10076,10 +10084,10 @@
             "total": 4,
             "completionRatePct": null
           },
-          "other": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
-            "total": 1,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -10246,16 +10254,16 @@
         "ongoing": 4,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           }
         },
@@ -10337,13 +10345,13 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
@@ -10434,12 +10442,6 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
@@ -10448,6 +10450,12 @@
           },
           "phase2": {
             "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 2,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -10543,17 +10551,17 @@
             "total": 7,
             "completionRatePct": 100
           },
-          "phase2": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 6,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 10,
             "terminated": 0,
             "total": 13,
             "completionRatePct": 100
+          },
+          "phase2": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 6,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 4,
@@ -10640,17 +10648,17 @@
         "ongoing": 2,
         "withResults": 4,
         "byPhase": {
-          "phase2": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 3,
             "terminated": 2,
             "total": 5,
             "completionRatePct": 60
+          },
+          "phase2": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 1,
@@ -10737,11 +10745,11 @@
         "ongoing": 21,
         "withResults": 13,
         "byPhase": {
-          "phase3": {
-            "completed": 10,
-            "terminated": 1,
-            "total": 14,
-            "completionRatePct": 91
+          "phase2": {
+            "completed": 5,
+            "terminated": 2,
+            "total": 13,
+            "completionRatePct": 71
           },
           "other": {
             "completed": 24,
@@ -10749,11 +10757,11 @@
             "total": 40,
             "completionRatePct": 89
           },
-          "phase2": {
-            "completed": 5,
-            "terminated": 2,
-            "total": 13,
-            "completionRatePct": 71
+          "phase3": {
+            "completed": 10,
+            "terminated": 1,
+            "total": 14,
+            "completionRatePct": 91
           }
         },
         "concluded": 46,
@@ -10834,17 +10842,17 @@
         "ongoing": 9,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 9,
             "terminated": 0,
             "total": 11,
             "completionRatePct": 100
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 5,
+            "completionRatePct": null
           },
           "phase3": {
             "completed": 0,
@@ -10937,17 +10945,17 @@
         "ongoing": 3,
         "withResults": 3,
         "byPhase": {
-          "phase2": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 3,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 5,
+            "completionRatePct": 100
           },
           "other": {
             "completed": 1,
@@ -11034,6 +11042,12 @@
         "ongoing": 4,
         "withResults": 3,
         "byPhase": {
+          "phase2": {
+            "completed": 0,
+            "terminated": 1,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase1": {
             "completed": 0,
             "terminated": 1,
@@ -11043,12 +11057,6 @@
           "phase3": {
             "completed": 1,
             "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 0,
-            "terminated": 1,
             "total": 3,
             "completionRatePct": null
           }
@@ -11131,12 +11139,6 @@
         "ongoing": 6,
         "withResults": 4,
         "byPhase": {
-          "phase3": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
@@ -11147,6 +11149,12 @@
             "completed": 3,
             "terminated": 0,
             "total": 6,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           },
           "phase1": {
@@ -11170,9 +11178,9 @@
       "activeTrials": 5,
       "phase3": 1,
       "counts": {
-        "total": 27,
+        "total": 28,
         "registry": 12,
-        "edgar": 15,
+        "edgar": 16,
         "upcoming": 3
       },
       "nextDate": "2027-02-01",
@@ -11234,13 +11242,7 @@
         "ongoing": 13,
         "withResults": 2,
         "byPhase": {
-          "phase3": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
-          "other": {
+          "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 4,
@@ -11252,10 +11254,16 @@
             "total": 7,
             "completionRatePct": null
           },
-          "phase1": {
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -11273,8 +11281,8 @@
       "activeTrials": 3,
       "phase3": 2,
       "counts": {
-        "total": 59,
-        "registry": 32,
+        "total": 58,
+        "registry": 31,
         "edgar": 27,
         "upcoming": 4
       },
@@ -11320,8 +11328,8 @@
         "fcfMarginPct": -493.4,
         "marketCapUsd": null,
         "entityName": "NEKTAR THERAPEUTICS",
-        "activeTrials": 32,
-        "phase3Count": 10,
+        "activeTrials": 31,
+        "phase3Count": 9,
         "phase2Count": 13,
         "leadPhase": 3,
         "upcomingCount": 4,
@@ -11337,12 +11345,6 @@
         "ongoing": 4,
         "withResults": 24,
         "byPhase": {
-          "phase3": {
-            "completed": 4,
-            "terminated": 4,
-            "total": 11,
-            "completionRatePct": 50
-          },
           "phase1": {
             "completed": 11,
             "terminated": 1,
@@ -11354,6 +11356,12 @@
             "terminated": 3,
             "total": 16,
             "completionRatePct": 80
+          },
+          "phase3": {
+            "completed": 4,
+            "terminated": 4,
+            "total": 11,
+            "completionRatePct": 50
           }
         },
         "concluded": 36,
@@ -11434,10 +11442,10 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 1,
+          "phase2": {
+            "completed": 0,
             "terminated": 0,
-            "total": 3,
+            "total": 1,
             "completionRatePct": null
           },
           "other": {
@@ -11446,10 +11454,10 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
+          "phase3": {
+            "completed": 1,
             "terminated": 0,
-            "total": 1,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -11531,8 +11539,8 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -11543,8 +11551,8 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
+          "phase1": {
+            "completed": 2,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -11628,16 +11636,16 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 1,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           },
           "phase1": {
@@ -11828,17 +11836,17 @@
         "ongoing": 5,
         "withResults": 4,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 1,
-            "total": 6,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 5,
             "total": 5,
             "completionRatePct": 0
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 1,
+            "total": 6,
+            "completionRatePct": null
           },
           "phase3": {
             "completed": 0,
@@ -11925,11 +11933,11 @@
         "ongoing": 4,
         "withResults": 10,
         "byPhase": {
-          "phase3": {
-            "completed": 5,
+          "phase2": {
+            "completed": 3,
             "terminated": 0,
-            "total": 7,
-            "completionRatePct": 100
+            "total": 4,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 6,
@@ -11937,11 +11945,11 @@
             "total": 7,
             "completionRatePct": 100
           },
-          "phase2": {
-            "completed": 3,
+          "phase3": {
+            "completed": 5,
             "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
+            "total": 7,
+            "completionRatePct": 100
           }
         },
         "concluded": 14,
@@ -12022,17 +12030,17 @@
         "ongoing": 4,
         "withResults": 4,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 2,
-            "total": 4,
-            "completionRatePct": 50
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 2,
+            "total": 4,
+            "completionRatePct": 50
           },
           "other": {
             "completed": 0,
@@ -12133,6 +12141,12 @@
         "ongoing": 6,
         "withResults": 2,
         "byPhase": {
+          "phase2": {
+            "completed": 4,
+            "terminated": 1,
+            "total": 8,
+            "completionRatePct": 80
+          },
           "phase3": {
             "completed": 3,
             "terminated": 0,
@@ -12144,12 +12158,6 @@
             "terminated": 0,
             "total": 3,
             "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 4,
-            "terminated": 1,
-            "total": 8,
-            "completionRatePct": 80
           }
         },
         "concluded": 9,
@@ -12230,18 +12238,6 @@
         "ongoing": 3,
         "withResults": 8,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
-          "phase2": {
-            "completed": 3,
-            "terminated": 1,
-            "total": 4,
-            "completionRatePct": 75
-          },
           "phase3": {
             "completed": 1,
             "terminated": 1,
@@ -12252,6 +12248,18 @@
             "completed": 2,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 3,
+            "terminated": 1,
+            "total": 4,
+            "completionRatePct": 75
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -12333,6 +12341,12 @@
         "ongoing": 8,
         "withResults": 1,
         "byPhase": {
+          "phase1": {
+            "completed": 1,
+            "terminated": 3,
+            "total": 6,
+            "completionRatePct": 25
+          },
           "other": {
             "completed": 0,
             "terminated": 1,
@@ -12344,12 +12358,6 @@
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 1,
-            "terminated": 3,
-            "total": 6,
-            "completionRatePct": 25
           },
           "phase3": {
             "completed": 0,
@@ -12442,16 +12450,16 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -12721,12 +12729,6 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
@@ -12737,6 +12739,12 @@
             "completed": 0,
             "terminated": 1,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -12832,6 +12840,12 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
@@ -12843,12 +12857,6 @@
             "terminated": 2,
             "total": 5,
             "completionRatePct": 50
-          },
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
           }
         },
         "concluded": 5,
@@ -12937,16 +12945,16 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -13114,17 +13122,17 @@
         "ongoing": 1,
         "withResults": 4,
         "byPhase": {
-          "phase3": {
-            "completed": 4,
-            "terminated": 1,
-            "total": 6,
-            "completionRatePct": 80
-          },
           "phase2": {
             "completed": 4,
             "terminated": 0,
             "total": 4,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 4,
+            "terminated": 1,
+            "total": 6,
+            "completionRatePct": 80
           }
         },
         "concluded": 9,
@@ -13205,16 +13213,16 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 4,
             "completionRatePct": null
           }
         },
@@ -13296,12 +13304,6 @@
         "ongoing": 6,
         "withResults": 12,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 11,
             "terminated": 1,
@@ -13315,6 +13317,12 @@
             "completionRatePct": 67
           },
           "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -13446,10 +13454,10 @@
       "activeTrials": 2,
       "phase3": 2,
       "counts": {
-        "total": 42,
-        "registry": 32,
+        "total": 43,
+        "registry": 33,
         "edgar": 10,
-        "upcoming": 1
+        "upcoming": 2
       },
       "nextDate": "2027-01-16",
       "metrics": {
@@ -13507,11 +13515,11 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1593899/000119312526452659/d164962d8k.htm"
           }
         ],
-        "activeTrials": 32,
-        "phase3Count": 3,
-        "phase2Count": 4,
+        "activeTrials": 33,
+        "phase3Count": 4,
+        "phase2Count": 5,
         "leadPhase": 3,
-        "upcomingCount": 1,
+        "upcomingCount": 2,
         "nextCatalystDate": "2027-01-16",
         "nextCatalystType": "Earnings",
         "daysToNextCatalyst": 31
@@ -13521,15 +13529,9 @@
         "terminated": 3,
         "withdrawn": 1,
         "suspended": 0,
-        "ongoing": 2,
+        "ongoing": 3,
         "withResults": 4,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 2,
-            "total": 5,
-            "completionRatePct": 50
-          },
           "phase1": {
             "completed": 23,
             "terminated": 1,
@@ -13539,8 +13541,14 @@
           "phase3": {
             "completed": 2,
             "terminated": 0,
-            "total": 3,
+            "total": 4,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 2,
+            "total": 5,
+            "completionRatePct": 50
           }
         },
         "concluded": 31,
@@ -13621,17 +13629,17 @@
         "ongoing": 2,
         "withResults": 3,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 6,
             "terminated": 1,
             "total": 7,
             "completionRatePct": 86
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 4,
@@ -13724,7 +13732,7 @@
             "total": 5,
             "completionRatePct": 50
           },
-          "other": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -13736,7 +13744,7 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase2": {
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -13821,16 +13829,16 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -13926,16 +13934,16 @@
             "total": 5,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
-            "terminated": 1,
-            "total": 2,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 1,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -14017,6 +14025,12 @@
         "ongoing": 5,
         "withResults": 3,
         "byPhase": {
+          "phase1": {
+            "completed": 6,
+            "terminated": 0,
+            "total": 7,
+            "completionRatePct": 100
+          },
           "phase2": {
             "completed": 6,
             "terminated": 0,
@@ -14034,12 +14048,6 @@
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 6,
-            "terminated": 0,
-            "total": 7,
-            "completionRatePct": 100
           }
         },
         "concluded": 12,
@@ -14120,6 +14128,12 @@
         "ongoing": 2,
         "withResults": 2,
         "byPhase": {
+          "other": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 4,
             "terminated": 2,
@@ -14130,12 +14144,6 @@
             "completed": 3,
             "terminated": 0,
             "total": 5,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 3,
             "completionRatePct": null
           }
         },
@@ -14322,17 +14330,17 @@
         "ongoing": 2,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 10,
-            "terminated": 0,
-            "total": 11,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 2,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 10,
+            "terminated": 0,
+            "total": 11,
+            "completionRatePct": 100
           }
         },
         "concluded": 13,
@@ -14413,10 +14421,10 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
+          "phase2": {
+            "completed": 2,
             "terminated": 0,
-            "total": 3,
+            "total": 2,
             "completionRatePct": null
           },
           "phase3": {
@@ -14425,10 +14433,10 @@
             "total": 3,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 2,
+          "phase1": {
+            "completed": 1,
             "terminated": 0,
-            "total": 2,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -14704,11 +14712,11 @@
         "ongoing": 11,
         "withResults": 41,
         "byPhase": {
-          "phase2": {
-            "completed": 8,
-            "terminated": 3,
-            "total": 18,
-            "completionRatePct": 73
+          "other": {
+            "completed": 11,
+            "terminated": 6,
+            "total": 22,
+            "completionRatePct": 65
           },
           "phase1": {
             "completed": 10,
@@ -14716,11 +14724,11 @@
             "total": 13,
             "completionRatePct": 83
           },
-          "other": {
-            "completed": 11,
-            "terminated": 6,
-            "total": 22,
-            "completionRatePct": 65
+          "phase2": {
+            "completed": 8,
+            "terminated": 3,
+            "total": 18,
+            "completionRatePct": 73
           },
           "phase3": {
             "completed": 14,
@@ -14920,6 +14928,12 @@
         "ongoing": 5,
         "withResults": 3,
         "byPhase": {
+          "phase1": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
           "phase3": {
             "completed": 2,
             "terminated": 0,
@@ -14930,12 +14944,6 @@
             "completed": 2,
             "terminated": 1,
             "total": 9,
-            "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 3,
             "completionRatePct": null
           }
         },
@@ -14953,8 +14961,8 @@
       "activeTrials": 3,
       "phase3": 1,
       "counts": {
-        "total": 35,
-        "registry": 19,
+        "total": 34,
+        "registry": 18,
         "edgar": 16,
         "upcoming": 2
       },
@@ -15020,9 +15028,9 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526210978/d55760dexfilingfees.htm"
           }
         ],
-        "activeTrials": 19,
-        "phase3Count": 5,
-        "phase2Count": 13,
+        "activeTrials": 18,
+        "phase3Count": 4,
+        "phase2Count": 12,
         "leadPhase": 3,
         "upcomingCount": 2,
         "nextCatalystDate": "2027-04-15",
@@ -15225,12 +15233,6 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
@@ -15241,6 +15243,12 @@
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           },
           "other": {
@@ -15328,17 +15336,17 @@
         "ongoing": 6,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 3,
             "terminated": 1,
             "total": 7,
             "completionRatePct": 75
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
           },
           "phase3": {
             "completed": 0,
@@ -15425,12 +15433,6 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 1,
@@ -15442,6 +15444,12 @@
             "terminated": 0,
             "total": 6,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
           }
         },
         "concluded": 10,
@@ -15536,18 +15544,6 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 0,
-            "terminated": 2,
-            "total": 2,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 1,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
@@ -15558,6 +15554,18 @@
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 1,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 0,
+            "terminated": 2,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -15639,16 +15647,16 @@
         "ongoing": 4,
         "withResults": 2,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 4,
             "completionRatePct": null
           }
         },
@@ -15839,10 +15847,10 @@
             "total": 6,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
+          "other": {
+            "completed": 0,
             "terminated": 0,
-            "total": 2,
+            "total": 1,
             "completionRatePct": null
           },
           "phase1": {
@@ -15851,10 +15859,10 @@
             "total": 2,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
-            "total": 1,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -16215,17 +16223,17 @@
         "ongoing": 3,
         "withResults": 11,
         "byPhase": {
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase3": {
             "completed": 3,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 7,
-            "terminated": 0,
-            "total": 8,
-            "completionRatePct": 100
           },
           "phase2": {
             "completed": 1,
@@ -16233,11 +16241,11 @@
             "total": 2,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
+          "phase1": {
+            "completed": 7,
             "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
+            "total": 8,
+            "completionRatePct": 100
           }
         },
         "concluded": 12,
@@ -16332,6 +16340,12 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
@@ -16342,12 +16356,6 @@
             "completed": 3,
             "terminated": 0,
             "total": 4,
-            "completionRatePct": null
-          },
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
             "completionRatePct": null
           }
         },
@@ -16526,16 +16534,16 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -16631,7 +16639,7 @@
             "total": 4,
             "completionRatePct": null
           },
-          "phase3": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -16643,7 +16651,7 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -16851,12 +16859,6 @@
         "ongoing": 3,
         "withResults": 2,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 2,
             "terminated": 0,
@@ -16865,6 +16867,12 @@
           },
           "phase3": {
             "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -17051,16 +17059,16 @@
             "total": 5,
             "completionRatePct": 50
           },
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 3,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -17142,16 +17150,16 @@
         "ongoing": 3,
         "withResults": 2,
         "byPhase": {
-          "phase3": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 2,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           },
           "phase2": {
@@ -17239,17 +17247,17 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 4,
             "terminated": 2,
             "total": 9,
             "completionRatePct": 67
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
           },
           "phase2": {
             "completed": 0,
@@ -17336,25 +17344,25 @@
         "ongoing": 4,
         "withResults": 6,
         "byPhase": {
-          "phase2": {
-            "completed": 6,
-            "terminated": 1,
-            "total": 8,
-            "completionRatePct": 86
-          },
           "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
+          "phase2": {
+            "completed": 6,
+            "terminated": 1,
+            "total": 8,
+            "completionRatePct": 86
+          },
+          "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase1": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -17439,8 +17447,8 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
+          "phase2": {
+            "completed": 0,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -17451,8 +17459,8 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
+          "phase1": {
+            "completed": 1,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -17627,12 +17635,6 @@
         "ongoing": 4,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 6,
             "terminated": 0,
@@ -17643,6 +17645,12 @@
             "completed": 0,
             "terminated": 1,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -17730,13 +17738,13 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
+          "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -18126,17 +18134,17 @@
         "ongoing": 2,
         "withResults": 4,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 2,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 7,
             "terminated": 2,
             "total": 10,
             "completionRatePct": 78
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 2,
+            "total": 3,
+            "completionRatePct": null
           },
           "phase1": {
             "completed": 1,
@@ -18159,9 +18167,9 @@
       "activeTrials": 2,
       "phase3": 1,
       "counts": {
-        "total": 16,
+        "total": 17,
         "registry": 5,
-        "edgar": 11,
+        "edgar": 12,
         "upcoming": 3
       },
       "nextDate": "2027-02-07",
@@ -18223,7 +18231,13 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
+          "other": {
+            "completed": 0,
+            "terminated": 1,
+            "total": 4,
+            "completionRatePct": null
+          },
+          "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -18235,16 +18249,10 @@
             "total": 3,
             "completionRatePct": null
           },
-          "phase1": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 1,
-            "total": 4,
             "completionRatePct": null
           }
         },
@@ -18286,17 +18294,17 @@
         "ongoing": 6,
         "withResults": 67,
         "byPhase": {
-          "other": {
-            "completed": 28,
-            "terminated": 9,
-            "total": 41,
-            "completionRatePct": 76
-          },
           "phase3": {
             "completed": 19,
             "terminated": 2,
             "total": 23,
             "completionRatePct": 90
+          },
+          "other": {
+            "completed": 28,
+            "terminated": 9,
+            "total": 41,
+            "completionRatePct": 76
           },
           "phase2": {
             "completed": 17,
@@ -18397,17 +18405,17 @@
         "ongoing": 2,
         "withResults": 5,
         "byPhase": {
-          "phase2": {
-            "completed": 4,
-            "terminated": 2,
-            "total": 7,
-            "completionRatePct": 67
-          },
           "phase1": {
             "completed": 10,
             "terminated": 0,
             "total": 10,
             "completionRatePct": 100
+          },
+          "phase2": {
+            "completed": 4,
+            "terminated": 2,
+            "total": 7,
+            "completionRatePct": 67
           },
           "other": {
             "completed": 2,
@@ -18591,8 +18599,8 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
+          "other": {
+            "completed": 2,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -18609,8 +18617,8 @@
             "total": 1,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 2,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -18791,15 +18799,15 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 1,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 1,
             "total": 2,
             "completionRatePct": null
           },
@@ -18894,13 +18902,13 @@
             "total": 5,
             "completionRatePct": 25
           },
-          "other": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -18985,26 +18993,26 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
-          "other": {
-            "completed": 1,
-            "terminated": 2,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
+          "other": {
+            "completed": 1,
+            "terminated": 2,
+            "total": 3,
             "completionRatePct": null
           },
           "phase1": {
             "completed": 1,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -19179,17 +19187,17 @@
         "ongoing": 2,
         "withResults": 9,
         "byPhase": {
-          "phase2": {
-            "completed": 10,
-            "terminated": 1,
-            "total": 12,
-            "completionRatePct": 91
-          },
           "phase1": {
             "completed": 4,
             "terminated": 0,
             "total": 4,
             "completionRatePct": 100
+          },
+          "phase2": {
+            "completed": 10,
+            "terminated": 1,
+            "total": 12,
+            "completionRatePct": 91
           },
           "phase3": {
             "completed": 0,
@@ -19387,17 +19395,17 @@
         "ongoing": 2,
         "withResults": 21,
         "byPhase": {
-          "phase3": {
-            "completed": 10,
-            "terminated": 5,
-            "total": 17,
-            "completionRatePct": 67
-          },
           "phase1": {
             "completed": 5,
             "terminated": 1,
             "total": 6,
             "completionRatePct": 83
+          },
+          "phase3": {
+            "completed": 10,
+            "terminated": 5,
+            "total": 17,
+            "completionRatePct": 67
           },
           "phase2": {
             "completed": 12,
@@ -19490,10 +19498,10 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase1": {
+          "phase2": {
             "completed": 1,
             "terminated": 0,
-            "total": 1,
+            "total": 2,
             "completionRatePct": null
           },
           "other": {
@@ -19502,10 +19510,10 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase1": {
             "completed": 1,
             "terminated": 0,
-            "total": 2,
+            "total": 1,
             "completionRatePct": null
           },
           "phase3": {
@@ -19593,12 +19601,6 @@
         "ongoing": 1,
         "withResults": 4,
         "byPhase": {
-          "phase1": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 1,
             "terminated": 1,
@@ -19610,6 +19612,12 @@
             "terminated": 1,
             "total": 2,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": 100
           }
         },
         "concluded": 8,
@@ -19710,21 +19718,15 @@
         "ongoing": 3,
         "withResults": 2,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 1,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
+          "phase1": {
+            "completed": 1,
+            "terminated": 1,
             "total": 2,
             "completionRatePct": null
           },
@@ -19733,6 +19735,12 @@
             "terminated": 1,
             "total": 4,
             "completionRatePct": 75
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
           }
         },
         "concluded": 7,
@@ -19813,14 +19821,14 @@
         "ongoing": 1,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
+          "phase3": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
-            "completed": 0,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -20001,12 +20009,6 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
@@ -20017,6 +20019,12 @@
             "completed": 1,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -20112,12 +20120,6 @@
         "ongoing": 5,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 3,
-            "terminated": 1,
-            "total": 4,
-            "completionRatePct": 75
-          },
           "phase1": {
             "completed": 13,
             "terminated": 2,
@@ -20129,6 +20131,12 @@
             "terminated": 0,
             "total": 13,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 3,
+            "terminated": 1,
+            "total": 4,
+            "completionRatePct": 75
           }
         },
         "concluded": 30,
@@ -20308,17 +20316,17 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": 100
           }
         },
         "concluded": 4,
@@ -20399,27 +20407,27 @@
         "ongoing": 3,
         "withResults": 21,
         "byPhase": {
-          "phase2": {
-            "completed": 12,
-            "terminated": 1,
-            "total": 16,
-            "completionRatePct": 92
-          },
           "phase1": {
             "completed": 17,
             "terminated": 0,
             "total": 18,
             "completionRatePct": 100
           },
-          "phase3": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
+          "phase2": {
+            "completed": 12,
+            "terminated": 1,
+            "total": 16,
+            "completionRatePct": 92
           },
           "other": {
             "completed": 1,
             "terminated": 1,
+            "total": 2,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 2,
+            "terminated": 0,
             "total": 2,
             "completionRatePct": null
           }
@@ -20690,17 +20698,17 @@
         "ongoing": 1,
         "withResults": 10,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 2,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 10,
             "terminated": 0,
             "total": 10,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 2,
+            "total": 3,
+            "completionRatePct": null
           }
         },
         "concluded": 12,
@@ -20795,16 +20803,16 @@
         "ongoing": 4,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 1,
-            "total": 3,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 0,
             "terminated": 1,
             "total": 4,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 1,
+            "total": 3,
             "completionRatePct": null
           },
           "phase3": {
@@ -20997,12 +21005,6 @@
         "ongoing": 5,
         "withResults": 1,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
-            "terminated": 4,
-            "total": 8,
-            "completionRatePct": 33
-          },
           "phase2": {
             "completed": 0,
             "terminated": 1,
@@ -21014,6 +21016,12 @@
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 2,
+            "terminated": 4,
+            "total": 8,
+            "completionRatePct": 33
           }
         },
         "concluded": 7,
@@ -21094,17 +21102,17 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase1": {
-            "completed": 3,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 6,
             "terminated": 0,
             "total": 9,
             "completionRatePct": 100
+          },
+          "phase1": {
+            "completed": 3,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
           },
           "other": {
             "completed": 0,
@@ -21197,28 +21205,28 @@
         "ongoing": 3,
         "withResults": 9,
         "byPhase": {
-          "phase2": {
-            "completed": 6,
-            "terminated": 3,
-            "total": 11,
-            "completionRatePct": 67
-          },
           "phase3": {
             "completed": 8,
             "terminated": 3,
             "total": 11,
             "completionRatePct": 73
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
+          "phase2": {
+            "completed": 6,
+            "terminated": 3,
+            "total": 11,
+            "completionRatePct": 67
           },
           "phase1": {
             "completed": 2,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -21320,16 +21328,16 @@
         "ongoing": 4,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 5,
             "completionRatePct": null
           }
         },
@@ -21411,18 +21419,6 @@
         "ongoing": 3,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 3,
             "terminated": 1,
@@ -21431,6 +21427,18 @@
           },
           "phase1": {
             "completed": 1,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -21526,13 +21534,13 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "other": {
+          "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -21714,14 +21722,14 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase3": {
-            "completed": 0,
+          "phase1": {
+            "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase1": {
-            "completed": 1,
+          "phase3": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -21910,14 +21918,14 @@
         "ongoing": 1,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
+          "phase3": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -22108,6 +22116,12 @@
             "total": 23,
             "completionRatePct": 100
           },
+          "phase1": {
+            "completed": 6,
+            "terminated": 0,
+            "total": 7,
+            "completionRatePct": 100
+          },
           "phase2": {
             "completed": 7,
             "terminated": 0,
@@ -22119,12 +22133,6 @@
             "terminated": 0,
             "total": 7,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 6,
-            "terminated": 0,
-            "total": 7,
-            "completionRatePct": 100
           }
         },
         "concluded": 39,
@@ -22290,16 +22298,16 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -22387,10 +22395,10 @@
             "total": 14,
             "completionRatePct": 86
           },
-          "phase2": {
-            "completed": 9,
+          "other": {
+            "completed": 7,
             "terminated": 0,
-            "total": 9,
+            "total": 7,
             "completionRatePct": 100
           },
           "phase3": {
@@ -22399,10 +22407,10 @@
             "total": 3,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 7,
+          "phase2": {
+            "completed": 9,
             "terminated": 0,
-            "total": 7,
+            "total": 9,
             "completionRatePct": 100
           }
         },
@@ -22492,17 +22500,17 @@
         "ongoing": 2,
         "withResults": 2,
         "byPhase": {
-          "phase1": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 3,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 5,
+            "completionRatePct": 100
           },
           "phase2": {
             "completed": 2,
@@ -22525,8 +22533,8 @@
       "activeTrials": 1,
       "phase3": 1,
       "counts": {
-        "total": 30,
-        "registry": 15,
+        "total": 29,
+        "registry": 14,
         "edgar": 15,
         "upcoming": 3
       },
@@ -22572,8 +22580,8 @@
         "fcfMarginPct": -3.4,
         "marketCapUsd": null,
         "entityName": "ARDELYX, INC.",
-        "activeTrials": 15,
-        "phase3Count": 9,
+        "activeTrials": 14,
+        "phase3Count": 8,
         "phase2Count": 4,
         "leadPhase": 4,
         "upcomingCount": 3,
@@ -22589,14 +22597,14 @@
         "ongoing": 2,
         "withResults": 13,
         "byPhase": {
-          "other": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 10,
+            "terminated": 0,
+            "total": 10,
+            "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 8,
             "terminated": 0,
             "total": 10,
             "completionRatePct": 100
@@ -22607,11 +22615,11 @@
             "total": 7,
             "completionRatePct": 86
           },
-          "phase3": {
-            "completed": 8,
+          "other": {
+            "completed": 2,
             "terminated": 0,
-            "total": 10,
-            "completionRatePct": 100
+            "total": 2,
+            "completionRatePct": null
           }
         },
         "concluded": 27,
@@ -22698,13 +22706,13 @@
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
+          "phase1": {
             "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase1": {
+          "phase2": {
             "completed": 1,
             "terminated": 0,
             "total": 1,
@@ -22795,17 +22803,17 @@
             "total": 2,
             "completionRatePct": null
           },
-          "phase1": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": 100
           }
         },
         "concluded": 6,
@@ -22822,9 +22830,9 @@
       "activeTrials": 3,
       "phase3": 0,
       "counts": {
-        "total": 82,
+        "total": 83,
         "registry": 7,
-        "edgar": 75,
+        "edgar": 76,
         "upcoming": 5
       },
       "nextDate": "2027-08-30",
@@ -23015,6 +23023,12 @@
         "ongoing": 4,
         "withResults": 21,
         "byPhase": {
+          "phase1": {
+            "completed": 12,
+            "terminated": 2,
+            "total": 15,
+            "completionRatePct": 86
+          },
           "phase3": {
             "completed": 7,
             "terminated": 3,
@@ -23026,12 +23040,6 @@
             "terminated": 6,
             "total": 24,
             "completionRatePct": 75
-          },
-          "phase1": {
-            "completed": 12,
-            "terminated": 2,
-            "total": 15,
-            "completionRatePct": 86
           },
           "other": {
             "completed": 0,
@@ -23314,17 +23322,17 @@
         "ongoing": 1,
         "withResults": 2,
         "byPhase": {
-          "phase2": {
-            "completed": 4,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": 100
-          },
           "phase3": {
             "completed": 1,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 4,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": 100
           }
         },
         "concluded": 5,
@@ -23510,16 +23518,16 @@
             "total": 9,
             "completionRatePct": 100
           },
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 1,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -23615,6 +23623,12 @@
         "ongoing": 2,
         "withResults": 8,
         "byPhase": {
+          "phase1": {
+            "completed": 3,
+            "terminated": 1,
+            "total": 4,
+            "completionRatePct": 75
+          },
           "phase2": {
             "completed": 9,
             "terminated": 2,
@@ -23626,12 +23640,6 @@
             "terminated": 1,
             "total": 2,
             "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 3,
-            "terminated": 1,
-            "total": 4,
-            "completionRatePct": 75
           }
         },
         "concluded": 16,
@@ -23718,6 +23726,12 @@
             "total": 154,
             "completionRatePct": 95
           },
+          "phase2": {
+            "completed": 31,
+            "terminated": 2,
+            "total": 35,
+            "completionRatePct": 94
+          },
           "phase3": {
             "completed": 280,
             "terminated": 12,
@@ -23729,12 +23743,6 @@
             "terminated": 0,
             "total": 20,
             "completionRatePct": 100
-          },
-          "phase2": {
-            "completed": 31,
-            "terminated": 2,
-            "total": 35,
-            "completionRatePct": 94
           }
         },
         "concluded": 504,
@@ -23900,17 +23908,17 @@
         "ongoing": 4,
         "withResults": 8,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 6,
             "total": 11,
             "completionRatePct": 14
+          },
+          "phase1": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
           },
           "phase3": {
             "completed": 0,
@@ -23933,9 +23941,9 @@
       "activeTrials": 1,
       "phase3": 1,
       "counts": {
-        "total": 58,
+        "total": 59,
         "registry": 3,
-        "edgar": 55,
+        "edgar": 56,
         "upcoming": 1
       },
       "nextDate": "2027-05-15",
@@ -24017,16 +24025,16 @@
         "ongoing": 1,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 1,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -24108,14 +24116,14 @@
         "ongoing": 1,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
+          "phase3": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase3": {
-            "completed": 0,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -24290,14 +24298,14 @@
         "ongoing": 1,
         "withResults": 1,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
+          "phase3": {
+            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -24389,6 +24397,12 @@
         "ongoing": 2,
         "withResults": 3,
         "byPhase": {
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 4,
             "terminated": 0,
@@ -24399,12 +24413,6 @@
             "completed": 1,
             "terminated": 0,
             "total": 2,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
             "completionRatePct": null
           }
         },
@@ -24422,9 +24430,9 @@
       "activeTrials": 3,
       "phase3": 0,
       "counts": {
-        "total": 30,
+        "total": 31,
         "registry": 10,
-        "edgar": 20,
+        "edgar": 21,
         "upcoming": 5
       },
       "nextDate": "2027-01-12",
@@ -24506,20 +24514,14 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
+          "phase1": {
+            "completed": 3,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
-          "phase1": {
-            "completed": 3,
+          "phase2": {
+            "completed": 1,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
@@ -24528,6 +24530,12 @@
             "completed": 1,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -24609,17 +24617,17 @@
         "ongoing": 1,
         "withResults": 8,
         "byPhase": {
-          "phase3": {
-            "completed": 6,
-            "terminated": 2,
-            "total": 10,
-            "completionRatePct": 75
-          },
           "phase2": {
             "completed": 9,
             "terminated": 2,
             "total": 11,
             "completionRatePct": 82
+          },
+          "phase3": {
+            "completed": 6,
+            "terminated": 2,
+            "total": 10,
+            "completionRatePct": 75
           },
           "phase1": {
             "completed": 2,
@@ -24720,16 +24728,16 @@
             "total": 3,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -24811,12 +24819,6 @@
         "ongoing": 2,
         "withResults": 32,
         "byPhase": {
-          "phase3": {
-            "completed": 14,
-            "terminated": 3,
-            "total": 18,
-            "completionRatePct": 82
-          },
           "phase2": {
             "completed": 16,
             "terminated": 1,
@@ -24828,6 +24830,12 @@
             "terminated": 0,
             "total": 26,
             "completionRatePct": 100
+          },
+          "phase3": {
+            "completed": 14,
+            "terminated": 3,
+            "total": 18,
+            "completionRatePct": 82
           }
         },
         "concluded": 59,
@@ -24916,11 +24924,11 @@
         "ongoing": 2,
         "withResults": 3,
         "byPhase": {
-          "phase1": {
-            "completed": 4,
-            "terminated": 1,
-            "total": 5,
-            "completionRatePct": 80
+          "phase3": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
           },
           "phase2": {
             "completed": 3,
@@ -24928,11 +24936,11 @@
             "total": 5,
             "completionRatePct": 75
           },
-          "phase3": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
+          "phase1": {
+            "completed": 4,
+            "terminated": 1,
+            "total": 5,
+            "completionRatePct": 80
           },
           "other": {
             "completed": 0,
@@ -25025,7 +25033,7 @@
         "withdrawn": 0,
         "suspended": 0,
         "ongoing": 1,
-        "withResults": 21,
+        "withResults": 22,
         "byPhase": {
           "phase2": {
             "completed": 25,
@@ -25048,7 +25056,7 @@
         },
         "concluded": 112,
         "completionRatePct": 86,
-        "resultsPostedPct": 22
+        "resultsPostedPct": 23
       },
       "error": null
     },
@@ -25229,16 +25237,16 @@
         "ongoing": 1,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase3": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -25462,17 +25470,17 @@
         "ongoing": 1,
         "withResults": 10,
         "byPhase": {
-          "phase2": {
-            "completed": 11,
-            "terminated": 1,
-            "total": 12,
-            "completionRatePct": 92
-          },
           "phase3": {
             "completed": 6,
             "terminated": 2,
             "total": 9,
             "completionRatePct": 75
+          },
+          "phase2": {
+            "completed": 11,
+            "terminated": 1,
+            "total": 12,
+            "completionRatePct": 92
           },
           "phase1": {
             "completed": 10,
@@ -25553,7 +25561,7 @@
             "date": "2026-12-15",
             "form": "424B5",
             "label": "Prospectus supplement",
-            "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497454/d909460d424b5.htm"
+            "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497454/d909460dexfilingfees.htm"
           },
           {
             "date": "2026-12-14",
@@ -25585,16 +25593,16 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 2,
-            "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 2,
             "terminated": 0,
             "total": 5,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           },
           "phase3": {
@@ -25682,17 +25690,17 @@
         "ongoing": 1,
         "withResults": 5,
         "byPhase": {
-          "phase3": {
-            "completed": 5,
-            "terminated": 0,
-            "total": 6,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 3,
             "terminated": 0,
             "total": 3,
             "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 5,
+            "terminated": 0,
+            "total": 6,
+            "completionRatePct": 100
           }
         },
         "concluded": 8,
@@ -25955,6 +25963,12 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
           "phase1": {
             "completed": 6,
             "terminated": 0,
@@ -25963,12 +25977,6 @@
           },
           "phase2": {
             "completed": 1,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
-          "phase3": {
-            "completed": 0,
             "terminated": 0,
             "total": 1,
             "completionRatePct": null
@@ -26333,16 +26341,16 @@
         "ongoing": 5,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 3,
             "terminated": 0,
             "total": 6,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           },
           "phase1": {
@@ -26456,10 +26464,10 @@
         "ongoing": 4,
         "withResults": 2,
         "byPhase": {
-          "other": {
-            "completed": 1,
+          "phase2": {
+            "completed": 0,
             "terminated": 0,
-            "total": 2,
+            "total": 1,
             "completionRatePct": null
           },
           "phase3": {
@@ -26474,10 +26482,10 @@
             "total": 3,
             "completionRatePct": null
           },
-          "phase2": {
-            "completed": 0,
+          "other": {
+            "completed": 1,
             "terminated": 0,
-            "total": 1,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -26567,15 +26575,15 @@
         "ongoing": 1,
         "withResults": 0,
         "byPhase": {
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 1,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
             "total": 1,
             "completionRatePct": null
           }
@@ -26763,16 +26771,16 @@
             "total": 4,
             "completionRatePct": 100
           },
-          "phase3": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 2,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -27048,17 +27056,17 @@
             "total": 7,
             "completionRatePct": 83
           },
-          "phase1": {
-            "completed": 21,
-            "terminated": 0,
-            "total": 22,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 11,
             "terminated": 2,
             "total": 15,
             "completionRatePct": 85
+          },
+          "phase1": {
+            "completed": 21,
+            "terminated": 0,
+            "total": 22,
+            "completionRatePct": 100
           },
           "phase3": {
             "completed": 8,
@@ -27271,8 +27279,8 @@
       "activeTrials": 2,
       "phase3": 0,
       "counts": {
-        "total": 32,
-        "registry": 19,
+        "total": 30,
+        "registry": 17,
         "edgar": 13,
         "upcoming": 6
       },
@@ -27332,7 +27340,7 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1434316/000119312526450013/d187985d424b5.htm"
           }
         ],
-        "activeTrials": 19,
+        "activeTrials": 17,
         "phase3Count": 0,
         "phase2Count": 3,
         "leadPhase": 2,
@@ -27446,6 +27454,12 @@
         "ongoing": 5,
         "withResults": 2,
         "byPhase": {
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
+            "completionRatePct": null
+          },
           "phase2": {
             "completed": 1,
             "terminated": 0,
@@ -27454,12 +27468,6 @@
           },
           "phase1": {
             "completed": 1,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
-          "other": {
-            "completed": 0,
             "terminated": 0,
             "total": 2,
             "completionRatePct": null
@@ -27648,18 +27656,6 @@
         "ongoing": 5,
         "withResults": 5,
         "byPhase": {
-          "phase2": {
-            "completed": 7,
-            "terminated": 6,
-            "total": 16,
-            "completionRatePct": 54
-          },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 6,
             "terminated": 2,
@@ -27670,6 +27666,18 @@
             "completed": 2,
             "terminated": 1,
             "total": 5,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 7,
+            "terminated": 6,
+            "total": 16,
+            "completionRatePct": 54
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -27842,16 +27850,16 @@
         "ongoing": 3,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 0,
-            "terminated": 2,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 0,
+            "terminated": 2,
+            "total": 4,
             "completionRatePct": null
           }
         },
@@ -28024,12 +28032,6 @@
             "total": 2,
             "completionRatePct": null
           },
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
@@ -28037,6 +28039,12 @@
             "completionRatePct": null
           },
           "phase3": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
+            "completionRatePct": null
+          },
+          "other": {
             "completed": 0,
             "terminated": 0,
             "total": 1,
@@ -28121,28 +28129,28 @@
         "ongoing": 3,
         "withResults": 4,
         "byPhase": {
-          "phase3": {
-            "completed": 5,
-            "terminated": 0,
-            "total": 5,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 4,
             "terminated": 1,
             "total": 8,
             "completionRatePct": 80
           },
-          "other": {
-            "completed": 2,
+          "phase3": {
+            "completed": 5,
             "terminated": 0,
-            "total": 3,
-            "completionRatePct": null
+            "total": 5,
+            "completionRatePct": 100
           },
           "phase1": {
             "completed": 0,
             "terminated": 1,
             "total": 1,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 2,
+            "terminated": 0,
+            "total": 3,
             "completionRatePct": null
           }
         },
@@ -28238,17 +28246,17 @@
         "ongoing": 2,
         "withResults": 2,
         "byPhase": {
-          "phase2": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 4,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 7,
             "terminated": 2,
             "total": 9,
             "completionRatePct": 78
+          },
+          "phase2": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 4,
+            "completionRatePct": null
           }
         },
         "concluded": 10,
@@ -28414,16 +28422,16 @@
         "ongoing": 2,
         "withResults": 1,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 1,
-            "total": 3,
-            "completionRatePct": null
-          },
           "other": {
             "completed": 1,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 1,
+            "total": 3,
             "completionRatePct": null
           },
           "phase1": {
@@ -28709,16 +28717,16 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 2,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -28899,16 +28907,16 @@
         "ongoing": 2,
         "withResults": 1,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 0,
             "total": 3,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -28926,8 +28934,8 @@
       "activeTrials": 2,
       "phase3": 0,
       "counts": {
-        "total": 12,
-        "registry": 7,
+        "total": 11,
+        "registry": 6,
         "edgar": 5,
         "upcoming": 2
       },
@@ -28973,9 +28981,9 @@
         "fcfMarginPct": null,
         "marketCapUsd": null,
         "entityName": "XBIOTECH INC.",
-        "activeTrials": 7,
+        "activeTrials": 6,
         "phase3Count": 0,
-        "phase2Count": 5,
+        "phase2Count": 4,
         "leadPhase": 2,
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-15",
@@ -29081,16 +29089,16 @@
         "ongoing": 2,
         "withResults": 0,
         "byPhase": {
-          "phase2": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 2,
-            "completionRatePct": null
-          },
           "phase1": {
             "completed": 1,
             "terminated": 0,
             "total": 1,
+            "completionRatePct": null
+          },
+          "phase2": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 2,
             "completionRatePct": null
           }
         },
@@ -29637,12 +29645,6 @@
         "ongoing": 5,
         "withResults": 1,
         "byPhase": {
-          "other": {
-            "completed": 0,
-            "terminated": 0,
-            "total": 1,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 0,
             "terminated": 2,
@@ -29653,6 +29655,12 @@
             "completed": 2,
             "terminated": 0,
             "total": 4,
+            "completionRatePct": null
+          },
+          "other": {
+            "completed": 0,
+            "terminated": 0,
+            "total": 1,
             "completionRatePct": null
           }
         },
@@ -29916,15 +29924,15 @@
         "ongoing": 4,
         "withResults": 0,
         "byPhase": {
-          "phase1": {
-            "completed": 1,
-            "terminated": 1,
-            "total": 3,
-            "completionRatePct": null
-          },
           "phase2": {
             "completed": 1,
             "terminated": 0,
+            "total": 3,
+            "completionRatePct": null
+          },
+          "phase1": {
+            "completed": 1,
+            "terminated": 1,
             "total": 3,
             "completionRatePct": null
           },
@@ -30215,17 +30223,17 @@
         "ongoing": 6,
         "withResults": 1,
         "byPhase": {
-          "other": {
-            "completed": 11,
-            "terminated": 0,
-            "total": 14,
-            "completionRatePct": 100
-          },
           "phase2": {
             "completed": 0,
             "terminated": 0,
             "total": 4,
             "completionRatePct": null
+          },
+          "other": {
+            "completed": 11,
+            "terminated": 0,
+            "total": 14,
+            "completionRatePct": 100
           },
           "phase3": {
             "completed": 1,

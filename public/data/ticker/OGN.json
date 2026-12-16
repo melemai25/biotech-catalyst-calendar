@@ -76,6 +76,12 @@
         "total": 154,
         "completionRatePct": 95
       },
+      "phase2": {
+        "completed": 31,
+        "terminated": 2,
+        "total": 35,
+        "completionRatePct": 94
+      },
       "phase3": {
         "completed": 280,
         "terminated": 12,
@@ -87,12 +93,6 @@
         "terminated": 0,
         "total": 20,
         "completionRatePct": 100
-      },
-      "phase2": {
-        "completed": 31,
-        "terminated": 2,
-        "total": 35,
-        "completionRatePct": 94
       }
     },
     "concluded": 504,

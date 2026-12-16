@@ -76,17 +76,17 @@
         "total": 7,
         "completionRatePct": 83
       },
-      "phase1": {
-        "completed": 21,
-        "terminated": 0,
-        "total": 22,
-        "completionRatePct": 100
-      },
       "phase2": {
         "completed": 11,
         "terminated": 2,
         "total": 15,
         "completionRatePct": 85
+      },
+      "phase1": {
+        "completed": 21,
+        "terminated": 0,
+        "total": 22,
+        "completionRatePct": 100
       },
       "phase3": {
         "completed": 8,

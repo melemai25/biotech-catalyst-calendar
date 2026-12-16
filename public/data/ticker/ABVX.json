@@ -73,9 +73,9 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526210978/d55760dexfilingfees.htm"
       }
     ],
-    "activeTrials": 19,
-    "phase3Count": 5,
-    "phase2Count": 13,
+    "activeTrials": 18,
+    "phase3Count": 4,
+    "phase2Count": 12,
     "leadPhase": 3,
     "upcomingCount": 2,
     "nextCatalystDate": "2027-04-15",
@@ -114,21 +114,6 @@
     "resultsPostedPct": 71
   },
   "events": [
-    {
-      "id": "ct-ABVX-NCT02249988",
-      "ticker": "ABVX",
-      "date": "2016-12-15",
-      "title": "Clinical Efficacy of ABX203 Therapeutic Vaccine in HBeAg Negative Patients With Chronic Hepatitis B",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Chronic Hepatitis B · 261 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02249988",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02249988",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-ABVX-NCT02735863",
       "ticker": "ABVX",

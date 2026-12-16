@@ -53,8 +53,8 @@
     "fcfMarginPct": -493.4,
     "marketCapUsd": null,
     "entityName": "NEKTAR THERAPEUTICS",
-    "activeTrials": 32,
-    "phase3Count": 10,
+    "activeTrials": 31,
+    "phase3Count": 9,
     "phase2Count": 13,
     "leadPhase": 3,
     "upcomingCount": 4,
@@ -70,12 +70,6 @@
     "ongoing": 4,
     "withResults": 24,
     "byPhase": {
-      "phase3": {
-        "completed": 4,
-        "terminated": 4,
-        "total": 11,
-        "completionRatePct": 50
-      },
       "phase1": {
         "completed": 11,
         "terminated": 1,
@@ -87,6 +81,12 @@
         "terminated": 3,
         "total": 16,
         "completionRatePct": 80
+      },
+      "phase3": {
+        "completed": 4,
+        "terminated": 4,
+        "total": 11,
+        "completionRatePct": 50
       }
     },
     "concluded": 36,
@@ -94,21 +94,6 @@
     "resultsPostedPct": 89
   },
   "events": [
-    {
-      "id": "ct-NKTR-NCT02362672",
-      "ticker": "NKTR",
-      "date": "2016-12-15",
-      "title": "Efficacy and Safety Study of NKTR-181 in Opioid-Naive Subjects With Low Back Pain",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Low Back Pain, Chronic Pain · 1,189 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02362672",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02362672",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-NKTR-NCT01991678",
       "ticker": "NKTR",

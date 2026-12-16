@@ -70,6 +70,12 @@
     "ongoing": 12,
     "withResults": 17,
     "byPhase": {
+      "phase2": {
+        "completed": 13,
+        "terminated": 3,
+        "total": 16,
+        "completionRatePct": 81
+      },
       "phase1": {
         "completed": 14,
         "terminated": 0,
@@ -81,12 +87,6 @@
         "terminated": 0,
         "total": 16,
         "completionRatePct": 100
-      },
-      "phase2": {
-        "completed": 13,
-        "terminated": 3,
-        "total": 16,
-        "completionRatePct": 81
       },
       "other": {
         "completed": 0,

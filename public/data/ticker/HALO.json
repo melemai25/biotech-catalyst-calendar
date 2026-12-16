@@ -76,10 +76,10 @@
         "total": 14,
         "completionRatePct": 86
       },
-      "phase2": {
-        "completed": 9,
+      "other": {
+        "completed": 7,
         "terminated": 0,
-        "total": 9,
+        "total": 7,
         "completionRatePct": 100
       },
       "phase3": {
@@ -88,10 +88,10 @@
         "total": 3,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 7,
+      "phase2": {
+        "completed": 9,
         "terminated": 0,
-        "total": 7,
+        "total": 9,
         "completionRatePct": 100
       }
     },

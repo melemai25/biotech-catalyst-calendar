@@ -76,7 +76,7 @@
     "withdrawn": 0,
     "suspended": 0,
     "ongoing": 1,
-    "withResults": 21,
+    "withResults": 22,
     "byPhase": {
       "phase2": {
         "completed": 25,
@@ -99,7 +99,7 @@
     },
     "concluded": 112,
     "completionRatePct": 86,
-    "resultsPostedPct": 22
+    "resultsPostedPct": 23
   },
   "events": [
     {
@@ -1176,7 +1176,7 @@
       "phase": "Phase 2",
       "estimated": false,
       "summary": "Systemic Lupus Erythematosus · 186 participants · Status: Completed",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05856448",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05856448",
       "origin": "registry",

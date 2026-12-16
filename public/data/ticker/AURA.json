@@ -70,7 +70,13 @@
     "ongoing": 6,
     "withResults": 1,
     "byPhase": {
-      "phase3": {
+      "other": {
+        "completed": 0,
+        "terminated": 1,
+        "total": 4,
+        "completionRatePct": null
+      },
+      "phase1": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
@@ -82,16 +88,10 @@
         "total": 3,
         "completionRatePct": null
       },
-      "phase1": {
+      "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
-        "completionRatePct": null
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 1,
-        "total": 4,
         "completionRatePct": null
       }
     },
@@ -293,6 +293,21 @@
       "source": "ClinicalTrials.gov NCT06643884",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06643884",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-AURA-0001193125-26-498458",
+      "ticker": "AURA",
+      "date": "2026-12-16",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-16",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526498458/aura-20261215.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

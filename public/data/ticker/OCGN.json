@@ -70,18 +70,6 @@
     "ongoing": 9,
     "withResults": 3,
     "byPhase": {
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 1,
         "terminated": 1,
@@ -92,6 +80,18 @@
         "completed": 0,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -798,7 +798,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Dry Age-related Macular Degeneration · 237 participants · Status: Recruiting",
+      "summary": "Dry Age-related Macular Degeneration · 240 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07770828",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07770828",

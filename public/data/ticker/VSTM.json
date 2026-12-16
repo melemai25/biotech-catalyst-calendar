@@ -67,7 +67,7 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1526119/000110465926115875/tm2627537-1_424b5.htm"
       }
     ],
-    "activeTrials": 19,
+    "activeTrials": 18,
     "phase3Count": 2,
     "phase2Count": 12,
     "leadPhase": 3,
@@ -108,21 +108,6 @@
     "resultsPostedPct": 33
   },
   "events": [
-    {
-      "id": "ct-VSTM-NCT01991938",
-      "ticker": "VSTM",
-      "date": "2016-12-15",
-      "title": "Phase I Dose Escalation Study of VS-5584 in Subjects With Advanced Non-Hematologic Malignancies or Lymphoma",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Non Hematologic Cancers, Metastatic Cancer, Lymphoma · 75 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT01991938",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01991938",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-VSTM-NCT02651727",
       "ticker": "VSTM",
@@ -589,21 +574,6 @@
       "status": "past"
     },
     {
-      "id": "ct-VSTM-NCT07644559",
-      "ticker": "VSTM",
-      "date": "2027-06-15",
-      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Pancreatic Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Pancreatic Ductal Adenocarcinoma (PDAC), G12D Mutated KRAS · 240 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07644559",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07644559",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-VSTM-NCT07659795",
       "ticker": "VSTM",
       "date": "2027-06-15",
@@ -615,6 +585,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07659795",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07659795",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-VSTM-NCT07644559",
+      "ticker": "VSTM",
+      "date": "2027-06-15",
+      "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Pancreatic Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Pancreatic Ductal Adenocarcinoma (PDAC), G12D Mutated KRAS · 240 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07644559",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07644559",
       "origin": "registry",
       "status": "upcoming"
     },

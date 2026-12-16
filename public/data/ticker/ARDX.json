@@ -53,8 +53,8 @@
     "fcfMarginPct": -3.4,
     "marketCapUsd": null,
     "entityName": "ARDELYX, INC.",
-    "activeTrials": 15,
-    "phase3Count": 9,
+    "activeTrials": 14,
+    "phase3Count": 8,
     "phase2Count": 4,
     "leadPhase": 4,
     "upcomingCount": 3,
@@ -70,14 +70,14 @@
     "ongoing": 2,
     "withResults": 13,
     "byPhase": {
-      "other": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 10,
+        "terminated": 0,
+        "total": 10,
+        "completionRatePct": 100
+      },
+      "phase3": {
+        "completed": 8,
         "terminated": 0,
         "total": 10,
         "completionRatePct": 100
@@ -88,11 +88,11 @@
         "total": 7,
         "completionRatePct": 86
       },
-      "phase3": {
-        "completed": 8,
+      "other": {
+        "completed": 2,
         "terminated": 0,
-        "total": 10,
-        "completionRatePct": 100
+        "total": 2,
+        "completionRatePct": null
       }
     },
     "concluded": 27,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 50
   },
   "events": [
-    {
-      "id": "ct-ARDX-NCT02675998",
-      "ticker": "ARDX",
-      "date": "2016-12-15",
-      "title": "An 8-Week Study to Evaluate Tenapanor in the Treatment of Hyperphosphatemia in End-Stage Renal Disease Patients on Hemodialysis (ESRD-HD)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hyperphosphatemia · 219 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02675998",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02675998",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-ARDX-NCT02621892",
       "ticker": "ARDX",

@@ -67,11 +67,11 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1593899/000119312526452659/d164962d8k.htm"
       }
     ],
-    "activeTrials": 32,
-    "phase3Count": 3,
-    "phase2Count": 4,
+    "activeTrials": 33,
+    "phase3Count": 4,
+    "phase2Count": 5,
     "leadPhase": 3,
-    "upcomingCount": 1,
+    "upcomingCount": 2,
     "nextCatalystDate": "2027-01-16",
     "nextCatalystType": "Earnings",
     "daysToNextCatalyst": 31
@@ -81,15 +81,9 @@
     "terminated": 3,
     "withdrawn": 1,
     "suspended": 0,
-    "ongoing": 2,
+    "ongoing": 3,
     "withResults": 4,
     "byPhase": {
-      "phase2": {
-        "completed": 2,
-        "terminated": 2,
-        "total": 5,
-        "completionRatePct": 50
-      },
       "phase1": {
         "completed": 23,
         "terminated": 1,
@@ -99,8 +93,14 @@
       "phase3": {
         "completed": 2,
         "terminated": 0,
-        "total": 3,
+        "total": 4,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 2,
+        "terminated": 2,
+        "total": 5,
+        "completionRatePct": 50
       }
     },
     "concluded": 31,
@@ -736,6 +736,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001593899&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AVIR-NCT07996690",
+      "ticker": "AVIR",
+      "date": "2030-06-15",
+      "title": "Bemnifosbuvir/Ruzasvir in Pediatric Participants With Hepatitis C Virus",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "HEPATITIS C VIRUS CHRONIC INFECTION · 50 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07996690",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07996690",
+      "origin": "registry",
       "status": "upcoming"
     }
   ]

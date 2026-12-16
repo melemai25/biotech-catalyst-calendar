@@ -731,6 +731,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-EYPT-0001193125-26-498454",
+      "ticker": "EYPT",
+      "date": "2026-12-16",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 2.05, 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-16",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/eypt-20261216.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-EYPT-next-earnings",
       "ticker": "EYPT",
       "date": "2027-01-14",

@@ -90,16 +90,16 @@
     "ongoing": 1,
     "withResults": 0,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 1,
         "terminated": 1,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -960,6 +960,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226055954/form6-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OKYO-0001493152-26-056952",
+      "ticker": "OKYO",
+      "date": "2026-12-16",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-16",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226056952/form6-k.htm",
       "origin": "edgar",
       "status": "past"
     },

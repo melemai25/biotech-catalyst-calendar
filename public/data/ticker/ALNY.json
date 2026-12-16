@@ -70,11 +70,11 @@
     "ongoing": 30,
     "withResults": 24,
     "byPhase": {
-      "other": {
-        "completed": 3,
-        "terminated": 2,
-        "total": 15,
-        "completionRatePct": 60
+      "phase2": {
+        "completed": 16,
+        "terminated": 5,
+        "total": 30,
+        "completionRatePct": 76
       },
       "phase1": {
         "completed": 14,
@@ -82,17 +82,17 @@
         "total": 24,
         "completionRatePct": 82
       },
-      "phase2": {
-        "completed": 16,
-        "terminated": 5,
-        "total": 30,
-        "completionRatePct": 76
-      },
       "phase3": {
         "completed": 10,
         "terminated": 0,
         "total": 15,
         "completionRatePct": 100
+      },
+      "other": {
+        "completed": 3,
+        "terminated": 2,
+        "total": 15,
+        "completionRatePct": 60
       }
     },
     "concluded": 54,
@@ -1023,7 +1023,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy, hATTR-PN · 125 participants · Status: Recruiting",
+      "summary": "Hereditary Transthyretin-Mediated Amyloidosis With Polyneuropathy, hATTR-PN · 149 participants · Status: Active Not Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07223203",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07223203",
@@ -1113,7 +1113,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Alzheimer's Disease · 50 participants · Status: Recruiting",
+      "summary": "Alzheimer's Disease · 75 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07214727",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07214727",

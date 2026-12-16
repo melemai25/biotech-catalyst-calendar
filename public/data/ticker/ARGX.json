@@ -76,12 +76,6 @@
         "total": 25,
         "completionRatePct": 69
       },
-      "other": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 10,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 11,
         "terminated": 4,
@@ -93,6 +87,12 @@
         "terminated": 0,
         "total": 19,
         "completionRatePct": 100
+      },
+      "other": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 10,
+        "completionRatePct": null
       }
     },
     "concluded": 45,
@@ -1616,21 +1616,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARGX-NCT07570316",
-      "ticker": "ARGX",
-      "date": "2028-06-15",
-      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Graves' Disease, Graves Disease · 230 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07570316",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07570316",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ARGX-NCT07596849",
       "ticker": "ARGX",
       "date": "2028-06-15",
@@ -1642,6 +1627,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07596849",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07596849",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ARGX-NCT07570316",
+      "ticker": "ARGX",
+      "date": "2028-06-15",
+      "title": "A Study to Assess Efficacy and Safety of Efgartigimod PH20 SC PFS in Adult Participants With Graves' Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Graves' Disease, Graves Disease · 230 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07570316",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07570316",
       "origin": "registry",
       "status": "upcoming"
     },
