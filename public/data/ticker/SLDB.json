@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-05-06",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 142
+    "daysToNextCatalyst": 141
   },
   "trialStats": {
     "completed": 2,
@@ -70,14 +70,14 @@
     "ongoing": 4,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 0,
+      "phase2": {
+        "completed": 1,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
       },
-      "phase2": {
-        "completed": 1,
+      "phase1": {
+        "completed": 0,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
@@ -100,21 +100,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-SLDB-0000950170-25-086215",
-      "ticker": "SLDB",
-      "date": "2025-06-13",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02, 5.07, 9.01. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-13",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707502/000095017025086215/sldb-20250612.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-SLDB-0001193125-25-262795",
       "ticker": "SLDB",

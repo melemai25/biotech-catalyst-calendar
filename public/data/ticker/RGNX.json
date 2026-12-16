@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 4,
@@ -421,6 +421,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-20261105.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-RGNX-0001193125-26-497484",
+      "ticker": "RGNX",
+      "date": "2026-12-15",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526497484/rgnx-20261210.htm",
       "origin": "edgar",
       "status": "past"
     },

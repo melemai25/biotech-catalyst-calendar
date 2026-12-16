@@ -11,7 +11,7 @@
   "activeTrials": 27,
   "phase3": 15,
   "phase2": 12,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 17,
     "phase2Count": 15,
     "leadPhase": 3,
-    "upcomingCount": 52,
+    "upcomingCount": 53,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 15
   },
   "trialStats": {
     "completed": 6,
@@ -70,28 +70,28 @@
     "ongoing": 59,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 14,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 5,
         "terminated": 5,
         "total": 38,
         "completionRatePct": 50
       },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 1,
         "terminated": 0,
         "total": 17,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 14,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -536,21 +536,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT06637501",
-      "ticker": "ONC",
-      "date": "2026-11-15",
-      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06637501",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ONC-NCT07820891",
       "ticker": "ONC",
       "date": "2026-11-22",
@@ -622,6 +607,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07855991",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07855991",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06637501",
+      "ticker": "ONC",
+      "date": "2027-03-15",
+      "title": "A Study to Investigate Sonrotoclax Combined With Zanubrutinib Versus Zanubrutinib Alone in Participants With Previously Untreated Chronic Lymphocytic Leukemia",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia · 94 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06637501",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06637501",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -956,17 +956,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06589596",
+      "id": "ct-ONC-NCT04771130",
       "ticker": "ONC",
       "date": "2028-08-31",
-      "title": "An Investigational Study of BGB-58067 As a Single Agent and in Combination With Anticancer Agents in Participants With Advanced Solid Tumors",
+      "title": "A Study of BGB-11417 in Participants With Myeloid Malignancies",
       "type": "Trial Milestone",
-      "phase": "Phase 1",
+      "phase": "Phase 1/Phase 2",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 695 participants · Status: Recruiting",
+      "summary": "Acute Myeloid Leukemia, Myelodysplastic Syndromes, Myelodysplastic/Myeloproliferative Neoplasm · 260 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06589596",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06589596",
+      "source": "ClinicalTrials.gov NCT04771130",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04771130",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -986,32 +986,32 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT04771130",
+      "id": "ct-ONC-NCT06589596",
       "ticker": "ONC",
       "date": "2028-08-31",
-      "title": "A Study of BGB-11417 in Participants With Myeloid Malignancies",
+      "title": "An Investigational Study of BGB-58067 As a Single Agent and in Combination With Anticancer Agents in Participants With Advanced Solid Tumors",
       "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Acute Myeloid Leukemia, Myelodysplastic Syndromes, Myelodysplastic/Myeloproliferative Neoplasm · 260 participants · Status: Recruiting",
+      "summary": "Advanced Solid Tumor · 695 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT04771130",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04771130",
+      "source": "ClinicalTrials.gov NCT06589596",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06589596",
       "origin": "registry",
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06598800",
+      "id": "ct-ONC-NCT07619287",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
+      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
+      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06598800",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
+      "source": "ClinicalTrials.gov NCT07619287",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1031,17 +1031,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07619287",
+      "id": "ct-ONC-NCT06598800",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
+      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
+      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07619287",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
+      "source": "ClinicalTrials.gov NCT06598800",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1196,21 +1196,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07887646",
-      "ticker": "ONC",
-      "date": "2029-10-31",
-      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0920 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Diffuse Large B-Cell Lymphoma, B-cell Malignancies · 70 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07887646",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07887646",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07881211",
       "ticker": "ONC",
       "date": "2029-10-31",
@@ -1226,17 +1211,32 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06697184",
+      "id": "ct-ONC-NCT07887646",
+      "ticker": "ONC",
+      "date": "2029-10-31",
+      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0920 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Diffuse Large B-Cell Lymphoma, B-cell Malignancies · 70 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07887646",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07887646",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT07811271",
       "ticker": "ONC",
       "date": "2029-11-30",
-      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
+      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
       "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
+      "phase": "Phase 3",
       "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
+      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06697184",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
+      "source": "ClinicalTrials.gov NCT07811271",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1256,17 +1256,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07811271",
+      "id": "ct-ONC-NCT06697184",
       "ticker": "ONC",
       "date": "2029-11-30",
-      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
+      "title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 1/Phase 2",
       "estimated": false,
-      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
+      "summary": "Chronic Lymphocytic Leukemia, CLL, Mantle Cell Lymphoma · 258 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07811271",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
+      "source": "ClinicalTrials.gov NCT06697184",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
       "origin": "registry",
       "status": "upcoming"
     },

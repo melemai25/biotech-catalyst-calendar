@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -52,8 +52,20 @@
     "rndIntensityPct": null,
     "fcfMarginPct": null,
     "marketCapUsd": null,
-    "entityName": "ERASCA, INC.",
+    "entityName": "Erasca, Inc.",
     "financingSinceCash": [
+      {
+        "date": "2026-12-15",
+        "form": "8-K",
+        "label": "Unregistered sale of shares (private placement)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/d245648d8k.htm"
+      },
+      {
+        "date": "2026-12-15",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497454/d909460d424b5.htm"
+      },
       {
         "date": "2026-12-14",
         "form": "424B5",
@@ -74,7 +86,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-20",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 36
+    "daysToNextCatalyst": 35
   },
   "trialStats": {
     "completed": 4,
@@ -84,16 +96,16 @@
     "ongoing": 4,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 5,
         "completionRatePct": null
       },
       "phase3": {
@@ -495,6 +507,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-14",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495275/eras-20261211.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ERAS-0001193125-26-497472",
+      "ticker": "ERAS",
+      "date": "2026-12-15",
+      "title": "8-K filed: Material agreement, Other event",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 3.02, 8.01, 9.01. Material agreement; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526497472/d245648d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

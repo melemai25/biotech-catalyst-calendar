@@ -11,7 +11,7 @@
   "activeTrials": 6,
   "phase3": 2,
   "phase2": 4,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 58
+    "daysToNextCatalyst": 57
   },
   "trialStats": {
     "completed": 3,
@@ -70,10 +70,10 @@
     "ongoing": 6,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
+      "phase3": {
         "completed": 0,
-        "terminated": 1,
-        "total": 5,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       },
       "phase1": {
@@ -82,10 +82,10 @@
         "total": 3,
         "completionRatePct": null
       },
-      "phase3": {
+      "phase2": {
         "completed": 0,
-        "terminated": 0,
-        "total": 2,
+        "terminated": 1,
+        "total": 5,
         "completionRatePct": null
       }
     },
@@ -110,21 +110,6 @@
       "status": "past"
     },
     {
-      "id": "ct-EIKN-NCT03486301",
-      "ticker": "EIKN",
-      "date": "2024-03-31",
-      "title": "BDB001-101: Clinical Study of BDB001 as a Mono-therapy or in Combination With Pembrolizumab",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Tumor, Solid · 87 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT03486301",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03486301",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-EIKN-NCT04840394",
       "ticker": "EIKN",
       "date": "2024-03-31",
@@ -136,6 +121,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04840394",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04840394",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-EIKN-NCT03486301",
+      "ticker": "EIKN",
+      "date": "2024-03-31",
+      "title": "BDB001-101: Clinical Study of BDB001 as a Mono-therapy or in Combination With Pembrolizumab",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Tumor, Solid · 87 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT03486301",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03486301",
       "origin": "registry",
       "status": "past"
     },

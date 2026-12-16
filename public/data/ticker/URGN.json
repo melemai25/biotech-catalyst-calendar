@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 50
+    "daysToNextCatalyst": 49
   },
   "trialStats": {
     "completed": 10,
@@ -70,6 +70,12 @@
     "ongoing": 5,
     "withResults": 6,
     "byPhase": {
+      "phase3": {
+        "completed": 3,
+        "terminated": 1,
+        "total": 7,
+        "completionRatePct": 75
+      },
       "other": {
         "completed": 3,
         "terminated": 0,
@@ -81,12 +87,6 @@
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 3,
-        "terminated": 1,
-        "total": 7,
-        "completionRatePct": 75
       },
       "phase2": {
         "completed": 3,
@@ -173,21 +173,6 @@
       "source": "ClinicalTrials.gov NCT05243550",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05243550",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-URGN-0001193125-25-140339",
-      "ticker": "URGN",
-      "date": "2025-06-13",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-13",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1668243/000119312525140339/d98388d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

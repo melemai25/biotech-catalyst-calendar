@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -67,27 +67,27 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926122766/tm2628246d4_424b5.htm"
       }
     ],
-    "activeTrials": 4,
-    "phase3Count": 4,
+    "activeTrials": 5,
+    "phase3Count": 5,
     "phase2Count": 4,
     "leadPhase": 3,
-    "upcomingCount": 4,
+    "upcomingCount": 5,
     "nextCatalystDate": "2027-01-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 47
+    "daysToNextCatalyst": 46
   },
   "trialStats": {
     "completed": 0,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 4,
+    "ongoing": 5,
     "withResults": 0,
     "byPhase": {
       "phase3": {
         "completed": 0,
         "terminated": 0,
-        "total": 4,
+        "total": 5,
         "completionRatePct": null
       }
     },
@@ -558,6 +558,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05789056",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05789056",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-QNRX-NCT07993661",
+      "ticker": "QNRX",
+      "date": "2028-06-15",
+      "title": "A Long-Term Extension Study of QRX003 Lotion in Participants With Netherton Syndrome.",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Netherton Syndrome · 44 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07993661",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07993661",
       "origin": "registry",
       "status": "upcoming"
     }

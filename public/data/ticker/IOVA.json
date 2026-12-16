@@ -11,7 +11,7 @@
   "activeTrials": 8,
   "phase3": 1,
   "phase2": 7,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 9,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 3,
@@ -70,6 +70,12 @@
     "ongoing": 9,
     "withResults": 3,
     "byPhase": {
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 2,
         "terminated": 2,
@@ -80,12 +86,6 @@
         "completed": 1,
         "terminated": 1,
         "total": 2,
-        "completionRatePct": null
-      },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
         "completionRatePct": null
       },
       "phase3": {
@@ -143,21 +143,6 @@
       "source": "ClinicalTrials.gov NCT04155710",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04155710",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IOVA-0001104659-25-059464",
-      "ticker": "IOVA",
-      "date": "2025-06-13",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02. Leadership change. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-13",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1425205/000110465925059464/tm2517988d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -588,7 +573,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Metastatic Non Small Cell Lung Cancer · 170 participants · Status: Recruiting",
+      "summary": "Metastatic Non Small Cell Lung Cancer · 260 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT04614103",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04614103",

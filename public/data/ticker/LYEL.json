@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 0,
@@ -90,9 +90,9 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase3": {
+      "other": {
         "completed": 0,
-        "terminated": 0,
+        "terminated": 1,
         "total": 1,
         "completionRatePct": null
       },
@@ -102,9 +102,9 @@
         "total": 3,
         "completionRatePct": null
       },
-      "other": {
+      "phase3": {
         "completed": 0,
-        "terminated": 1,
+        "terminated": 0,
         "total": 1,
         "completionRatePct": null
       }
@@ -381,6 +381,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-10",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526492746/d178954d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-LYEL-0001193125-26-496741",
+      "ticker": "LYEL",
+      "date": "2026-12-15",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526496741/d199330d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

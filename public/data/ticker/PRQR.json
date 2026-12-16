@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -76,16 +76,16 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -601,6 +601,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-10",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926136111/tm2631525d2_6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-PRQR-0001104659-26-137174",
+      "ticker": "PRQR",
+      "date": "2026-12-15",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926137174/tm2631889d1_6k.htm",
       "origin": "edgar",
       "status": "past"
     }

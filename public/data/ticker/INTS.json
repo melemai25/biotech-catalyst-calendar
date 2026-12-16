@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-15",
+  "generatedDate": "2026-12-16",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-30",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 46
+    "daysToNextCatalyst": 45
   },
   "trialStats": {
     "completed": 1,
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT03058289",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03058289",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-INTS-0001628280-25-031311",
-      "ticker": "INTS",
-      "date": "2025-06-13",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-13",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1567264/000162828025031311/intensity-20250611.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
