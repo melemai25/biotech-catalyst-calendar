@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-02-05",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 7,
@@ -169,17 +169,17 @@
       "status": "past"
     },
     {
-      "id": "ct-FATE-NCT05395052",
+      "id": "ct-FATE-NCT04551885",
       "ticker": "FATE",
       "date": "2023-08-11",
-      "title": "FT536 Monotherapy and in Combination With Monoclonal Antibodies in Advanced Solid Tumors",
+      "title": "FT516 in Combination With Monoclonal Antibodies in Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Non Small Cell Lung Cancer, Colorectal Cancer, Breast Cancer · 5 participants · Status: Terminated",
+      "summary": "Solid Tumor, Adult · 12 participants · Status: Terminated",
       "result": null,
-      "source": "ClinicalTrials.gov NCT05395052",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05395052",
+      "source": "ClinicalTrials.gov NCT04551885",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04551885",
       "origin": "registry",
       "status": "past"
     },
@@ -199,17 +199,17 @@
       "status": "past"
     },
     {
-      "id": "ct-FATE-NCT04551885",
+      "id": "ct-FATE-NCT05395052",
       "ticker": "FATE",
       "date": "2023-08-11",
-      "title": "FT516 in Combination With Monoclonal Antibodies in Advanced Solid Tumors",
+      "title": "FT536 Monotherapy and in Combination With Monoclonal Antibodies in Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Solid Tumor, Adult · 12 participants · Status: Terminated",
+      "summary": "Non Small Cell Lung Cancer, Colorectal Cancer, Breast Cancer · 5 participants · Status: Terminated",
       "result": null,
-      "source": "ClinicalTrials.gov NCT04551885",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04551885",
+      "source": "ClinicalTrials.gov NCT05395052",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05395052",
       "origin": "registry",
       "status": "past"
     },

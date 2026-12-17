@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 3,
   "phase2": 1,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -64,13 +64,13 @@
         "date": "2026-10-08",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417984/d177446dexfilingfees.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417984/d177446d424b5.htm"
       },
       {
         "date": "2026-10-08",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417977/d176371dexfilingfees.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526417977/d176371d424b5.htm"
       },
       {
         "date": "2026-10-06",
@@ -92,7 +92,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 49
+    "daysToNextCatalyst": 48
   },
   "trialStats": {
     "completed": 7,
@@ -102,17 +102,17 @@
     "ongoing": 2,
     "withResults": 3,
     "byPhase": {
-      "phase2": {
-        "completed": 4,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": 100
-      },
       "phase1": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 4,
+        "terminated": 0,
+        "total": 5,
+        "completionRatePct": 100
       },
       "phase3": {
         "completed": 3,

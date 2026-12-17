@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 2,
     "phase2Count": 4,
     "leadPhase": 3,
-    "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-17",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 3,
+    "nextCatalystDate": "2027-01-14",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 4,
@@ -70,16 +70,16 @@
     "ongoing": 5,
     "withResults": 1,
     "byPhase": {
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 2,
         "terminated": 0,
         "total": 4,
-        "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 2,
         "completionRatePct": null
       },
       "phase1": {
@@ -88,10 +88,10 @@
         "total": 2,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 0,
+      "phase3": {
+        "completed": 1,
         "terminated": 0,
-        "total": 1,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -458,7 +458,7 @@
       "source": "ClinicalTrials.gov NCT07444294",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07444294",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-SRRK-next-earnings",

@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -68,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-06-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 181
+    "daysToNextCatalyst": 180
   },
   "trialStats": {
     "completed": 3,
@@ -76,7 +76,7 @@
     "withdrawn": 0,
     "suspended": 0,
     "ongoing": 4,
-    "withResults": 2,
+    "withResults": 3,
     "byPhase": {
       "phase3": {
         "completed": 2,
@@ -84,16 +84,16 @@
         "total": 5,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 1,
         "terminated": 1,
         "total": 2,
+        "completionRatePct": null
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -216,7 +216,7 @@
       "phase": "Phase 3",
       "estimated": false,
       "summary": "Hereditary Angioedema, Hereditary Angioedema Type I, Hereditary Angioedema Type II · 134 participants · Status: Completed",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT06343779",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06343779",
       "origin": "registry",

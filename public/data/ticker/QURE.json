@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 0,
   "phase2": 5,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,21 +53,21 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "uniQure N.V.",
-    "activeTrials": 6,
-    "phase3Count": 0,
+    "activeTrials": 7,
+    "phase3Count": 1,
     "phase2Count": 6,
-    "leadPhase": 2,
-    "upcomingCount": 5,
+    "leadPhase": 3,
+    "upcomingCount": 6,
     "nextCatalystDate": "2027-02-10",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 2,
     "terminated": 0,
     "withdrawn": 1,
     "suspended": 0,
-    "ongoing": 5,
+    "ongoing": 6,
     "withResults": 0,
     "byPhase": {
       "phase2": {
@@ -78,6 +78,12 @@
       },
       "other": {
         "completed": 1,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
@@ -520,6 +526,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06100276",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06100276",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-QURE-NCT08000239",
+      "ticker": "QURE",
+      "date": "2032-12-15",
+      "title": "AMT-130 in Huntington's Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Huntington's Disease · 192 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08000239",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08000239",
       "origin": "registry",
       "status": "upcoming"
     }

@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -86,7 +86,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 30
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 12,
@@ -742,21 +742,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-VIR-NCT06960395",
-      "ticker": "VIR",
-      "date": "2029-08-15",
-      "title": "Safety and Preliminary Efficacy of VIR-5525 and VIR-5525 + Pembrolizumab in Participants With Locally Advanced or Metastatic Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Solid Tumor Malignancies, EGFR Positive Solid Tumors, EGFR · 450 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06960395",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06960395",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-VIR-NCT07128550",
       "ticker": "VIR",
       "date": "2029-08-15",
@@ -768,6 +753,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07128550",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07128550",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-VIR-NCT06960395",
+      "ticker": "VIR",
+      "date": "2029-08-15",
+      "title": "Safety and Preliminary Efficacy of VIR-5525 and VIR-5525 + Pembrolizumab in Participants With Locally Advanced or Metastatic Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Solid Tumor Malignancies, EGFR Positive Solid Tumors, EGFR · 450 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06960395",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06960395",
       "origin": "registry",
       "status": "upcoming"
     },

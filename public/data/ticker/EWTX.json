@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,27 +53,27 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Edgewise Therapeutics, Inc.",
-    "activeTrials": 17,
+    "activeTrials": 18,
     "phase3Count": 0,
     "phase2Count": 6,
     "leadPhase": 2,
-    "upcomingCount": 6,
+    "upcomingCount": 7,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 30
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 12,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 5,
+    "ongoing": 6,
     "withResults": 1,
     "byPhase": {
       "phase1": {
         "completed": 11,
         "terminated": 0,
-        "total": 11,
+        "total": 12,
         "completionRatePct": 100
       },
       "phase2": {
@@ -461,6 +461,21 @@
       "source": "Projected from SEC EDGAR filing cadence",
       "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710072&type=8-K",
       "origin": "edgar",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-EWTX-NCT08000343",
+      "ticker": "EWTX",
+      "date": "2027-02-15",
+      "title": "A Study to Evaluate the Absorption, Metabolism, and Excretion of Orally Administered [14C]-EDG-15400",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Adult Males · 8 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08000343",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08000343",
+      "origin": "registry",
       "status": "upcoming"
     },
     {

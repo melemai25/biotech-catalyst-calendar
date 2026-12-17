@@ -11,7 +11,7 @@
   "activeTrials": 12,
   "phase3": 7,
   "phase2": 5,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 15,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 15
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 3,
@@ -78,10 +78,10 @@
     "ongoing": 17,
     "withResults": 2,
     "byPhase": {
-      "phase3": {
-        "completed": 0,
+      "phase1": {
+        "completed": 1,
         "terminated": 0,
-        "total": 7,
+        "total": 5,
         "completionRatePct": null
       },
       "phase2": {
@@ -90,10 +90,10 @@
         "total": 7,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 1,
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
-        "total": 5,
+        "total": 7,
         "completionRatePct": null
       },
       "other": {
@@ -499,21 +499,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RVMD-NCT06162221",
-      "ticker": "RVMD",
-      "date": "2027-06-15",
-      "title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Non-Small Cell Lung Cancer, NSCLC, KRAS, NRAS, HRAS-mutated NSCLC, KRAS G12C-mutated Solid Tumors, Lung Cancer · 616 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06162221",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06162221",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RVMD-NCT06881784",
       "ticker": "RVMD",
       "date": "2027-12-01",
@@ -529,21 +514,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RVMD-NCT07349537",
-      "ticker": "RVMD",
-      "date": "2028-04-15",
-      "title": "Study of RMC-5127 in Patients With Advanced KRAS G12V-Mutant Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Non-small Cell Lung Cancer (NSCLC), Colorectal Cancer (CRC), Pancreatic Adenocarcinoma · 574 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07349537",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07349537",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RVMD-NCT07491445",
       "ticker": "RVMD",
       "date": "2028-04-15",
@@ -555,6 +525,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07491445",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07491445",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RVMD-NCT07349537",
+      "ticker": "RVMD",
+      "date": "2028-06-30",
+      "title": "Study of RMC-5127 in Patients With Advanced KRAS G12V-Mutant Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Non-small Cell Lung Cancer (NSCLC), Colorectal Cancer (CRC), Pancreatic Adenocarcinoma · 694 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07349537",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07349537",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -645,6 +630,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07397338",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07397338",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RVMD-NCT06162221",
+      "ticker": "RVMD",
+      "date": "2029-09-15",
+      "title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Non-Small Cell Lung Cancer, NSCLC, KRAS, NRAS, HRAS-mutated NSCLC, KRAS G12C-mutated Solid Tumors, Lung Cancer · 662 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06162221",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06162221",
       "origin": "registry",
       "status": "upcoming"
     },

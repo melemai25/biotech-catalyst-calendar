@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,21 +60,27 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 49
+    "daysToNextCatalyst": 48
   },
   "trialStats": {
     "completed": 43,
-    "terminated": 19,
+    "terminated": 20,
     "withdrawn": 12,
     "suspended": 0,
-    "ongoing": 11,
+    "ongoing": 10,
     "withResults": 41,
     "byPhase": {
       "other": {
         "completed": 11,
-        "terminated": 6,
+        "terminated": 7,
         "total": 22,
-        "completionRatePct": 65
+        "completionRatePct": 61
+      },
+      "phase3": {
+        "completed": 14,
+        "terminated": 8,
+        "total": 32,
+        "completionRatePct": 64
       },
       "phase1": {
         "completed": 10,
@@ -87,16 +93,10 @@
         "terminated": 3,
         "total": 18,
         "completionRatePct": 73
-      },
-      "phase3": {
-        "completed": 14,
-        "terminated": 8,
-        "total": 32,
-        "completionRatePct": 64
       }
     },
-    "concluded": 74,
-    "completionRatePct": 58,
+    "concluded": 75,
+    "completionRatePct": 57,
     "resultsPostedPct": 95
   },
   "events": [
@@ -568,12 +568,12 @@
     {
       "id": "ct-UTHR-NCT05203510",
       "ticker": "UTHR",
-      "date": "2026-04-30",
+      "date": "2026-04-16",
       "title": "A Study of a Mean Pulmonary Artery Pressure-Targeted Approach With Early and Rapid Treprostinil Therapy to Reverse Right Ventricular Remodeling in Participants With Pulmonary Arterial Hypertension",
       "type": "Trial Milestone",
       "phase": "Phase 4",
       "estimated": false,
-      "summary": "Pulmonary Arterial Hypertension · 52 participants · Status: Active Not Recruiting",
+      "summary": "Pulmonary Arterial Hypertension · 52 participants · Status: Terminated",
       "result": null,
       "source": "ClinicalTrials.gov NCT05203510",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05203510",

@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-16",
+  "generatedDate": "2026-12-17",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Protara Therapeutics, Inc.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-16",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130131/ea0314685-424b5_protara.htm"
+      }
+    ],
     "activeTrials": 6,
     "phase3Count": 2,
     "phase2Count": 3,
@@ -60,7 +68,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 50
+    "daysToNextCatalyst": 49
   },
   "trialStats": {
     "completed": 3,
@@ -76,14 +84,14 @@
         "total": 2,
         "completionRatePct": null
       },
-      "phase2": {
-        "completed": 0,
+      "phase1": {
+        "completed": 2,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 2,
+      "phase2": {
+        "completed": 0,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
