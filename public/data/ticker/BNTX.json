@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 60
+    "daysToNextCatalyst": 59
   },
   "trialStats": {
     "completed": 36,
@@ -70,6 +70,18 @@
     "ongoing": 32,
     "withResults": 30,
     "byPhase": {
+      "phase2": {
+        "completed": 12,
+        "terminated": 6,
+        "total": 38,
+        "completionRatePct": 67
+      },
+      "phase1": {
+        "completed": 8,
+        "terminated": 1,
+        "total": 15,
+        "completionRatePct": 89
+      },
       "phase3": {
         "completed": 14,
         "terminated": 0,
@@ -81,18 +93,6 @@
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 8,
-        "terminated": 1,
-        "total": 15,
-        "completionRatePct": 89
-      },
-      "phase2": {
-        "completed": 12,
-        "terminated": 6,
-        "total": 38,
-        "completionRatePct": 67
       }
     },
     "concluded": 45,
@@ -1691,6 +1691,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-BNTX-0001776985-26-000091",
+      "ticker": "BNTX",
+      "date": "2026-12-17",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-17",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000091/form6-kgostrtdate17dec2026.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-BNTX-NCT07392372",
       "ticker": "BNTX",
       "date": "2027-02-15",
@@ -1721,21 +1736,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06449209",
-      "ticker": "BNTX",
-      "date": "2027-06-15",
-      "title": "Safety, Preliminary Effectiveness of BNT327, an Investigational Therapy for Patients With Small-cell Lung Cancer in Combination With Chemotherapy",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Extensive-stage Small-cell Lung Cancer, Small-cell Lung Cancer · 110 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06449209",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06449209",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07379580",
       "ticker": "BNTX",
       "date": "2027-06-15",
@@ -1747,6 +1747,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07379580",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07379580",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06449209",
+      "ticker": "BNTX",
+      "date": "2027-06-15",
+      "title": "Safety, Preliminary Effectiveness of BNT327, an Investigational Therapy for Patients With Small-cell Lung Cancer in Combination With Chemotherapy",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Extensive-stage Small-cell Lung Cancer, Small-cell Lung Cancer · 110 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06449209",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06449209",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1886,21 +1901,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT04534205",
-      "ticker": "BNTX",
-      "date": "2029-04-15",
-      "title": "A Clinical Trial Investigating the Safety, Tolerability, and Therapeutic Effects of BNT113 in Combination With Pembrolizumab Versus Pembrolizumab Alone for Patients With a Form of Head and Neck Cancer Positive for Human Papilloma Virus 16 and Expressing the Protein PD-L1",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Unresectable Head and Neck Squamous Cell Carcinoma, Metastatic Head and Neck Cancer, Recurrent Head and Neck Cancer · 358 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04534205",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04534205",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT06712355",
       "ticker": "BNTX",
       "date": "2029-04-15",
@@ -1912,6 +1912,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06712355",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06712355",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT04534205",
+      "ticker": "BNTX",
+      "date": "2029-04-15",
+      "title": "A Clinical Trial Investigating the Safety, Tolerability, and Therapeutic Effects of BNT113 in Combination With Pembrolizumab Versus Pembrolizumab Alone for Patients With a Form of Head and Neck Cancer Positive for Human Papilloma Virus 16 and Expressing the Protein PD-L1",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "Unresectable Head and Neck Squamous Cell Carcinoma, Metastatic Head and Neck Cancer, Recurrent Head and Neck Cancer · 358 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04534205",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04534205",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2021,21 +2036,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06892548",
-      "ticker": "BNTX",
-      "date": "2030-05-15",
-      "title": "A Clinical Study to Investigate the Efficacy and Safety of an Investigational Combination Therapy With BNT324 and BNT327 in Patients With Advanced Lung Cancer",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Lung Cancer · 714 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06892548",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06892548",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07186842",
       "ticker": "BNTX",
       "date": "2030-05-15",
@@ -2047,6 +2047,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07186842",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07186842",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06892548",
+      "ticker": "BNTX",
+      "date": "2030-05-15",
+      "title": "A Clinical Study to Investigate the Efficacy and Safety of an Investigational Combination Therapy With BNT324 and BNT327 in Patients With Advanced Lung Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Lung Cancer · 714 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06892548",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06892548",
       "origin": "registry",
       "status": "upcoming"
     },

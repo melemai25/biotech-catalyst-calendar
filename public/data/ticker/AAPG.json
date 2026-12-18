@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 7,
   "phase2": 8,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 15,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 14
+    "daysToNextCatalyst": 13
   },
   "trialStats": {
     "completed": 10,
@@ -70,11 +70,11 @@
     "ongoing": 36,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 3,
-        "total": 22,
-        "completionRatePct": 25
+      "phase3": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 7,
+        "completionRatePct": null
       },
       "phase1": {
         "completed": 9,
@@ -82,11 +82,11 @@
         "total": 22,
         "completionRatePct": 82
       },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 7,
-        "completionRatePct": null
+      "phase2": {
+        "completed": 1,
+        "terminated": 3,
+        "total": 22,
+        "completionRatePct": 25
       },
       "other": {
         "completed": 0,
@@ -296,21 +296,6 @@
       "status": "past"
     },
     {
-      "id": "ct-AAPG-NCT03913949",
-      "ticker": "AAPG",
-      "date": "2024-10-20",
-      "title": "A Study to Evaluate the Safety,PK and PD of APG-2575 in Patients With Hematologic Malignancies",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Non Hodgkin Lymphoma · 74 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT03913949",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03913949",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-AAPG-NCT04494503",
       "ticker": "AAPG",
       "date": "2024-10-20",
@@ -322,6 +307,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04494503",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04494503",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-AAPG-NCT03913949",
+      "ticker": "AAPG",
+      "date": "2024-10-20",
+      "title": "A Study to Evaluate the Safety,PK and PD of APG-2575 in Patients With Hematologic Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, Non Hodgkin Lymphoma · 74 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT03913949",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03913949",
       "origin": "registry",
       "status": "past"
     },
@@ -1676,21 +1676,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-AAPG-NCT05773586",
-      "ticker": "AAPG",
-      "date": "2027-12-31",
-      "title": "A Study to Evaluate the Safety, Pharmacokinetics and Preliminary Efficacy of APG-5918.",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Anemia · 105 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05773586",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05773586",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-AAPG-NCT06051409",
       "ticker": "AAPG",
       "date": "2027-12-31",
@@ -1702,6 +1687,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06051409",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06051409",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-AAPG-NCT05773586",
+      "ticker": "AAPG",
+      "date": "2027-12-31",
+      "title": "A Study to Evaluate the Safety, Pharmacokinetics and Preliminary Efficacy of APG-5918.",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Anemia · 105 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05773586",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05773586",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 8,
   "phase3": 3,
   "phase2": 5,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "activeTrials": 22,
     "phase3Count": 6,
@@ -20,7 +20,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 14
+    "daysToNextCatalyst": 13
   },
   "trialStats": {
     "completed": 12,
@@ -42,17 +42,17 @@
         "total": 6,
         "completionRatePct": null
       },
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 3,
         "terminated": 2,
         "total": 5,
         "completionRatePct": 60
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
+        "completionRatePct": null
       }
     },
     "concluded": 30,
@@ -703,6 +703,21 @@
       "source": "ClinicalTrials.gov NCT04442022",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04442022",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-KPTI-0001193125-26-502199",
+      "ticker": "KPTI",
+      "date": "2026-12-18",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526502199/d832639d8k.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

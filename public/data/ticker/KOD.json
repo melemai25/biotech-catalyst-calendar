@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -52,8 +52,14 @@
     "rndIntensityPct": 87,
     "fcfMarginPct": null,
     "marketCapUsd": null,
-    "entityName": "KODIAK SCIENCES INC.",
+    "entityName": "Kodiak Sciences Inc.",
     "financingSinceCash": [
+      {
+        "date": "2026-12-17",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm"
+      },
       {
         "date": "2026-12-16",
         "form": "424B5",
@@ -68,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 3,

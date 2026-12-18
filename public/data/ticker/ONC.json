@@ -11,7 +11,7 @@
   "activeTrials": 27,
   "phase3": 15,
   "phase2": 12,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 55,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 14
+    "daysToNextCatalyst": 13
   },
   "trialStats": {
     "completed": 6,
@@ -70,6 +70,12 @@
     "ongoing": 60,
     "withResults": 1,
     "byPhase": {
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 14,
+        "completionRatePct": null
+      },
       "phase1": {
         "completed": 5,
         "terminated": 5,
@@ -80,12 +86,6 @@
         "completed": 1,
         "terminated": 0,
         "total": 18,
-        "completionRatePct": null
-      },
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 14,
         "completionRatePct": null
       },
       "other": {
@@ -296,21 +296,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT06253195",
-      "ticker": "ONC",
-      "date": "2026-04-23",
-      "title": "BGB-43395 Alone or as Part of Combination Therapies in Chinese Participants With HR+/HER2- Breast Cancer and Other Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor, Metastatic Solid Tumor, Hormone-receptor-positive Breast Cancer · 33 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06253195",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06253195",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ONC-NCT06585488",
       "ticker": "ONC",
       "date": "2026-04-23",
@@ -322,6 +307,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06585488",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06585488",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ONC-NCT06253195",
+      "ticker": "ONC",
+      "date": "2026-04-23",
+      "title": "BGB-43395 Alone or as Part of Combination Therapies in Chinese Participants With HR+/HER2- Breast Cancer and Other Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor, Metastatic Solid Tumor, Hormone-receptor-positive Breast Cancer · 33 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06253195",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06253195",
       "origin": "registry",
       "status": "past"
     },
@@ -551,21 +551,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT04170283",
-      "ticker": "ONC",
-      "date": "2026-12-31",
-      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04170283",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06625593",
       "ticker": "ONC",
       "date": "2026-12-31",
@@ -577,6 +562,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06625593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT04170283",
+      "ticker": "ONC",
+      "date": "2026-12-31",
+      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04170283",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -986,21 +986,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07746141",
-      "ticker": "ONC",
-      "date": "2028-09-30",
-      "title": "A First-in-Human Study Investigating BG-85738 Alone or in Combination With Other Antitumor Agents in Patients With Advanced or Metastatic Solid Tumors With Rat Sarcoma Virus (RAS) Mutations",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "RAS Mutation, Advanced Solid Tumor, Metastatic Solid Tumor · 100 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07746141",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07746141",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07619287",
       "ticker": "ONC",
       "date": "2028-09-30",
@@ -1012,6 +997,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07619287",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT07746141",
+      "ticker": "ONC",
+      "date": "2028-09-30",
+      "title": "A First-in-Human Study Investigating BG-85738 Alone or in Combination With Other Antitumor Agents in Patients With Advanced or Metastatic Solid Tumors With Rat Sarcoma Virus (RAS) Mutations",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "RAS Mutation, Advanced Solid Tumor, Metastatic Solid Tumor · 100 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07746141",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07746141",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1226,21 +1226,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07811271",
-      "ticker": "ONC",
-      "date": "2029-11-30",
-      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07811271",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06697184",
       "ticker": "ONC",
       "date": "2029-11-30",
@@ -1267,6 +1252,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06970743",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06970743",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT07811271",
+      "ticker": "ONC",
+      "date": "2029-11-30",
+      "title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Epithelial Ovarian Cancer, Fallopian Tube Cancer, Primary Peritoneal Cancer · 600 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07811271",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07811271",
       "origin": "registry",
       "status": "upcoming"
     },

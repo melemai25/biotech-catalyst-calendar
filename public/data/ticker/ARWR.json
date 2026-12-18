@@ -11,7 +11,7 @@
   "activeTrials": 10,
   "phase3": 4,
   "phase2": 6,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 13,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 23,
@@ -78,11 +78,11 @@
     "ongoing": 13,
     "withResults": 22,
     "byPhase": {
-      "phase2": {
-        "completed": 11,
-        "terminated": 9,
-        "total": 28,
-        "completionRatePct": 55
+      "phase3": {
+        "completed": 4,
+        "terminated": 0,
+        "total": 8,
+        "completionRatePct": 100
       },
       "phase1": {
         "completed": 8,
@@ -90,11 +90,11 @@
         "total": 13,
         "completionRatePct": 80
       },
-      "phase3": {
-        "completed": 4,
-        "terminated": 0,
-        "total": 8,
-        "completionRatePct": 100
+      "phase2": {
+        "completed": 11,
+        "terminated": 9,
+        "total": 28,
+        "completionRatePct": 55
       },
       "other": {
         "completed": 0,

@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 11,
   "phase2": 5,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 19,
     "nextCatalystDate": "2027-01-31",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 45
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 54,
@@ -1183,12 +1183,12 @@
     {
       "id": "ct-NBIX-NCT07832383",
       "ticker": "NBIX",
-      "date": "2028-05-15",
+      "date": "2028-05-31",
       "title": "Evaluation of NBI-1117567 in Participants With Mild to Moderate Alzheimer's Disease (AD) Taking a Background Acetylcholinesterase Inhibitor",
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Alzheimer's Disease · 135 participants · Status: Not Yet Recruiting",
+      "summary": "Alzheimer's Disease · 135 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07832383",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07832383",

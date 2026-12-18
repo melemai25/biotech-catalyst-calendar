@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 2,
   "phase2": 3,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -86,7 +86,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 12,
@@ -108,17 +108,17 @@
         "total": 4,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 6,
-        "terminated": 1,
-        "total": 8,
-        "completionRatePct": 86
-      },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 6,
+        "terminated": 1,
+        "total": 8,
+        "completionRatePct": 86
       }
     },
     "concluded": 15,
@@ -742,21 +742,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-VIR-NCT07128550",
-      "ticker": "VIR",
-      "date": "2029-08-15",
-      "title": "A Study to Evaluate Tobevibart+Elebsiran in Participants With Chronic HDV Infection Not Virologically Suppressed With Bulevirtide",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Viral Hepatitis · 150 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07128550",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07128550",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-VIR-NCT06960395",
       "ticker": "VIR",
       "date": "2029-08-15",
@@ -768,6 +753,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06960395",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06960395",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-VIR-NCT07128550",
+      "ticker": "VIR",
+      "date": "2029-08-15",
+      "title": "A Study to Evaluate Tobevibart+Elebsiran in Participants With Chronic HDV Infection Not Virologically Suppressed With Bulevirtide",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Viral Hepatitis · 150 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07128550",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07128550",
       "origin": "registry",
       "status": "upcoming"
     },

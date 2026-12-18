@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,45 +53,45 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "OMEROS CORPORATION",
-    "activeTrials": 9,
+    "activeTrials": 8,
     "phase3Count": 2,
-    "phase2Count": 6,
+    "phase2Count": 5,
     "leadPhase": 3,
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 52
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 16,
     "terminated": 6,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 3,
+    "ongoing": 2,
     "withResults": 9,
     "byPhase": {
+      "phase2": {
+        "completed": 6,
+        "terminated": 3,
+        "total": 10,
+        "completionRatePct": 67
+      },
       "phase3": {
         "completed": 8,
         "terminated": 3,
         "total": 11,
         "completionRatePct": 73
       },
-      "phase2": {
-        "completed": 6,
-        "terminated": 3,
-        "total": 11,
-        "completionRatePct": 67
+      "phase1": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       },
       "other": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 2,
         "completionRatePct": null
       }
     },
@@ -458,21 +458,6 @@
       "source": "SEC EDGAR 8-K 2026-11-16",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1285819/000143774926037166/omer20260901_8k.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-OMER-NCT06298955",
-      "ticker": "OMER",
-      "date": "2026-12-15",
-      "title": "Long-Term Safety, Tolerability and Efficacy of OMS906 in Paroxysmal Nocturnal Hemoglobinuria",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Paroxysmal Nocturnal Hemoglobinuria · 25 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06298955",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06298955",
-      "origin": "registry",
       "status": "past"
     },
     {

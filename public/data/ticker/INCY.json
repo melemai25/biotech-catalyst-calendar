@@ -11,7 +11,7 @@
   "activeTrials": 40,
   "phase3": 23,
   "phase2": 17,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 39,
     "nextCatalystDate": "2026-12-26",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 8
   },
   "trialStats": {
     "completed": 145,
@@ -70,6 +70,12 @@
     "ongoing": 66,
     "withResults": 128,
     "byPhase": {
+      "other": {
+        "completed": 4,
+        "terminated": 1,
+        "total": 18,
+        "completionRatePct": 80
+      },
       "phase2": {
         "completed": 67,
         "terminated": 44,
@@ -87,12 +93,6 @@
         "terminated": 9,
         "total": 63,
         "completionRatePct": 74
-      },
-      "other": {
-        "completed": 4,
-        "terminated": 1,
-        "total": 18,
-        "completionRatePct": 80
       }
     },
     "concluded": 224,
@@ -1136,21 +1136,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT02924376",
-      "ticker": "INCY",
-      "date": "2022-02-01",
-      "title": "Efficacy and Safety of Pemigatinib in Subjects With Advanced/Metastatic or Surgically Unresectable Cholangiocarcinoma Who Failed Previous Therapy - (FIGHT-202)",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Cholangiocarcinoma · 147 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02924376",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02924376",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT02872714",
       "ticker": "INCY",
       "date": "2022-02-01",
@@ -1162,6 +1147,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02872714",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02872714",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT02924376",
+      "ticker": "INCY",
+      "date": "2022-02-01",
+      "title": "Efficacy and Safety of Pemigatinib in Subjects With Advanced/Metastatic or Surgically Unresectable Cholangiocarcinoma Who Failed Previous Therapy - (FIGHT-202)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Cholangiocarcinoma · 147 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02924376",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02924376",
       "origin": "registry",
       "status": "past"
     },
@@ -1496,21 +1496,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT04551053",
-      "ticker": "INCY",
-      "date": "2023-08-16",
-      "title": "To Evaluate Efficacy and Safety of Parsaclisib and Ruxolitinib in Participants With Myelofibrosis Who Have Suboptimal Response to Ruxolitinib (LIMBER-304)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Myelofibrosis, Primary Myelofibrosis, Post Essential Thrombocythemia Myelofibrosis · 177 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04551053",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04551053",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT05253807",
       "ticker": "INCY",
       "date": "2023-08-16",
@@ -1522,6 +1507,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05253807",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05253807",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT04551053",
+      "ticker": "INCY",
+      "date": "2023-08-16",
+      "title": "To Evaluate Efficacy and Safety of Parsaclisib and Ruxolitinib in Participants With Myelofibrosis Who Have Suboptimal Response to Ruxolitinib (LIMBER-304)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Myelofibrosis, Primary Myelofibrosis, Post Essential Thrombocythemia Myelofibrosis · 177 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT04551053",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04551053",
       "origin": "registry",
       "status": "past"
     },
@@ -2951,21 +2951,6 @@
       "status": "past"
     },
     {
-      "id": "ct-INCY-NCT07814404",
-      "ticker": "INCY",
-      "date": "2026-10-15",
-      "title": "A Study to Assess the Mass Balance, Pharmacokinetics, and Metabolite Profiles of a Single Oral Dose of [14C]-INCB161734 in Healthy Male Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Participants · 10 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07814404",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07814404",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-INCY-NCT06516952",
       "ticker": "INCY",
       "date": "2026-10-15",
@@ -2977,6 +2962,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06516952",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06516952",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-INCY-NCT07814404",
+      "ticker": "INCY",
+      "date": "2026-10-15",
+      "title": "A Study to Assess the Mass Balance, Pharmacokinetics, and Metabolite Profiles of a Single Oral Dose of [14C]-INCB161734 in Healthy Male Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 10 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07814404",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07814404",
       "origin": "registry",
       "status": "past"
     },

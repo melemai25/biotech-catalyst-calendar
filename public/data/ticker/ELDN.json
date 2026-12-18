@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-17",
+  "generatedDate": "2026-12-18",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "ELEDON PHARMACEUTICALS, INC.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-18",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501858/d132986d424b5.htm"
+      }
+    ],
     "activeTrials": 5,
     "phase3Count": 1,
     "phase2Count": 4,
@@ -60,7 +68,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
     "completed": 1,
@@ -250,6 +258,36 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526458378/eldn-20261112.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ELDN-0001193125-26-501509",
+      "ticker": "ELDN",
+      "date": "2026-12-17",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.02, 8.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-17",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/d207578d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ELDN-0001193125-26-501862",
+      "ticker": "ELDN",
+      "date": "2026-12-18",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/d190299d8k.htm",
       "origin": "edgar",
       "status": "past"
     },
