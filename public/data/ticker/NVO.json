@@ -11,7 +11,7 @@
   "activeTrials": 57,
   "phase3": 46,
   "phase2": 11,
-  "generatedDate": "2026-12-18",
+  "generatedDate": "2026-12-19",
   "metrics": {
     "reportingCurrency": "DKK",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 33,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 27
+    "daysToNextCatalyst": 26
   },
   "trialStats": {
     "completed": 418,
@@ -3322,6 +3322,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-15",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-NVO-0001171843-26-008170",
+      "ticker": "NVO",
+      "date": "2026-12-18",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008170/f6k_121726.htm",
       "origin": "edgar",
       "status": "past"
     },

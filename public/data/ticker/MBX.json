@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-18",
+  "generatedDate": "2026-12-19",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 28
+    "daysToNextCatalyst": 27
   },
   "trialStats": {
     "completed": 5,
@@ -151,21 +151,6 @@
       "source": "ClinicalTrials.gov NCT06465108",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06465108",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-MBX-0000950170-25-086546",
-      "ticker": "MBX",
-      "date": "2025-06-16",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-16",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776111/000095017025086546/mbx-20250616.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-18",
+  "generatedDate": "2026-12-19",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 3,
@@ -384,6 +384,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-11",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526494471/d162426d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-KOD-0001193125-26-503338",
+      "ticker": "KOD",
+      "date": "2026-12-18",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

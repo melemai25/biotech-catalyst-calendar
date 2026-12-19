@@ -11,7 +11,7 @@
   "activeTrials": 6,
   "phase3": 1,
   "phase2": 5,
-  "generatedDate": "2026-12-18",
+  "generatedDate": "2026-12-19",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2026-12-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 12
+    "daysToNextCatalyst": 11
   },
   "trialStats": {
     "completed": 47,
@@ -646,21 +646,6 @@
       "source": "ClinicalTrials.gov NCT05655520",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05655520",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SUPN-0001104659-25-059687",
-      "ticker": "SUPN",
-      "date": "2025-06-16",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-16",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1356576/000110465925059687/tm2518064d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
