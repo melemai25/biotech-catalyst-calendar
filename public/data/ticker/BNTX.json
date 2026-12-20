@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 58
+    "daysToNextCatalyst": 57
   },
   "trialStats": {
     "completed": 36,
@@ -563,36 +563,6 @@
       "source": "ClinicalTrials.gov NCT05537038",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05537038",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BNTX-0001776985-25-000043",
-      "ticker": "BNTX",
-      "date": "2025-06-17",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000043/form6-karticlesofassociati.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BNTX-0001193125-25-142077",
-      "ticker": "BNTX",
-      "date": "2025-06-17",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000119312525142077/d43024d6k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

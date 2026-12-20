@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2029-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1092
+    "daysToNextCatalyst": 1091
   },
   "trialStats": {
     "completed": 33,
@@ -521,21 +521,6 @@
       "source": "ClinicalTrials.gov NCT06493604",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06493604",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ALDX-0001213900-25-054949",
-      "ticker": "ALDX",
-      "date": "2025-06-17",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341235/000121390025054949/ea0245870-8k_aldeyra.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

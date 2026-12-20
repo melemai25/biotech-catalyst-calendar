@@ -11,7 +11,7 @@
   "activeTrials": 135,
   "phase3": 72,
   "phase2": 63,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "GBP",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 16,
     "nextCatalystDate": "2027-03-10",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 81
+    "daysToNextCatalyst": 80
   },
   "trialStats": {
     "completed": 357,
@@ -922,21 +922,6 @@
       "source": "ClinicalTrials.gov NCT07084896",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07084896",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-007075",
-      "ticker": "GSK",
-      "date": "2025-06-17",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TRANSACTION IN OWN SHARES.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425007075/a0687n.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

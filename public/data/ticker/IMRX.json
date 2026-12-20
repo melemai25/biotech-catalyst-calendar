@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-22",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 33
   },
   "trialStats": {
     "completed": 1,
@@ -101,21 +101,6 @@
       "source": "ClinicalTrials.gov NCT06208124",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06208124",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IMRX-0001790340-25-000077",
-      "ticker": "IMRX",
-      "date": "2025-06-17",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1790340/000179034025000077/imrx-20250617.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

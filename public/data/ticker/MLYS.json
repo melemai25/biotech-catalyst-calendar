@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-02",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 45
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 5,
@@ -146,21 +146,6 @@
       "source": "ClinicalTrials.gov NCT06150924",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06150924",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-MLYS-0001933414-25-000070",
-      "ticker": "MLYS",
-      "date": "2025-06-17",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1933414/000193341425000070/mlys-20250617.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

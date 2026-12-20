@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-19",
+  "generatedDate": "2026-12-20",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 47
+    "daysToNextCatalyst": 46
   },
   "trialStats": {
     "completed": 0,
@@ -142,21 +142,6 @@
       "source": "ClinicalTrials.gov NCT05573035",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05573035",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LYEL-0001193125-25-141795",
-      "ticker": "LYEL",
-      "date": "2025-06-17",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1806952/000119312525141795/d15114d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
