@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 6,
@@ -70,6 +70,12 @@
     "ongoing": 1,
     "withResults": 2,
     "byPhase": {
+      "phase1": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 4,
         "terminated": 0,
@@ -80,12 +86,6 @@
         "completed": 0,
         "terminated": 0,
         "total": 1,
-        "completionRatePct": null
-      },
-      "phase1": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 2,
         "completionRatePct": null
       }
     },
@@ -182,21 +182,6 @@
       "source": "ClinicalTrials.gov NCT05319587",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05319587",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-MBRX-0001437749-25-020729",
-      "ticker": "MBRX",
-      "date": "2025-06-18",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-18",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1659617/000143774925020729/mbrx20250617_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

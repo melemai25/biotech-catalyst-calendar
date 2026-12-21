@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 11,
   "phase2": 5,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": -64.2,
     "marketCapUsd": null,
     "entityName": "Ionis Pharmaceuticals, Inc.",
-    "activeTrials": 68,
+    "activeTrials": 67,
     "phase3Count": 21,
     "phase2Count": 27,
     "leadPhase": 3,
     "upcomingCount": 18,
     "nextCatalystDate": "2027-01-23",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 34
+    "daysToNextCatalyst": 33
   },
   "trialStats": {
     "completed": 87,
@@ -70,6 +70,12 @@
     "ongoing": 25,
     "withResults": 23,
     "byPhase": {
+      "other": {
+        "completed": 5,
+        "terminated": 1,
+        "total": 12,
+        "completionRatePct": 83
+      },
       "phase2": {
         "completed": 44,
         "terminated": 4,
@@ -81,12 +87,6 @@
         "terminated": 1,
         "total": 27,
         "completionRatePct": 96
-      },
-      "other": {
-        "completed": 5,
-        "terminated": 1,
-        "total": 12,
-        "completionRatePct": 83
       },
       "phase3": {
         "completed": 15,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 26
   },
   "events": [
-    {
-      "id": "ct-IONS-NCT02910635",
-      "ticker": "IONS",
-      "date": "2016-12-20",
-      "title": "A Study to Evaluate the Effect of Volanesorsen on Cardiac Repolarization Conducted in Healthy Volunteers",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Abnormalities, Cardiovascular · 52 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02910635",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02910635",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-IONS-NCT01737398",
       "ticker": "IONS",
@@ -1331,21 +1316,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT07604974",
-      "ticker": "IONS",
-      "date": "2027-09-15",
-      "title": "A Study to Assess the Safety, Tolerability and Efficacy of ION775",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Hypertriglyceridemia, Severe Hypertriglyceridemia · 72 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07604974",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07604974",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT06430385",
       "ticker": "IONS",
       "date": "2027-09-15",
@@ -1357,6 +1327,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06430385",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06430385",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT07604974",
+      "ticker": "IONS",
+      "date": "2027-09-15",
+      "title": "A Study to Assess the Safety, Tolerability and Efficacy of ION775",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Hypertriglyceridemia, Severe Hypertriglyceridemia · 72 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07604974",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07604974",
       "origin": "registry",
       "status": "upcoming"
     },

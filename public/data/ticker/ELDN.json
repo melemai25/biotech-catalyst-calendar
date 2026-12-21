@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -55,6 +55,12 @@
     "entityName": "ELEDON PHARMACEUTICALS, INC.",
     "financingSinceCash": [
       {
+        "date": "2026-12-21",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526503753/d132986d424b5.htm"
+      },
+      {
         "date": "2026-12-18",
         "form": "424B5",
         "label": "Prospectus supplement",
@@ -68,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 26
+    "daysToNextCatalyst": 25
   },
   "trialStats": {
     "completed": 1,
@@ -288,6 +294,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-18",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/d190299d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ELDN-0001193125-26-503799",
+      "ticker": "ELDN",
+      "date": "2026-12-21",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-21",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526503799/d129437d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

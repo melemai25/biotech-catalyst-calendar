@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 25
+    "daysToNextCatalyst": 24
   },
   "trialStats": {
     "completed": 4,
@@ -70,19 +70,7 @@
     "ongoing": 5,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 2,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase1": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
-      "phase3": {
         "completed": 1,
         "terminated": 0,
         "total": 2,
@@ -92,6 +80,18 @@
         "completed": 0,
         "terminated": 0,
         "total": 1,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 2,
+        "terminated": 0,
+        "total": 4,
+        "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       }
     },
@@ -158,21 +158,6 @@
       "source": "ClinicalTrials.gov NCT04291079",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04291079",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SRRK-0001558370-25-008711",
-      "ticker": "SRRK",
-      "date": "2025-06-18",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-18",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1727196/000155837025008711/srrk-20250618x8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

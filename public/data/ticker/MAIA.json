@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -80,7 +80,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 223
+    "daysToNextCatalyst": 222
   },
   "trialStats": {
     "completed": 0,
@@ -90,13 +90,13 @@
     "ongoing": 2,
     "withResults": 0,
     "byPhase": {
-      "phase2": {
+      "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
       },
-      "phase3": {
+      "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 1,
@@ -108,21 +108,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-MAIA-0001641172-25-015524",
-      "ticker": "MAIA",
-      "date": "2025-06-18",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-18",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1878313/000164117225015524/form8-k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-MAIA-0001641172-25-016235",
       "ticker": "MAIA",

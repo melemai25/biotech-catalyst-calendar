@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-14",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 56
+    "daysToNextCatalyst": 55
   },
   "trialStats": {
     "completed": 8,
@@ -84,17 +84,17 @@
     "ongoing": 2,
     "withResults": 2,
     "byPhase": {
-      "phase2": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase1": {
         "completed": 7,
         "terminated": 2,
         "total": 9,
         "completionRatePct": 78
+      },
+      "phase2": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 4,
+        "completionRatePct": null
       }
     },
     "concluded": 10,
@@ -444,6 +444,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-14",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926136781/tm2631835d1_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CRIS-0001104659-26-139431",
+      "ticker": "CRIS",
+      "date": "2026-12-21",
+      "title": "8-K filed: Listing / standard notice, Other event",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 3.01, 8.01. Listing / standard notice; Other event. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-21",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108205/000110465926139431/tm2632432d1_8k.htm",
       "origin": "edgar",
       "status": "past"
     },

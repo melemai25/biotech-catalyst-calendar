@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-09-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 284
+    "daysToNextCatalyst": 283
   },
   "trialStats": {
     "completed": 35,
@@ -70,6 +70,12 @@
     "ongoing": 4,
     "withResults": 35,
     "byPhase": {
+      "other": {
+        "completed": 3,
+        "terminated": 1,
+        "total": 5,
+        "completionRatePct": 75
+      },
       "phase2": {
         "completed": 19,
         "terminated": 3,
@@ -81,12 +87,6 @@
         "terminated": 1,
         "total": 17,
         "completionRatePct": 92
-      },
-      "other": {
-        "completed": 3,
-        "terminated": 1,
-        "total": 5,
-        "completionRatePct": 75
       },
       "phase1": {
         "completed": 2,

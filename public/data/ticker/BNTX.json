@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,14 +60,14 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
-    "completed": 36,
+    "completed": 37,
     "terminated": 7,
     "withdrawn": 2,
     "suspended": 0,
-    "ongoing": 32,
+    "ongoing": 31,
     "withResults": 30,
     "byPhase": {
       "phase2": {
@@ -76,28 +76,28 @@
         "total": 38,
         "completionRatePct": 67
       },
-      "phase1": {
-        "completed": 8,
-        "terminated": 1,
-        "total": 15,
-        "completionRatePct": 89
-      },
       "phase3": {
         "completed": 14,
         "terminated": 0,
         "total": 21,
         "completionRatePct": 100
       },
+      "phase1": {
+        "completed": 8,
+        "terminated": 1,
+        "total": 15,
+        "completionRatePct": 89
+      },
       "other": {
-        "completed": 2,
+        "completed": 3,
         "terminated": 0,
         "total": 3,
         "completionRatePct": null
       }
     },
-    "concluded": 45,
+    "concluded": 46,
     "completionRatePct": 80,
-    "resultsPostedPct": 83
+    "resultsPostedPct": 81
   },
   "events": [
     {
@@ -1451,21 +1451,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BNTX-NCT07730450",
-      "ticker": "BNTX",
-      "date": "2026-09-30",
-      "title": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 18 Through 64 Years of Age",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "COVID-19 Vaccines · 175 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07730450",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07730450",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "edgar-BNTX-0001776985-26-000067",
       "ticker": "BNTX",
       "date": "2026-10-13",
@@ -1612,6 +1597,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT04486378",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04486378",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BNTX-NCT07730450",
+      "ticker": "BNTX",
+      "date": "2026-11-24",
+      "title": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 18 Through 64 Years of Age",
+      "type": "Trial Milestone",
+      "phase": "Phase 4",
+      "estimated": false,
+      "summary": "COVID-19 Vaccines · 175 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07730450",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07730450",
       "origin": "registry",
       "status": "past"
     },
@@ -1796,21 +1796,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07070232",
-      "ticker": "BNTX",
-      "date": "2028-03-15",
-      "title": "A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other Investigational Treatments Such as BNT327, for People With Advanced Malignant Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 1,438 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07070232",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07070232",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT06340568",
       "ticker": "BNTX",
       "date": "2028-03-15",
@@ -1822,6 +1807,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06340568",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06340568",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07070232",
+      "ticker": "BNTX",
+      "date": "2028-03-15",
+      "title": "A Clinical Study to Test if an Investigational Treatment Called BNT326 is Safe and Potentially Beneficial When Used Alone or in Combination With Other Investigational Treatments Such as BNT327, for People With Advanced Malignant Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 1,438 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07070232",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07070232",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1946,21 +1946,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07951359",
-      "ticker": "BNTX",
-      "date": "2029-10-15",
-      "title": "A First-in-human, Dose Escalation, and Expansion Study of BNT3211 for Participants With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor · 345 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07951359",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07886684",
       "ticker": "BNTX",
       "date": "2029-10-15",
@@ -1972,6 +1957,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07886684",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07951359",
+      "ticker": "BNTX",
+      "date": "2029-10-15",
+      "title": "A First-in-human, Dose Escalation, and Expansion Study of BNT3211 for Participants With Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor · 345 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07951359",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2006,21 +2006,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07186842",
-      "ticker": "BNTX",
-      "date": "2030-05-15",
-      "title": "A Clinical Trial to Test if the Investigational Drug BNT329 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker CA19-9",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Cancers · 245 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07186842",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07186842",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT06892548",
       "ticker": "BNTX",
       "date": "2030-05-15",
@@ -2032,6 +2017,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06892548",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06892548",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07186842",
+      "ticker": "BNTX",
+      "date": "2030-05-15",
+      "title": "A Clinical Trial to Test if the Investigational Drug BNT329 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker CA19-9",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Cancers · 245 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07186842",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07186842",
       "origin": "registry",
       "status": "upcoming"
     },

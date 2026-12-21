@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 9,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 11
+    "daysToNextCatalyst": 10
   },
   "trialStats": {
     "completed": 24,
@@ -68,14 +68,8 @@
     "withdrawn": 2,
     "suspended": 0,
     "ongoing": 12,
-    "withResults": 16,
+    "withResults": 17,
     "byPhase": {
-      "phase3": {
-        "completed": 4,
-        "terminated": 1,
-        "total": 9,
-        "completionRatePct": 80
-      },
       "phase1": {
         "completed": 9,
         "terminated": 7,
@@ -88,6 +82,12 @@
         "total": 19,
         "completionRatePct": 65
       },
+      "phase3": {
+        "completed": 4,
+        "terminated": 1,
+        "total": 9,
+        "completionRatePct": 80
+      },
       "other": {
         "completed": 0,
         "terminated": 0,
@@ -97,7 +97,7 @@
     },
     "concluded": 40,
     "completionRatePct": 60,
-    "resultsPostedPct": 67
+    "resultsPostedPct": 71
   },
   "events": [
     {
@@ -333,8 +333,8 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Duchenne Muscular Dystrophy · 62 participants · Status: Terminated",
-      "result": null,
+      "summary": "Duchenne Muscular Dystrophy · 66 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04004065",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04004065",
       "origin": "registry",
@@ -712,6 +712,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526449822/srpt-20261105.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-SRPT-0001193125-26-504225",
+      "ticker": "SRPT",
+      "date": "2026-12-21",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-21",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/873303/000119312526504225/d192825d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

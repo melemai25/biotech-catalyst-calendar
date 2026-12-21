@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 5,
   "phase2": 2,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 26
+    "daysToNextCatalyst": 25
   },
   "trialStats": {
     "completed": 7,
@@ -641,21 +641,6 @@
       "status": "past"
     },
     {
-      "id": "ct-PRAX-NCT07019922",
-      "ticker": "PRAX",
-      "date": "2026-12-15",
-      "title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Epileptic Encephalopathy, SCN2A Encephalopathy · 40 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07019922",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07019922",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-PRAX-NCT07010471",
       "ticker": "PRAX",
       "date": "2026-12-15",
@@ -671,6 +656,21 @@
       "status": "past"
     },
     {
+      "id": "ct-PRAX-NCT07019922",
+      "ticker": "PRAX",
+      "date": "2026-12-15",
+      "title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Epileptic Encephalopathy, SCN2A Encephalopathy · 40 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07019922",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07019922",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-PRAX-0001689548-26-000099",
       "ticker": "PRAX",
       "date": "2026-12-16",
@@ -682,6 +682,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-16",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-PRAX-0001689548-26-000101",
+      "ticker": "PRAX",
+      "date": "2026-12-21",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-21",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/prax-20261221.htm",
       "origin": "edgar",
       "status": "past"
     },

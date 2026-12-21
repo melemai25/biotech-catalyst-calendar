@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-20",
+  "generatedDate": "2026-12-21",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 49
+    "daysToNextCatalyst": 48
   },
   "trialStats": {
     "completed": 6,
@@ -70,12 +70,6 @@
     "ongoing": 5,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 2,
-        "terminated": 1,
-        "total": 5,
-        "completionRatePct": null
-      },
       "phase3": {
         "completed": 1,
         "terminated": 0,
@@ -86,6 +80,12 @@
         "completed": 3,
         "terminated": 0,
         "total": 6,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 2,
+        "terminated": 1,
+        "total": 5,
         "completionRatePct": null
       }
     },
@@ -107,21 +107,6 @@
       "source": "ClinicalTrials.gov NCT02278315",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02278315",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CLRB-0001104659-25-060661",
-      "ticker": "CLRB",
-      "date": "2025-06-18",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-18",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1279704/000110465925060661/tm2518341d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -335,21 +320,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-CLRB-NCT05610891",
-      "ticker": "CLRB",
-      "date": "2027-06-30",
-      "title": "Novel Targeted Radiotherapy in Pediatric Patients With Inoperable Relapsed or Refractory HGG",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "High-Grade Glioma · 50 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05610891",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05610891",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-CLRB-NCT03478462",
       "ticker": "CLRB",
       "date": "2027-06-30",
@@ -361,6 +331,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT03478462",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03478462",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-CLRB-NCT05610891",
+      "ticker": "CLRB",
+      "date": "2027-06-30",
+      "title": "Novel Targeted Radiotherapy in Pediatric Patients With Inoperable Relapsed or Refractory HGG",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "High-Grade Glioma · 50 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05610891",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05610891",
       "origin": "registry",
       "status": "upcoming"
     },
