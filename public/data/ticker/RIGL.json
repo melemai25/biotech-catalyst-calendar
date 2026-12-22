@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 23
+    "daysToNextCatalyst": 22
   },
   "trialStats": {
     "completed": 19,
@@ -68,7 +68,7 @@
     "withdrawn": 2,
     "suspended": 0,
     "ongoing": 6,
-    "withResults": 14,
+    "withResults": 15,
     "byPhase": {
       "phase2": {
         "completed": 13,
@@ -97,7 +97,7 @@
     },
     "concluded": 22,
     "completionRatePct": 86,
-    "resultsPostedPct": 74
+    "resultsPostedPct": 79
   },
   "events": [
     {
@@ -169,7 +169,7 @@
       "phase": "Phase 3",
       "estimated": false,
       "summary": "Covid19, SARS (Severe Acute Respiratory Syndrome), SARS Pneumonia · 280 participants · Status: Completed",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04629703",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04629703",
       "origin": "registry",

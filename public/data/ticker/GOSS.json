@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -61,37 +61,37 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000132/goss-20261207.htm"
       }
     ],
-    "activeTrials": 2,
-    "phase3Count": 1,
+    "activeTrials": 3,
+    "phase3Count": 2,
     "phase2Count": 1,
     "leadPhase": 3,
     "upcomingCount": 1,
     "nextCatalystDate": "2027-01-19",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 29
+    "daysToNextCatalyst": 28
   },
   "trialStats": {
-    "completed": 0,
+    "completed": 1,
     "terminated": 1,
     "withdrawn": 0,
     "suspended": 0,
     "ongoing": 1,
-    "withResults": 0,
+    "withResults": 1,
     "byPhase": {
+      "phase3": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
+      },
       "phase2": {
         "completed": 0,
         "terminated": 1,
         "total": 1,
         "completionRatePct": null
-      },
-      "phase3": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 1,
-        "completionRatePct": null
       }
     },
-    "concluded": 1,
+    "concluded": 2,
     "completionRatePct": null,
     "resultsPostedPct": null
   },
@@ -139,6 +139,21 @@
       "source": "SEC EDGAR 8-K 2025-11-05",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1728117/000172811725000082/goss-20251105.htm",
       "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "ct-GOSS-NCT05934526",
+      "ticker": "GOSS",
+      "date": "2025-11-27",
+      "title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Pulmonary Arterial Hypertension · 390 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT05934526",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05934526",
+      "origin": "registry",
       "status": "past"
     },
     {

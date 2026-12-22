@@ -11,7 +11,7 @@
   "activeTrials": 10,
   "phase3": 4,
   "phase2": 6,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 13,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 52
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 23,
@@ -78,11 +78,11 @@
     "ongoing": 13,
     "withResults": 22,
     "byPhase": {
-      "phase1": {
-        "completed": 8,
-        "terminated": 2,
-        "total": 13,
-        "completionRatePct": 80
+      "phase3": {
+        "completed": 4,
+        "terminated": 0,
+        "total": 8,
+        "completionRatePct": 100
       },
       "phase2": {
         "completed": 11,
@@ -90,11 +90,11 @@
         "total": 28,
         "completionRatePct": 55
       },
-      "phase3": {
-        "completed": 4,
-        "terminated": 0,
-        "total": 8,
-        "completionRatePct": 100
+      "phase1": {
+        "completed": 8,
+        "terminated": 2,
+        "total": 13,
+        "completionRatePct": 80
       },
       "other": {
         "completed": 0,
@@ -889,21 +889,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ARWR-NCT06822790",
-      "ticker": "ARWR",
-      "date": "2028-07-15",
-      "title": "Long-Term Safety and Efficacy of Plozasiran in Adults With Hypertriglyceridemia",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hypertriglyceridemia · 710 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06822790",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06822790",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ARWR-NCT07473843",
       "ticker": "ARWR",
       "date": "2028-07-15",
@@ -915,6 +900,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07473843",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07473843",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ARWR-NCT06822790",
+      "ticker": "ARWR",
+      "date": "2028-07-15",
+      "title": "Long-Term Safety and Efficacy of Plozasiran in Adults With Hypertriglyceridemia",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Hypertriglyceridemia · 710 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06822790",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06822790",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-07-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 206
+    "daysToNextCatalyst": 205
   },
   "trialStats": {
     "completed": 12,
@@ -1306,11 +1306,11 @@
       "id": "ct-MESO-NCT07568535",
       "ticker": "MESO",
       "date": "2028-02-28",
-      "title": "A Randomized, Double-Blind, Placebo-Controlled, Multicenter Phase III Trial of Remestemcel-L-rknd Added to Ruxolitinib for Grade III-IV Steroid-Refractory Acute Graft-Versus-Host Disease",
+      "title": "A Phase III Trial of Remestemcel-L-rknd Added to Ruxolitinib for Grade III-IV Steroid-Refractory Acute Graft-Versus-Host Disease",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "GVHD - Graft-Versus-Host Disease · 180 participants · Status: Not Yet Recruiting",
+      "summary": "GVHD - Graft-Versus-Host Disease · 180 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07568535",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07568535",

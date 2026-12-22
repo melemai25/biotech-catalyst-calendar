@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 4,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-01-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 0,
@@ -532,21 +532,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-QNRX-NCT05789056",
-      "ticker": "QNRX",
-      "date": "2027-06-30",
-      "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
-      "type": "Trial Milestone",
-      "phase": "Phase 2/Phase 3",
-      "estimated": false,
-      "summary": "Netherton Syndrome · 20 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05789056",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05789056",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-QNRX-NCT06953466",
       "ticker": "QNRX",
       "date": "2027-06-30",
@@ -558,6 +543,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06953466",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06953466",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-QNRX-NCT05789056",
+      "ticker": "QNRX",
+      "date": "2027-06-30",
+      "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+      "type": "Trial Milestone",
+      "phase": "Phase 2/Phase 3",
+      "estimated": false,
+      "summary": "Netherton Syndrome · 20 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05789056",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05789056",
       "origin": "registry",
       "status": "upcoming"
     },

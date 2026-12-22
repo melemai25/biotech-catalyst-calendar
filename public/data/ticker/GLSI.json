@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "GREENWICH LIFESCIENCES, INC.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-22",
+        "form": "8-K",
+        "label": "Unregistered sale of shares (private placement)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057775/form8-k.htm"
+      }
+    ],
     "activeTrials": 1,
     "phase3Count": 1,
     "phase2Count": 0,
@@ -60,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2031-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1820
+    "daysToNextCatalyst": 1819
   },
   "trialStats": {
     "completed": 0,
@@ -82,6 +90,21 @@
     "resultsPostedPct": null
   },
   "events": [
+    {
+      "id": "edgar-GLSI-0001493152-26-057775",
+      "ticker": "GLSI",
+      "date": "2026-12-22",
+      "title": "8-K filed: Material agreement, Other event",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 3.02, 8.01, 9.01. Material agreement; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-22",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057775/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
     {
       "id": "ct-GLSI-NCT05232916",
       "ticker": "GLSI",

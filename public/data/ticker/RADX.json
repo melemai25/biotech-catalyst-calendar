@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -55,6 +55,12 @@
     "entityName": "Radiopharm Theranostics Limited",
     "financingSinceCash": [
       {
+        "date": "2026-12-22",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026131624/ea0316267-424b5_radiopharm.htm"
+      },
+      {
         "date": "2026-09-23",
         "form": "424B3",
         "label": "Prospectus (often a resale after a private placement)",
@@ -77,12 +83,6 @@
         "form": "424B3",
         "label": "Prospectus (often a resale after a private placement)",
         "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390025125222/ea0270529-424b3_radio.htm"
-      },
-      {
-        "date": "2025-12-23",
-        "form": "424B5",
-        "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390025125206/ea0270538-424b5_radiopharm.htm"
       }
     ],
     "activeTrials": 7,
@@ -92,7 +92,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-08-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 252
+    "daysToNextCatalyst": 251
   },
   "trialStats": {
     "completed": 0,
@@ -102,16 +102,16 @@
     "ongoing": 7,
     "withResults": 0,
     "byPhase": {
-      "phase1": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 0,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
         "completionRatePct": null
       },
       "other": {
@@ -1342,21 +1342,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-RADX-NCT06824155",
-      "ticker": "RADX",
-      "date": "2027-12-15",
-      "title": "HEAT Trial (HER2 Antibody Therapy With Lutetium-177)",
-      "type": "Trial Milestone",
-      "phase": "EARLY_Phase 1",
-      "estimated": false,
-      "summary": "HER2 Gene Mutation, Advanced Solid Tumors · 30 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06824155",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06824155",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-RADX-NCT06305962",
       "ticker": "RADX",
       "date": "2027-12-15",
@@ -1368,6 +1353,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06305962",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06305962",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-RADX-NCT06824155",
+      "ticker": "RADX",
+      "date": "2027-12-15",
+      "title": "HEAT Trial (HER2 Antibody Therapy With Lutetium-177)",
+      "type": "Trial Milestone",
+      "phase": "EARLY_Phase 1",
+      "estimated": false,
+      "summary": "HER2 Gene Mutation, Advanced Solid Tumors · 30 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06824155",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06824155",
       "origin": "registry",
       "status": "upcoming"
     },

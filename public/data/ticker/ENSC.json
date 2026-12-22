@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 1,
     "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 2,
-    "nextCatalystDate": "2026-12-22",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 1,
+    "nextCatalystDate": "2027-02-11",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 7,
@@ -76,14 +76,14 @@
         "total": 7,
         "completionRatePct": 100
       },
-      "phase3": {
-        "completed": 0,
+      "phase2": {
+        "completed": 1,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
       },
-      "phase2": {
-        "completed": 1,
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
         "total": 1,
         "completionRatePct": null
@@ -512,7 +512,7 @@
       "source": "ClinicalTrials.gov NCT06500793",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06500793",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-ENSC-next-earnings",

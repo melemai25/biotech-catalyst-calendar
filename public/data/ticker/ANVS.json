@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-21",
+  "generatedDate": "2026-12-22",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 44
+    "daysToNextCatalyst": 43
   },
   "trialStats": {
     "completed": 4,
@@ -536,7 +536,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2/Phase 3",
       "estimated": false,
-      "summary": "Parkinson's Disease (PD), Deep Brain Stimulation · 500 participants · Status: Recruiting",
+      "summary": "Parkinson's Disease (PD), Deep Brain Stimulation · 500 participants · Status: Active Not Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07284784",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07284784",
