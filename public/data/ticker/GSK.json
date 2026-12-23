@@ -11,7 +11,7 @@
   "activeTrials": 135,
   "phase3": 72,
   "phase2": 63,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "GBP",
     "taxonomy": "ifrs-full",
@@ -74,7 +74,7 @@
     "upcomingCount": 18,
     "nextCatalystDate": "2027-01-18",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 27
+    "daysToNextCatalyst": 26
   },
   "trialStats": {
     "completed": 384,
@@ -952,51 +952,6 @@
       "source": "ClinicalTrials.gov NCT06680375",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06680375",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-007230",
-      "ticker": "GSK",
-      "date": "2025-06-20",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. AREXVY FILED IN JAPAN FOR 18-49 AT INCREASED RISK.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425007230/a6664n.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-007222",
-      "ticker": "GSK",
-      "date": "2025-06-20",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TRANSACTION IN OWN SHARES.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425007222/a6605n.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-GSK-0001654954-25-007211",
-      "ticker": "GSK",
-      "date": "2025-06-20",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. TRANSACTION IN OWN SHARES.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425007211/a4688n.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -7536,6 +7491,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-22",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010720/a2195i.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-GSK-0001654954-26-010802",
+      "ticker": "GSK",
+      "date": "2026-12-23",
+      "title": "6-K filed: Corporate announcement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Corporate announcement. DIRECTOR/PDMR SHAREHOLDING.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010802/a5638i.htm",
       "origin": "edgar",
       "status": "past"
     },

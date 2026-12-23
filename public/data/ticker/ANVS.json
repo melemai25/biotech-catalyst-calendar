@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 43
+    "daysToNextCatalyst": 42
   },
   "trialStats": {
     "completed": 4,
@@ -166,21 +166,6 @@
       "source": "ClinicalTrials.gov NCT05686044",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05686044",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ANVS-0001104659-25-060784",
-      "ticker": "ANVS",
-      "date": "2025-06-20",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1477845/000110465925060784/tm2518347d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

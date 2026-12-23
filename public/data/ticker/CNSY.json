@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 52
+    "daysToNextCatalyst": 51
   },
   "trialStats": {
     "completed": 1,
@@ -88,21 +88,6 @@
     "resultsPostedPct": null
   },
   "events": [
-    {
-      "id": "edgar-CNSY-0001193125-25-143665",
-      "ticker": "CNSY",
-      "date": "2025-06-20",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1095981/000119312525143665/d925162d8k.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
     {
       "id": "edgar-CNSY-0001193125-25-179382",
       "ticker": "CNSY",

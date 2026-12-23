@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": 11.1,
     "marketCapUsd": null,
     "entityName": "Organon & Co.",
-    "activeTrials": 22,
-    "phase3Count": 16,
+    "activeTrials": 21,
+    "phase3Count": 15,
     "phase2Count": 3,
     "leadPhase": 4,
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 46
+    "daysToNextCatalyst": 45
   },
   "trialStats": {
     "completed": 474,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 56
   },
   "events": [
-    {
-      "id": "ct-OGN-NCT02460159",
-      "ticker": "OGN",
-      "date": "2016-12-22",
-      "title": "A Clinical Trial to Assess the Long Term Safety and Tolerability of MK-0653C in Japanese Participants With Hypercholesterolemia (MK-0653C-384)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hypercholesterolemia, Heterozygous Familial Hypercholesterolemia · 135 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02460159",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02460159",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-OGN-NCT02741245",
       "ticker": "OGN",

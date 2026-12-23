@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "LeonaBio, Inc.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-23",
+        "form": "8-K",
+        "label": "Unregistered sale of shares (private placement)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526507407/lona-20261222.htm"
+      }
+    ],
     "activeTrials": 9,
     "phase3Count": 3,
     "phase2Count": 4,
@@ -60,7 +68,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-18",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 58
+    "daysToNextCatalyst": 57
   },
   "trialStats": {
     "completed": 6,
@@ -421,6 +429,21 @@
       "result": "Results were furnished with this filing. Open the 8-K for the earnings release exhibit.",
       "source": "SEC EDGAR 8-K 2026-11-16",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463483/lona-20261116.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-LONA-0001193125-26-507407",
+      "ticker": "LONA",
+      "date": "2026-12-23",
+      "title": "8-K filed: Material agreement, Leadership change, Reg FD disclosure, Other event",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 3.02, 5.02, 7.01, 8.01, 9.01. Material agreement; Leadership change; Reg FD disclosure; Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526507407/lona-20261222.htm",
       "origin": "edgar",
       "status": "past"
     },

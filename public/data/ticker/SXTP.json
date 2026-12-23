@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-22",
+  "generatedDate": "2026-12-23",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -55,6 +55,12 @@
     "entityName": "60 DEGREES PHARMACEUTICALS, INC.",
     "financingSinceCash": [
       {
+        "date": "2026-12-23",
+        "form": "424B4",
+        "label": "Offering prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026132206/ea0316355-424b4_60degrees.htm"
+      },
+      {
         "date": "2026-11-06",
         "form": "8-K",
         "label": "Unregistered sale of shares (private placement)",
@@ -68,7 +74,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 55
+    "daysToNextCatalyst": 54
   },
   "trialStats": {
     "completed": 2,
