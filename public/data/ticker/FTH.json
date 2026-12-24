@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-24",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-02",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 1,
@@ -466,6 +466,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-09",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829802/000119312526452643/d199028d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-FTH-0001193125-26-508627",
+      "ticker": "FTH",
+      "date": "2026-12-23",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829802/000119312526508627/d204579d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

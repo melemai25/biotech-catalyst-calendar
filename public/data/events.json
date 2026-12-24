@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:59:07.151Z",
-  "generatedDate": "2026-12-23",
+  "generatedAt": "2026-12-24T17:47:35.781Z",
+  "generatedDate": "2026-12-24",
   "tickers": {
     "AZN": {
       "name": "ASTRAZENECA PLC",
@@ -1209,9 +1209,9 @@
   },
   "warnings": [],
   "counts": {
-    "total": 13050,
+    "total": 13057,
     "registry": 6301,
-    "edgar": 6749
+    "edgar": 6756
   },
   "events": [
     {
@@ -169080,6 +169080,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-IONS-0001140361-26-049478",
+      "ticker": "IONS",
+      "date": "2026-12-23",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-AAPG-0001213900-26-132147",
       "ticker": "AAPG",
       "date": "2026-12-23",
@@ -169155,6 +169170,51 @@
       "status": "past"
     },
     {
+      "id": "edgar-NKTR-0001213900-26-132483",
+      "ticker": "NKTR",
+      "date": "2026-12-23",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. CURRENT REPORT.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390026132483/ea0315983-8k_nektar.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-RLMD-0001213900-26-132586",
+      "ticker": "RLMD",
+      "date": "2026-12-23",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. CURRENT REPORT.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1553643/000121390026132586/ea0316459-8k_relmada.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-BCAX-0002023658-26-000008",
+      "ticker": "BCAX",
+      "date": "2026-12-23",
+      "title": "8-K filed: Material agreement",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01. Material agreement. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000202365826000008/bcax-20261218.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-LONA-0001193125-26-507407",
       "ticker": "LONA",
       "date": "2026-12-23",
@@ -169181,6 +169241,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1130598/000110465926140285/tm2632384d1_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-BCTX-0001493152-26-058145",
+      "ticker": "BCTX",
+      "date": "2026-12-23",
+      "title": "8-K filed: Reg FD disclosure",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226058145/form8-k.htm",
       "origin": "edgar",
       "status": "past"
     },
@@ -169215,6 +169290,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-BYSI-0001171843-26-008261",
+      "ticker": "BYSI",
+      "date": "2026-12-23",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008261/f8k_122326.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "edgar-TCRX-0001193125-26-507515",
       "ticker": "TCRX",
       "date": "2026-12-23",
@@ -169226,6 +169316,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783328/000119312526507515/d199090d8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-FTH-0001193125-26-508627",
+      "ticker": "FTH",
+      "date": "2026-12-23",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829802/000119312526508627/d204579d8k.htm",
       "origin": "edgar",
       "status": "past"
     },

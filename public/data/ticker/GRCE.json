@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-24",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,6 +53,14 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Grace Therapeutics, Inc.",
+    "financingSinceCash": [
+      {
+        "date": "2026-12-23",
+        "form": "424B7",
+        "label": "Resale prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/1444192/000114036126049444/ef20088496_424b7.htm"
+      }
+    ],
     "activeTrials": 4,
     "phase3Count": 3,
     "phase2Count": 0,
@@ -60,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 50
+    "daysToNextCatalyst": 49
   },
   "trialStats": {
     "completed": 5,

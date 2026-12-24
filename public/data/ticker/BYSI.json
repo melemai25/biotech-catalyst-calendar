@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-24",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 51
+    "daysToNextCatalyst": 50
   },
   "trialStats": {
     "completed": 4,
@@ -400,6 +400,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-15",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008068/f8k_121526.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-BYSI-0001171843-26-008261",
+      "ticker": "BYSI",
+      "date": "2026-12-23",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01. Other event. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008261/f8k_122326.htm",
       "origin": "edgar",
       "status": "past"
     },

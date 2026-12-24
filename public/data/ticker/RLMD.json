@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-24",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-18",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 57
+    "daysToNextCatalyst": 56
   },
   "trialStats": {
     "completed": 6,
@@ -427,6 +427,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-11-16",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1553643/000121390026120144/ea0312360-8k_relmada.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-RLMD-0001213900-26-132586",
+      "ticker": "RLMD",
+      "date": "2026-12-23",
+      "title": "8-K filed: Reg FD disclosure, Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. CURRENT REPORT.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-23",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1553643/000121390026132586/ea0316459-8k_relmada.htm",
       "origin": "edgar",
       "status": "past"
     },

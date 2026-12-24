@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-23",
+  "generatedDate": "2026-12-24",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -55,6 +55,12 @@
     "entityName": "Radiopharm Theranostics Limited",
     "financingSinceCash": [
       {
+        "date": "2026-12-23",
+        "form": "424B5",
+        "label": "Prospectus supplement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026132610/ea0316426-424b5_radiopharm.htm"
+      },
+      {
         "date": "2026-12-22",
         "form": "424B5",
         "label": "Prospectus supplement",
@@ -77,12 +83,6 @@
         "form": "424B5",
         "label": "Prospectus supplement",
         "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026080653/ea0298996-424b5_radiopharm.htm"
-      },
-      {
-        "date": "2025-12-23",
-        "form": "424B3",
-        "label": "Prospectus (often a resale after a private placement)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390025125222/ea0270529-424b3_radio.htm"
       }
     ],
     "activeTrials": 7,
@@ -92,7 +92,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-08-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 250
+    "daysToNextCatalyst": 249
   },
   "trialStats": {
     "completed": 0,
