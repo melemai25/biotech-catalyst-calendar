@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 1,
   "phase2": 1,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 21
+    "daysToNextCatalyst": 20
   },
   "trialStats": {
     "completed": 5,
@@ -158,36 +158,6 @@
       "source": "ClinicalTrials.gov NCT06681766",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06681766",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LRMR-0000950170-25-089074",
-      "ticker": "LRMR",
-      "date": "2025-06-23",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1374690/000095017025089074/lrmr-20250623.htm",
-      "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "edgar-LRMR-0000950170-25-088704",
-      "ticker": "LRMR",
-      "date": "2025-06-23",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1374690/000095017025088704/lrmr-20250623.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

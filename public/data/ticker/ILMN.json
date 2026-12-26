@@ -9,7 +9,7 @@
   "activeTrials": 0,
   "phase3": 0,
   "phase2": 0,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -66,7 +66,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-21",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 27
+    "daysToNextCatalyst": 26
   },
   "trialStats": {
     "completed": 12,
@@ -113,21 +113,6 @@
       "source": "ClinicalTrials.gov NCT04535193",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04535193",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ILMN-0001193125-25-144290",
-      "ticker": "ILMN",
-      "date": "2025-06-23",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000119312525144290/d66921d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

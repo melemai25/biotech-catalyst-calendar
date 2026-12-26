@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 1,
   "phase2": 3,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 13,
@@ -251,21 +251,6 @@
       "source": "ClinicalTrials.gov NCT06349759",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06349759",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IRD-0001140361-25-023265",
-      "ticker": "IRD",
-      "date": "2025-06-23",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 9.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1228627/000114036125023265/ef20050882_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

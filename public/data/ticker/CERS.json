@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-08",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 14
+    "daysToNextCatalyst": 13
   },
   "trialStats": {
     "completed": 11,
@@ -173,21 +173,6 @@
       "source": "ClinicalTrials.gov NCT06697223",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06697223",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-CERS-0000950170-25-089029",
-      "ticker": "CERS",
-      "date": "2025-06-23",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1020214/000095017025089029/cers--8-k--swisher_resig.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

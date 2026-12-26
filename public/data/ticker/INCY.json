@@ -11,7 +11,7 @@
   "activeTrials": 40,
   "phase3": 23,
   "phase2": 17,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 51,
     "phase2Count": 96,
     "leadPhase": 4,
-    "upcomingCount": 39,
-    "nextCatalystDate": "2026-12-26",
+    "upcomingCount": 38,
+    "nextCatalystDate": "2027-01-01",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "daysToNextCatalyst": 6
   },
   "trialStats": {
     "completed": 145,
@@ -3098,7 +3098,7 @@
       "source": "ClinicalTrials.gov NCT06212999",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06212999",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-INCY-NCT06179160",

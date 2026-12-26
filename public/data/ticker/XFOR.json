@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-25",
+  "generatedDate": "2026-12-26",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-03-05",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 70
+    "daysToNextCatalyst": 69
   },
   "trialStats": {
     "completed": 8,
@@ -211,21 +211,6 @@
       "source": "ClinicalTrials.gov NCT06914869",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06914869",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-XFOR-0001628280-25-032627",
-      "ticker": "XFOR",
-      "date": "2025-06-23",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 9.01. Material agreement. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-23",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501697/000162828025032627/xfor-20250623.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
