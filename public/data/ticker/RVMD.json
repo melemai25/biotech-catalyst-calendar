@@ -11,7 +11,7 @@
   "activeTrials": 12,
   "phase3": 7,
   "phase2": 5,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 15,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 5
+    "daysToNextCatalyst": 4
   },
   "trialStats": {
     "completed": 3,
@@ -151,21 +151,6 @@
       "source": "ClinicalTrials.gov NCT05054725",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05054725",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RVMD-0001193125-25-145242",
-      "ticker": "RVMD",
-      "date": "2025-06-24",
-      "title": "8-K filed: Material agreement, Reg FD disclosure",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 2.03, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1628171/000119312525145242/d838043d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

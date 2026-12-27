@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 20
+    "daysToNextCatalyst": 19
   },
   "trialStats": {
     "completed": 5,
@@ -146,21 +146,6 @@
       "source": "ClinicalTrials.gov NCT05363891",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05363891",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-XBIT-0001171843-25-004066",
-      "ticker": "XBIT",
-      "date": "2025-06-24",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02. Leadership change. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1626878/000117184325004066/f8k_062425.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

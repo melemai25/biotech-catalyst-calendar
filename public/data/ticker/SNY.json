@@ -11,7 +11,7 @@
   "activeTrials": 106,
   "phase3": 53,
   "phase2": 53,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 23,
     "nextCatalystDate": "2027-01-18",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 23
+    "daysToNextCatalyst": 22
   },
   "trialStats": {
     "completed": 315,
@@ -1253,21 +1253,6 @@
       "source": "ClinicalTrials.gov NCT03560466",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03560466",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-SNY-0001193125-25-145347",
-      "ticker": "SNY",
-      "date": "2025-06-24",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1121404/000119312525145347/d80938d6k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

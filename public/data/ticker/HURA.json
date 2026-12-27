@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -92,7 +92,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-12",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 48
+    "daysToNextCatalyst": 47
   },
   "trialStats": {
     "completed": 3,
@@ -175,21 +175,6 @@
       "source": "ClinicalTrials.gov NCT04160065",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04160065",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-HURA-0000950170-25-089118",
-      "ticker": "HURA",
-      "date": "2025-06-24",
-      "title": "8-K filed: Reg FD disclosure",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.07, 7.01, 9.01. Reg FD disclosure. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1498382/000095017025089118/hura-20250623.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

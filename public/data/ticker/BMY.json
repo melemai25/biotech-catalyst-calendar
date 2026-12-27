@@ -11,7 +11,7 @@
   "activeTrials": 134,
   "phase3": 82,
   "phase2": 52,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": 18.6,
     "marketCapUsd": null,
     "entityName": "BRISTOL-MYERS SQUIBB COMPANY",
-    "activeTrials": 130,
+    "activeTrials": 129,
     "phase3Count": 25,
     "phase2Count": 37,
     "leadPhase": 4,
     "upcomingCount": 31,
     "nextCatalystDate": "2027-01-28",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 33
+    "daysToNextCatalyst": 32
   },
   "trialStats": {
     "completed": 225,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 44
   },
   "events": [
-    {
-      "id": "ct-BMY-NCT01758198",
-      "ticker": "BMY",
-      "date": "2016-12-26",
-      "title": "Abatacept Post-marketing Clinical Study in Japan",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "Rheumatoid Arthritis · 405 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT01758198",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01758198",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-BMY-NCT02504268",
       "ticker": "BMY",

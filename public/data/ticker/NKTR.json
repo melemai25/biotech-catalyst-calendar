@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 2,
   "phase2": 1,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 4,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 47
+    "daysToNextCatalyst": 46
   },
   "trialStats": {
     "completed": 27,
@@ -497,21 +497,6 @@
       "source": "ClinicalTrials.gov NCT06136741",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06136741",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-NKTR-0001213900-25-056909",
-      "ticker": "NKTR",
-      "date": "2025-06-24",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. CURRENT REPORT.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/906709/000121390025056909/ea0246672-8k_nektar.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 318,
   "phase3": 191,
   "phase2": 127,
-  "generatedDate": "2026-12-26",
+  "generatedDate": "2026-12-27",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -92,7 +92,7 @@
     "upcomingCount": 21,
     "nextCatalystDate": "2027-01-11",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 15
   },
   "trialStats": {
     "completed": 346,
@@ -1075,21 +1075,6 @@
       "source": "ClinicalTrials.gov NCT06925854",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06925854",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-AZN-0001654954-25-007315",
-      "ticker": "AZN",
-      "date": "2025-06-24",
-      "title": "6-K filed: Foreign issuer report",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 6-K. Foreign issuer report. DATROWAY APPROVED IN US FOR EGFRM LUNG CANCER.",
-      "result": null,
-      "source": "SEC EDGAR 6-K 2025-06-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/901832/000165495425007315/a0674o.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
