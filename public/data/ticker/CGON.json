@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 2,
   "phase2": 1,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-02-06",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 41
+    "daysToNextCatalyst": 40
   },
   "trialStats": {
     "completed": 2,
@@ -335,6 +335,21 @@
       "status": "past"
     },
     {
+      "id": "ct-CGON-NCT06111235",
+      "ticker": "CGON",
+      "date": "2026-10-26",
+      "title": "A Study of Adjuvant Cretostimogene Grenadenorepvec for Treatment of Intermediate Risk NMIBC Following TURBT",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Non Muscle Invasive Bladder Cancer, Urologic Cancer, Bladder Cancer · 367 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06111235",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06111235",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-CGON-0001991792-26-000011",
       "ticker": "CGON",
       "date": "2026-11-06",
@@ -347,21 +362,6 @@
       "source": "SEC EDGAR 8-K 2026-11-06",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000199179226000011/cgon-20261106.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-CGON-NCT06111235",
-      "ticker": "CGON",
-      "date": "2026-11-15",
-      "title": "A Study of Adjuvant Cretostimogene Grenadenorepvec for Treatment of Intermediate Risk NMIBC Following TURBT",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Non Muscle Invasive Bladder Cancer, Urologic Cancer, Bladder Cancer · 367 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06111235",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06111235",
-      "origin": "registry",
       "status": "past"
     },
     {

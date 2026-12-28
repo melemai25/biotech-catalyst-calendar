@@ -11,7 +11,7 @@
   "activeTrials": 11,
   "phase3": 9,
   "phase2": 2,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 12,
     "nextCatalystDate": "2027-01-21",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 25
+    "daysToNextCatalyst": 24
   },
   "trialStats": {
     "completed": 18,
@@ -70,6 +70,12 @@
     "ongoing": 23,
     "withResults": 15,
     "byPhase": {
+      "phase3": {
+        "completed": 4,
+        "terminated": 1,
+        "total": 15,
+        "completionRatePct": 80
+      },
       "phase1": {
         "completed": 10,
         "terminated": 11,
@@ -81,12 +87,6 @@
         "terminated": 2,
         "total": 8,
         "completionRatePct": 67
-      },
-      "phase3": {
-        "completed": 4,
-        "terminated": 1,
-        "total": 15,
-        "completionRatePct": 80
       },
       "other": {
         "completed": 0,
@@ -641,21 +641,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-EXEL-NCT07773454",
-      "ticker": "EXEL",
-      "date": "2028-07-31",
-      "title": "Study of Zanzalintinib in Children and Adolescents With Relapsed or Refractory Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Cancer, Pediatric Cancer · 18 participants · Status: Not Yet Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07773454",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07773454",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-EXEL-NCT06082167",
       "ticker": "EXEL",
       "date": "2028-08-15",
@@ -682,6 +667,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06943755",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06943755",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-EXEL-NCT07773454",
+      "ticker": "EXEL",
+      "date": "2030-01-31",
+      "title": "Study of Zanzalintinib in Children and Adolescents With Relapsed or Refractory Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Cancer, Pediatric Cancer · 18 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07773454",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07773454",
       "origin": "registry",
       "status": "upcoming"
     },

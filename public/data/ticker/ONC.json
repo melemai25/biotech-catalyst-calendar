@@ -11,7 +11,7 @@
   "activeTrials": 27,
   "phase3": 15,
   "phase2": 12,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 55,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 4
+    "daysToNextCatalyst": 3
   },
   "trialStats": {
     "completed": 7,
@@ -70,11 +70,11 @@
     "ongoing": 59,
     "withResults": 1,
     "byPhase": {
-      "phase2": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 14,
-        "completionRatePct": null
+      "phase1": {
+        "completed": 6,
+        "terminated": 5,
+        "total": 38,
+        "completionRatePct": 55
       },
       "phase3": {
         "completed": 1,
@@ -82,11 +82,11 @@
         "total": 18,
         "completionRatePct": null
       },
-      "phase1": {
-        "completed": 6,
-        "terminated": 5,
-        "total": 38,
-        "completionRatePct": 55
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 14,
+        "completionRatePct": null
       },
       "other": {
         "completed": 0,
@@ -296,21 +296,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT06253195",
-      "ticker": "ONC",
-      "date": "2026-04-23",
-      "title": "BGB-43395 Alone or as Part of Combination Therapies in Chinese Participants With HR+/HER2- Breast Cancer and Other Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Advanced Solid Tumor, Metastatic Solid Tumor, Hormone-receptor-positive Breast Cancer · 33 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06253195",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06253195",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-ONC-NCT06585488",
       "ticker": "ONC",
       "date": "2026-04-23",
@@ -322,6 +307,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06585488",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06585488",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-ONC-NCT06253195",
+      "ticker": "ONC",
+      "date": "2026-04-23",
+      "title": "BGB-43395 Alone or as Part of Combination Therapies in Chinese Participants With HR+/HER2- Breast Cancer and Other Advanced Solid Tumors",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Advanced Solid Tumor, Metastatic Solid Tumor, Hormone-receptor-positive Breast Cancer · 33 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06253195",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06253195",
       "origin": "registry",
       "status": "past"
     },
@@ -551,21 +551,6 @@
       "status": "past"
     },
     {
-      "id": "ct-ONC-NCT04170283",
-      "ticker": "ONC",
-      "date": "2026-12-31",
-      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04170283",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06625593",
       "ticker": "ONC",
       "date": "2026-12-31",
@@ -577,6 +562,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06625593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT04170283",
+      "ticker": "ONC",
+      "date": "2026-12-31",
+      "title": "A Study to Evaluate Long-term Safety of Zanubrutinib Regimens in Participants With B-Cell Malignancies Who Participated in BeiGene Parent Studies of Zanubrutinib",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "B-cell Malignancies · 955 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04170283",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -986,17 +986,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07619287",
+      "id": "ct-ONC-NCT06598800",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
+      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
+      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07619287",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
+      "source": "ClinicalTrials.gov NCT06598800",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1016,17 +1016,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06598800",
+      "id": "ct-ONC-NCT07619287",
       "ticker": "ONC",
       "date": "2028-09-30",
-      "title": "Study of BG-T187 Alone and in Combination With Other Therapeutic Agents in Participants With Advanced Solid Tumors",
+      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Patients With Myeloid Malignancies",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Advanced Solid Tumor · 438 participants · Status: Recruiting",
+      "summary": "Myeloid Malignancy · 118 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06598800",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06598800",
+      "source": "ClinicalTrials.gov NCT07619287",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07619287",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1121,21 +1121,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT04973605",
-      "ticker": "ONC",
-      "date": "2029-09-15",
-      "title": "A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Daratumumab, and Dexamethasone Plus Pomalidomide in Multiple Myeloma",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Relapsed/Refractory Multiple Myeloma · 246 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04973605",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04973605",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT07989293",
       "ticker": "ONC",
       "date": "2029-09-15",
@@ -1147,6 +1132,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07989293",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07989293",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT04973605",
+      "ticker": "ONC",
+      "date": "2029-09-15",
+      "title": "A Phase 1b/2 Study of Sonrotoclax (BGB-11417) as Monotherapy and in Various Combinations With Dexamethasone Plus Carfilzomib, Dexamethasone Plus Daratumumab, and Dexamethasone Plus Pomalidomide in Multiple Myeloma",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Relapsed/Refractory Multiple Myeloma · 246 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04973605",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04973605",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1166,21 +1166,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07222267",
-      "ticker": "ONC",
-      "date": "2029-09-30",
-      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Adults With Advanced Solid Tumors",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Breast Cancer, Advanced Solid Tumor · 186 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07222267",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07222267",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06943872",
       "ticker": "ONC",
       "date": "2029-09-30",
@@ -1196,17 +1181,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT07881211",
+      "id": "ct-ONC-NCT07222267",
       "ticker": "ONC",
-      "date": "2029-10-31",
-      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0050 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
+      "date": "2029-09-30",
+      "title": "An Investigational Study of BG-75202 Alone and in Combination With Other Agents in Adults With Advanced Solid Tumors",
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Diffuse Large B-Cell Lymphoma, B-Cell Malignancies · 70 participants · Status: Not Yet Recruiting",
+      "summary": "Breast Cancer, Advanced Solid Tumor · 186 participants · Status: Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT07881211",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07881211",
+      "source": "ClinicalTrials.gov NCT07222267",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07222267",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1226,6 +1211,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-ONC-NCT07881211",
+      "ticker": "ONC",
+      "date": "2029-10-31",
+      "title": "A Study Investigating the Safety and How the Trispecific T-Cell Engaging Antibody BG-T0050 Works in Adults With Diffuse Large B-cell Lymphoma (DLBCL) and Other Aggressive B-Cell Malignancies",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Diffuse Large B-Cell Lymphoma, B-Cell Malignancies · 70 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07881211",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07881211",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-ONC-NCT07811271",
       "ticker": "ONC",
       "date": "2029-11-30",
@@ -1241,21 +1241,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-ONC-NCT06970743",
-      "ticker": "ONC",
-      "date": "2029-11-30",
-      "title": "A Study of BGB-16673 Compared to Investigator's Choice in Participants With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Covalent Bruton Tyrosine Kinase (BTK) Inhibitors",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 153 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06970743",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06970743",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-ONC-NCT06697184",
       "ticker": "ONC",
       "date": "2029-11-30",
@@ -1267,6 +1252,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06697184",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06697184",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-ONC-NCT06970743",
+      "ticker": "ONC",
+      "date": "2029-11-30",
+      "title": "A Study of BGB-16673 Compared to Investigator's Choice in Participants With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Covalent Bruton Tyrosine Kinase (BTK) Inhibitors",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma · 153 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06970743",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06970743",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1323,7 +1323,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 1",
       "estimated": false,
-      "summary": "Solid Tumor, Advanced Solid Tumor, Metastatic Solid Tumor · 96 participants · Status: Not Yet Recruiting",
+      "summary": "Solid Tumor, Advanced Solid Tumor, Metastatic Solid Tumor · 96 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT07893535",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07893535",

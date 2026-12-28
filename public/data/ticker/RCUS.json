@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 2,
   "phase2": 2,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,21 +74,21 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-20",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 24
+    "daysToNextCatalyst": 23
   },
   "trialStats": {
     "completed": 26,
-    "terminated": 0,
+    "terminated": 1,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 7,
+    "ongoing": 6,
     "withResults": 1,
     "byPhase": {
       "phase1": {
         "completed": 20,
-        "terminated": 0,
+        "terminated": 1,
         "total": 24,
-        "completionRatePct": 100
+        "completionRatePct": 95
       },
       "phase3": {
         "completed": 1,
@@ -103,8 +103,8 @@
         "completionRatePct": 100
       }
     },
-    "concluded": 26,
-    "completionRatePct": 100,
+    "concluded": 27,
+    "completionRatePct": 96,
     "resultsPostedPct": 4
   },
   "events": [
@@ -739,6 +739,21 @@
       "status": "past"
     },
     {
+      "id": "ct-RCUS-NCT07662057",
+      "ticker": "RCUS",
+      "date": "2026-11-19",
+      "title": "A Study to Investigate the Safety, Tolerability, and PK of AB102 in Healthy Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Volunteers · 26 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07662057",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07662057",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "edgar-RCUS-0001724521-26-000061",
       "ticker": "RCUS",
       "date": "2026-11-23",
@@ -751,21 +766,6 @@
       "source": "SEC EDGAR 8-K 2026-11-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
       "origin": "edgar",
-      "status": "past"
-    },
-    {
-      "id": "ct-RCUS-NCT07662057",
-      "ticker": "RCUS",
-      "date": "2026-12-15",
-      "title": "A Study to Investigate the Safety, Tolerability, and PK of AB102 in Healthy Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Volunteers · 130 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07662057",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07662057",
-      "origin": "registry",
       "status": "past"
     },
     {

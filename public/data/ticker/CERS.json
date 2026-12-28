@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-08",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 12
+    "daysToNextCatalyst": 11
   },
   "trialStats": {
     "completed": 11,
@@ -70,28 +70,28 @@
     "ongoing": 3,
     "withResults": 4,
     "byPhase": {
-      "phase3": {
-        "completed": 5,
-        "terminated": 0,
-        "total": 5,
-        "completionRatePct": 100
-      },
       "phase2": {
         "completed": 4,
         "terminated": 1,
         "total": 8,
         "completionRatePct": 80
       },
-      "phase1": {
-        "completed": 0,
-        "terminated": 1,
-        "total": 1,
-        "completionRatePct": null
+      "phase3": {
+        "completed": 5,
+        "terminated": 0,
+        "total": 5,
+        "completionRatePct": 100
       },
       "other": {
         "completed": 2,
         "terminated": 0,
         "total": 3,
+        "completionRatePct": null
+      },
+      "phase1": {
+        "completed": 0,
+        "terminated": 1,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -438,7 +438,7 @@
       "type": "Trial Milestone",
       "phase": "Phase 2",
       "estimated": false,
-      "summary": "Transfusion Reaction, Hemolytic · 25 participants · Status: Not Yet Recruiting",
+      "summary": "Transfusion Reaction, Hemolytic · 25 participants · Status: Enrolling By Invitation",
       "result": null,
       "source": "ClinicalTrials.gov NCT07152379",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07152379",

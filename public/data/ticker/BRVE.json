@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,27 +53,33 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Braveheart Bio, Inc.",
-    "activeTrials": 2,
+    "activeTrials": 3,
     "phase3Count": 2,
-    "phase2Count": 0,
+    "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 2,
+    "upcomingCount": 3,
     "nextCatalystDate": "2028-10-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 658
+    "daysToNextCatalyst": 657
   },
   "trialStats": {
     "completed": 0,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 2,
+    "ongoing": 3,
     "withResults": 0,
     "byPhase": {
       "phase3": {
         "completed": 0,
         "terminated": 0,
         "total": 2,
+        "completionRatePct": null
+      },
+      "phase2": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -139,6 +145,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07755904",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07755904",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BRVE-NCT08014149",
+      "ticker": "BRVE",
+      "date": "2029-06-15",
+      "title": "Fixed-Dose BHB-1893 for Symptomatic Obstructive Hypertrophic Cardiomyopathy",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Cardiomyopathy, Hypertrophic Obstructive · 50 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08014149",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08014149",
       "origin": "registry",
       "status": "upcoming"
     },

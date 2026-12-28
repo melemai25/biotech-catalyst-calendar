@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 3,
   "phase2": 0,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,46 +53,46 @@
     "fcfMarginPct": -52.8,
     "marketCapUsd": null,
     "entityName": "UroGen Pharma Ltd.",
-    "activeTrials": 9,
-    "phase3Count": 6,
+    "activeTrials": 10,
+    "phase3Count": 7,
     "phase2Count": 1,
     "leadPhase": 3,
-    "upcomingCount": 3,
+    "upcomingCount": 4,
     "nextCatalystDate": "2027-02-03",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 38
+    "daysToNextCatalyst": 37
   },
   "trialStats": {
     "completed": 10,
     "terminated": 2,
     "withdrawn": 3,
     "suspended": 0,
-    "ongoing": 5,
+    "ongoing": 6,
     "withResults": 6,
     "byPhase": {
-      "phase2": {
-        "completed": 3,
-        "terminated": 1,
-        "total": 5,
-        "completionRatePct": 75
-      },
-      "phase3": {
-        "completed": 3,
-        "terminated": 1,
-        "total": 7,
-        "completionRatePct": 75
-      },
       "other": {
         "completed": 3,
         "terminated": 0,
         "total": 6,
         "completionRatePct": null
       },
+      "phase2": {
+        "completed": 3,
+        "terminated": 1,
+        "total": 5,
+        "completionRatePct": 75
+      },
       "phase1": {
         "completed": 1,
         "terminated": 0,
         "total": 2,
         "completionRatePct": null
+      },
+      "phase3": {
+        "completed": 3,
+        "terminated": 1,
+        "total": 8,
+        "completionRatePct": 75
       }
     },
     "concluded": 15,
@@ -427,6 +427,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07725796",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07725796",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-URGN-NCT08015410",
+      "ticker": "URGN",
+      "date": "2033-07-15",
+      "title": "A Trial to Investigate Disease-free Survival With Adjuvant Intravesical UGN-103 Compared With Aqueous Gemcitabine in Participants With Recurrent Papillary-only High-risk Non-muscle Invasive Bladder Cancer",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Bladder Cancer, Urothelial Carcinoma Bladder, Urothelial Carcinoma (UC) · 300 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08015410",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08015410",
       "origin": "registry",
       "status": "upcoming"
     }

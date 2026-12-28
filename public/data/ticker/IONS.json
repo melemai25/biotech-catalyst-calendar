@@ -11,7 +11,7 @@
   "activeTrials": 16,
   "phase3": 11,
   "phase2": 5,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,46 +53,46 @@
     "fcfMarginPct": -64.2,
     "marketCapUsd": null,
     "entityName": "Ionis Pharmaceuticals, Inc.",
-    "activeTrials": 67,
+    "activeTrials": 68,
     "phase3Count": 21,
     "phase2Count": 27,
     "leadPhase": 3,
-    "upcomingCount": 18,
+    "upcomingCount": 19,
     "nextCatalystDate": "2027-01-23",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 27
+    "daysToNextCatalyst": 26
   },
   "trialStats": {
     "completed": 87,
     "terminated": 6,
     "withdrawn": 2,
     "suspended": 0,
-    "ongoing": 25,
+    "ongoing": 26,
     "withResults": 23,
     "byPhase": {
-      "phase1": {
-        "completed": 23,
-        "terminated": 1,
-        "total": 27,
-        "completionRatePct": 96
-      },
-      "other": {
-        "completed": 5,
-        "terminated": 1,
-        "total": 12,
-        "completionRatePct": 83
-      },
       "phase2": {
         "completed": 44,
         "terminated": 4,
         "total": 55,
         "completionRatePct": 92
       },
+      "phase1": {
+        "completed": 23,
+        "terminated": 1,
+        "total": 28,
+        "completionRatePct": 96
+      },
       "phase3": {
         "completed": 15,
         "terminated": 0,
         "total": 26,
         "completionRatePct": 100
+      },
+      "other": {
+        "completed": 5,
+        "terminated": 1,
+        "total": 12,
+        "completionRatePct": 83
       }
     },
     "concluded": 95,
@@ -1421,6 +1421,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-IONS-NCT08014513",
+      "ticker": "IONS",
+      "date": "2028-07-15",
+      "title": "A Study to Assess Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ION501",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Volunteers · 40 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08014513",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08014513",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-IONS-NCT07958067",
       "ticker": "IONS",
       "date": "2029-01-15",
@@ -1451,21 +1466,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-IONS-NCT05071300",
-      "ticker": "IONS",
-      "date": "2029-08-15",
-      "title": "A Study to Assess the Long-Term Safety and Efficacy of Eplontersen (Formerly Known as ION-682884, IONIS-TTR-LRx and AKCEA-TTR-LRx) in Patients With Hereditary Transthyretin-Mediated Amyloid Polyneuropathy",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Hereditary Transthyretin-Mediated Amyloid Polyneuropathy · 151 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05071300",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05071300",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-IONS-NCT05667493",
       "ticker": "IONS",
       "date": "2029-08-15",
@@ -1477,6 +1477,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05667493",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05667493",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-IONS-NCT05071300",
+      "ticker": "IONS",
+      "date": "2029-08-15",
+      "title": "A Study to Assess the Long-Term Safety and Efficacy of Eplontersen (Formerly Known as ION-682884, IONIS-TTR-LRx and AKCEA-TTR-LRx) in Patients With Hereditary Transthyretin-Mediated Amyloid Polyneuropathy",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Hereditary Transthyretin-Mediated Amyloid Polyneuropathy · 151 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05071300",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05071300",
       "origin": "registry",
       "status": "upcoming"
     },

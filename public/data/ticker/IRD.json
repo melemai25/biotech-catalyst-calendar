@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 1,
   "phase2": 3,
-  "generatedDate": "2026-12-27",
+  "generatedDate": "2026-12-28",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -54,13 +54,13 @@
     "marketCapUsd": null,
     "entityName": "Opus Genetics, Inc.",
     "activeTrials": 15,
-    "phase3Count": 8,
+    "phase3Count": 9,
     "phase2Count": 7,
     "leadPhase": 3,
     "upcomingCount": 5,
     "nextCatalystDate": "2027-02-04",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 39
+    "daysToNextCatalyst": 38
   },
   "trialStats": {
     "completed": 13,
@@ -70,14 +70,14 @@
     "ongoing": 4,
     "withResults": 13,
     "byPhase": {
-      "phase2": {
-        "completed": 6,
+      "phase3": {
+        "completed": 7,
         "terminated": 0,
         "total": 9,
         "completionRatePct": 100
       },
-      "phase3": {
-        "completed": 7,
+      "phase2": {
+        "completed": 6,
         "terminated": 0,
         "total": 8,
         "completionRatePct": 100
@@ -251,21 +251,6 @@
       "source": "ClinicalTrials.gov NCT06349759",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06349759",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IRD-0001140361-25-023648",
-      "ticker": "IRD",
-      "date": "2025-06-25",
-      "title": "8-K filed: Leadership change",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 5.02. Leadership change. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-25",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1228627/000114036125023648/ef20051087_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -662,11 +647,11 @@
       "id": "ct-IRD-NCT05616793",
       "ticker": "IRD",
       "date": "2028-06-15",
-      "title": "Safety and Tolerability Subretinal OPGx-001 for LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD) and Non-interventional Arm With Untreated Patients",
+      "title": "Safety, Tolerability, and Efficacy of Subretinally Injected OPGx-LCA5 for LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD)",
       "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
+      "phase": "Phase 2/Phase 3",
       "estimated": false,
-      "summary": "LCA5 · 22 participants · Status: Recruiting",
+      "summary": "LCA5, Leber Congenital Amaurosis · 32 participants · Status: Recruiting",
       "result": null,
       "source": "ClinicalTrials.gov NCT05616793",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05616793",
