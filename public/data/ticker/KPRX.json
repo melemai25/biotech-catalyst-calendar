@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 45
+    "daysToNextCatalyst": 44
   },
   "trialStats": {
     "completed": 2,
@@ -350,6 +350,21 @@
       "source": "ClinicalTrials.gov NCT06825702",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06825702",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-KPRX-0001372514-26-000095",
+      "ticker": "KPRX",
+      "date": "2026-12-29",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-29",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000095/kprx-20261218.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

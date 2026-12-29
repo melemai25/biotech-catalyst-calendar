@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,33 +53,39 @@
     "fcfMarginPct": null,
     "marketCapUsd": null,
     "entityName": "Edgewise Therapeutics, Inc.",
-    "activeTrials": 18,
-    "phase3Count": 0,
+    "activeTrials": 19,
+    "phase3Count": 1,
     "phase2Count": 6,
-    "leadPhase": 2,
-    "upcomingCount": 7,
+    "leadPhase": 3,
+    "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 18
+    "daysToNextCatalyst": 17
   },
   "trialStats": {
     "completed": 12,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 6,
+    "ongoing": 7,
     "withResults": 1,
     "byPhase": {
+      "phase2": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 6,
+        "completionRatePct": null
+      },
       "phase1": {
         "completed": 11,
         "terminated": 0,
         "total": 12,
         "completionRatePct": 100
       },
-      "phase2": {
-        "completed": 1,
+      "phase3": {
+        "completed": 0,
         "terminated": 0,
-        "total": 6,
+        "total": 1,
         "completionRatePct": null
       }
     },
@@ -191,21 +197,6 @@
       "source": "ClinicalTrials.gov NCT06916897",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06916897",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-EWTX-0001104659-25-063028",
-      "ticker": "EWTX",
-      "date": "2025-06-26",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-26",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710072/000110465925063028/tm2519221d1_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
@@ -494,6 +485,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-EWTX-NCT06347159",
+      "ticker": "EWTX",
+      "date": "2027-12-15",
+      "title": "A Study of EDG-7500 in Adults With Hypertrophic Cardiomyopathy (CIRRUS-HCM)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Hypertrophic Cardiomyopathy · 79 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06347159",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06347159",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-EWTX-NCT07795814",
       "ticker": "EWTX",
       "date": "2027-12-15",
@@ -509,17 +515,17 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-EWTX-NCT06347159",
+      "id": "ct-EWTX-NCT08016775",
       "ticker": "EWTX",
-      "date": "2027-12-15",
-      "title": "A Study of EDG-7500 in Adults With Hypertrophic Cardiomyopathy (CIRRUS-HCM)",
+      "date": "2029-02-15",
+      "title": "A Study of EDG-7500 in Adults With Symptomatic Obstructive or Nonobstructive Hypertrophic Cardiomyopathy (STRATUS-HCM)",
       "type": "Trial Milestone",
-      "phase": "Phase 2",
+      "phase": "Phase 3",
       "estimated": false,
-      "summary": "Hypertrophic Cardiomyopathy · 79 participants · Status: Active Not Recruiting",
+      "summary": "Obstructive HCM (oHCM), HCM, HCM - Hypertrophic Cardiomyopathy · 600 participants · Status: Not Yet Recruiting",
       "result": null,
-      "source": "ClinicalTrials.gov NCT06347159",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06347159",
+      "source": "ClinicalTrials.gov NCT08016775",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08016775",
       "origin": "registry",
       "status": "upcoming"
     },

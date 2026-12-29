@@ -11,7 +11,7 @@
   "activeTrials": 25,
   "phase3": 8,
   "phase2": 17,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 28,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 49
+    "daysToNextCatalyst": 48
   },
   "trialStats": {
     "completed": 38,
@@ -70,11 +70,11 @@
     "ongoing": 29,
     "withResults": 30,
     "byPhase": {
-      "other": {
-        "completed": 3,
-        "terminated": 0,
-        "total": 3,
-        "completionRatePct": null
+      "phase1": {
+        "completed": 9,
+        "terminated": 1,
+        "total": 15,
+        "completionRatePct": 90
       },
       "phase2": {
         "completed": 12,
@@ -88,11 +88,11 @@
         "total": 21,
         "completionRatePct": 100
       },
-      "phase1": {
-        "completed": 9,
-        "terminated": 1,
-        "total": 15,
-        "completionRatePct": 90
+      "other": {
+        "completed": 3,
+        "terminated": 0,
+        "total": 3,
+        "completionRatePct": null
       }
     },
     "concluded": 48,
@@ -1706,21 +1706,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT06449209",
-      "ticker": "BNTX",
-      "date": "2027-06-15",
-      "title": "Safety, Preliminary Effectiveness of BNT327, an Investigational Therapy for Patients With Small-cell Lung Cancer in Combination With Chemotherapy",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Extensive-stage Small-cell Lung Cancer, Small-cell Lung Cancer · 110 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06449209",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06449209",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07379580",
       "ticker": "BNTX",
       "date": "2027-06-15",
@@ -1732,6 +1717,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07379580",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07379580",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT06449209",
+      "ticker": "BNTX",
+      "date": "2027-06-15",
+      "title": "Safety, Preliminary Effectiveness of BNT327, an Investigational Therapy for Patients With Small-cell Lung Cancer in Combination With Chemotherapy",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Extensive-stage Small-cell Lung Cancer, Small-cell Lung Cancer · 110 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06449209",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06449209",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1946,21 +1946,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BNTX-NCT07886684",
-      "ticker": "BNTX",
-      "date": "2029-10-15",
-      "title": "A Clinical Trial to Test if the Investigational Drug BNT3210 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker Sialyl-Tn",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Advanced Solid Tumors · 173 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07886684",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BNTX-NCT07951359",
       "ticker": "BNTX",
       "date": "2029-10-15",
@@ -1972,6 +1957,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07951359",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07951359",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BNTX-NCT07886684",
+      "ticker": "BNTX",
+      "date": "2029-10-15",
+      "title": "A Clinical Trial to Test if the Investigational Drug BNT3210 is Safe and Potentially Beneficial for People With Advanced Solid Tumors Known to Express the Tumor Marker Sialyl-Tn",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Advanced Solid Tumors · 173 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07886684",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07886684",
       "origin": "registry",
       "status": "upcoming"
     },

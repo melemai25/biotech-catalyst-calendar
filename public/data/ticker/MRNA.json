@@ -11,7 +11,7 @@
   "activeTrials": 15,
   "phase3": 2,
   "phase2": 13,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -65,10 +65,10 @@
     "phase3Count": 23,
     "phase2Count": 43,
     "leadPhase": 4,
-    "upcomingCount": 26,
+    "upcomingCount": 27,
     "nextCatalystDate": "2026-12-31",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 3
+    "daysToNextCatalyst": 2
   },
   "trialStats": {
     "completed": 78,
@@ -76,7 +76,7 @@
     "withdrawn": 4,
     "suspended": 0,
     "ongoing": 33,
-    "withResults": 37,
+    "withResults": 38,
     "byPhase": {
       "other": {
         "completed": 17,
@@ -105,7 +105,7 @@
     },
     "concluded": 88,
     "completionRatePct": 89,
-    "resultsPostedPct": 47
+    "resultsPostedPct": 49
   },
   "events": [
     {
@@ -319,21 +319,6 @@
       "status": "past"
     },
     {
-      "id": "ct-MRNA-NCT05375838",
-      "ticker": "MRNA",
-      "date": "2022-12-29",
-      "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1073 (COVID-19/Influenza) Vaccine in Adults 18 to 75 Years Old",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "SARS-CoV-2, Influenza · 550 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT05375838",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05375838",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-MRNA-NCT04470427",
       "ticker": "MRNA",
       "date": "2022-12-29",
@@ -345,6 +330,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT04470427",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04470427",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-MRNA-NCT05375838",
+      "ticker": "MRNA",
+      "date": "2022-12-29",
+      "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1073 (COVID-19/Influenza) Vaccine in Adults 18 to 75 Years Old",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "SARS-CoV-2, Influenza · 550 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT05375838",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05375838",
       "origin": "registry",
       "status": "past"
     },
@@ -987,7 +987,7 @@
       "phase": "Phase 3",
       "estimated": false,
       "summary": "COVID-19, Influenza · 2,457 participants · Status: Completed",
-      "result": null,
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT06694389",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06694389",
       "origin": "registry",
@@ -1414,21 +1414,6 @@
       "status": "past"
     },
     {
-      "id": "ct-MRNA-NCT07884175",
-      "ticker": "MRNA",
-      "date": "2026-12-07",
-      "title": "A Study of Updated mRNA Seasonal Influenza Vaccines",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "Seasonal Influenza · 200 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07884175",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07884175",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-MRNA-NCT06655870",
       "ticker": "MRNA",
       "date": "2026-12-16",
@@ -1470,6 +1455,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT06585241",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06585241",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-MRNA-NCT07884175",
+      "ticker": "MRNA",
+      "date": "2027-01-18",
+      "title": "A Study of Updated mRNA Seasonal Influenza Vaccines",
+      "type": "Trial Milestone",
+      "phase": "Phase 4",
+      "estimated": false,
+      "summary": "Seasonal Influenza · 400 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07884175",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07884175",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -1534,21 +1534,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-MRNA-NCT07951970",
-      "ticker": "MRNA",
-      "date": "2027-05-15",
-      "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
-      "type": "Trial Milestone",
-      "phase": "Phase 4",
-      "estimated": false,
-      "summary": "COVID-19 · 300 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07951970",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951970",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-MRNA-NCT07478952",
       "ticker": "MRNA",
       "date": "2027-05-15",
@@ -1560,6 +1545,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07478952",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07478952",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-MRNA-NCT07951970",
+      "ticker": "MRNA",
+      "date": "2027-05-15",
+      "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
+      "type": "Trial Milestone",
+      "phase": "Phase 4",
+      "estimated": false,
+      "summary": "COVID-19 · 300 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07951970",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07951970",
       "origin": "registry",
       "status": "upcoming"
     },

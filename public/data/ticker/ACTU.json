@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -68,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2029-07-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 930
+    "daysToNextCatalyst": 929
   },
   "trialStats": {
     "completed": 1,
@@ -109,21 +109,6 @@
       "source": "ClinicalTrials.gov NCT04218071",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04218071",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ACTU-0001683168-25-004766",
-      "ticker": "ACTU",
-      "date": "2025-06-26",
-      "title": "8-K filed: Material agreement",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 3.02, 9.01. Material agreement. CURRENT REPORT.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-26",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652935/000168316825004766/actuate_8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

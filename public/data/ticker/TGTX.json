@@ -11,7 +11,7 @@
   "activeTrials": 7,
   "phase3": 4,
   "phase2": 3,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 10,
     "phase2Count": 15,
     "leadPhase": 3,
-    "upcomingCount": 7,
+    "upcomingCount": 8,
     "nextCatalystDate": "2027-01-21",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 24
+    "daysToNextCatalyst": 23
   },
   "trialStats": {
     "completed": 16,
@@ -70,29 +70,29 @@
     "ongoing": 11,
     "withResults": 11,
     "byPhase": {
-      "phase1": {
-        "completed": 7,
-        "terminated": 4,
-        "total": 12,
-        "completionRatePct": 64
-      },
-      "other": {
-        "completed": 1,
-        "terminated": 0,
-        "total": 4,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 5,
         "terminated": 6,
         "total": 14,
         "completionRatePct": 45
       },
+      "phase1": {
+        "completed": 7,
+        "terminated": 4,
+        "total": 12,
+        "completionRatePct": 64
+      },
       "phase3": {
         "completed": 3,
         "terminated": 3,
         "total": 10,
         "completionRatePct": 50
+      },
+      "other": {
+        "completed": 1,
+        "terminated": 0,
+        "total": 4,
+        "completionRatePct": null
       }
     },
     "concluded": 29,
@@ -326,21 +326,6 @@
       "status": "past"
     },
     {
-      "id": "ct-TGTX-NCT03379051",
-      "ticker": "TGTX",
-      "date": "2022-05-26",
-      "title": "Phase I/II Study of Venetoclax or Lenalidomide in Combination With Ublituximab and Umbralisib in Subjects With Relapsed or Refractory CLL/SLL and NHL",
-      "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
-      "estimated": false,
-      "summary": "Chronic Lymphocytic Leukemia, Non-Hodgkin Lymphoma · 78 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT03379051",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03379051",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-TGTX-NCT02656303",
       "ticker": "TGTX",
       "date": "2022-05-26",
@@ -352,6 +337,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02656303",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02656303",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-TGTX-NCT03379051",
+      "ticker": "TGTX",
+      "date": "2022-05-26",
+      "title": "Phase I/II Study of Venetoclax or Lenalidomide in Combination With Ublituximab and Umbralisib in Subjects With Relapsed or Refractory CLL/SLL and NHL",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "Chronic Lymphocytic Leukemia, Non-Hodgkin Lymphoma · 78 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT03379051",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03379051",
       "origin": "registry",
       "status": "past"
     },
@@ -626,21 +626,6 @@
       "status": "past"
     },
     {
-      "id": "ct-TGTX-NCT06680037",
-      "ticker": "TGTX",
-      "date": "2026-12-01",
-      "title": "A Study to Assess the Safety and Clinical Activity of Azer-cel in Participants With B-cell Mediated Autoimmune Disorders",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "B-cell Mediated Autoimmune Disorders · 100 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06680037",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06680037",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-TGTX-NCT05877963",
       "ticker": "TGTX",
       "date": "2027-01-21",
@@ -682,6 +667,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07503873",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07503873",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-TGTX-NCT06680037",
+      "ticker": "TGTX",
+      "date": "2027-12-31",
+      "title": "A Study to Assess the Safety and Clinical Activity of Azer-cel in Participants With B-cell Mediated Autoimmune Disorders",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "B-cell Mediated Autoimmune Disorders · 60 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06680037",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06680037",
       "origin": "registry",
       "status": "upcoming"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -67,27 +67,27 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526472631/d159724d424b5.htm"
       }
     ],
-    "activeTrials": 12,
+    "activeTrials": 13,
     "phase3Count": 0,
     "phase2Count": 3,
     "leadPhase": 2,
-    "upcomingCount": 6,
+    "upcomingCount": 7,
     "nextCatalystDate": "2027-01-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 10
+    "daysToNextCatalyst": 9
   },
   "trialStats": {
     "completed": 8,
     "terminated": 0,
     "withdrawn": 0,
     "suspended": 0,
-    "ongoing": 5,
+    "ongoing": 6,
     "withResults": 0,
     "byPhase": {
       "phase1": {
         "completed": 7,
         "terminated": 0,
-        "total": 9,
+        "total": 10,
         "completionRatePct": 100
       },
       "phase2": {
@@ -555,6 +555,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07217015",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07217015",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-KYMR-NCT08016866",
+      "ticker": "KYMR",
+      "date": "2027-09-15",
+      "title": "First-in-human Study of Orally Administered KT-590 in Healthy Adult Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Participants · 80 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08016866",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08016866",
       "origin": "registry",
       "status": "upcoming"
     },

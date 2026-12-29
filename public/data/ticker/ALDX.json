@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2029-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1083
+    "daysToNextCatalyst": 1082
   },
   "trialStats": {
     "completed": 33,
@@ -536,21 +536,6 @@
       "source": "ClinicalTrials.gov NCT06685692",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06685692",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ALDX-0001213900-25-058035",
-      "ticker": "ALDX",
-      "date": "2025-06-26",
-      "title": "8-K filed: Reg FD disclosure, Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 7.01, 8.01, 9.01. Reg FD disclosure; Other event. CURRENT REPORT.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-26",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341235/000121390025058035/ea0247000-8k_aldeyra.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

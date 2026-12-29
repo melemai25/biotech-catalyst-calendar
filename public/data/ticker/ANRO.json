@@ -11,7 +11,7 @@
   "activeTrials": 4,
   "phase3": 0,
   "phase2": 4,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 3,
     "nextCatalystDate": "2027-01-10",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 13
+    "daysToNextCatalyst": 12
   },
   "trialStats": {
     "completed": 6,
@@ -70,17 +70,17 @@
     "ongoing": 4,
     "withResults": 0,
     "byPhase": {
-      "other": {
-        "completed": 0,
-        "terminated": 0,
-        "total": 2,
-        "completionRatePct": null
-      },
       "phase2": {
         "completed": 6,
         "terminated": 0,
         "total": 10,
         "completionRatePct": 100
+      },
+      "other": {
+        "completed": 0,
+        "terminated": 0,
+        "total": 2,
+        "completionRatePct": null
       }
     },
     "concluded": 8,
@@ -176,21 +176,6 @@
       "source": "ClinicalTrials.gov NCT06391593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06391593",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ANRO-0001999480-25-000053",
-      "ticker": "ANRO",
-      "date": "2025-06-26",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-26",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000053/alto-20250626.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

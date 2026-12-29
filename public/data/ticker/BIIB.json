@@ -11,7 +11,7 @@
   "activeTrials": 18,
   "phase3": 14,
   "phase2": 4,
-  "generatedDate": "2026-12-28",
+  "generatedDate": "2026-12-29",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,51 +53,51 @@
     "fcfMarginPct": 20.1,
     "marketCapUsd": null,
     "entityName": "BIOGEN INC.",
-    "activeTrials": 152,
-    "phase3Count": 47,
-    "phase2Count": 40,
+    "activeTrials": 151,
+    "phase3Count": 48,
+    "phase2Count": 39,
     "leadPhase": 4,
-    "upcomingCount": 21,
+    "upcomingCount": 22,
     "nextCatalystDate": "2027-02-02",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 36
+    "daysToNextCatalyst": 35
   },
   "trialStats": {
-    "completed": 321,
-    "terminated": 79,
+    "completed": 320,
+    "terminated": 78,
     "withdrawn": 19,
     "suspended": 0,
-    "ongoing": 38,
-    "withResults": 112,
+    "ongoing": 41,
+    "withResults": 114,
     "byPhase": {
-      "phase2": {
-        "completed": 59,
-        "terminated": 27,
-        "total": 100,
-        "completionRatePct": 69
-      },
       "phase1": {
-        "completed": 126,
-        "terminated": 14,
+        "completed": 127,
+        "terminated": 13,
         "total": 148,
-        "completionRatePct": 90
+        "completionRatePct": 91
       },
       "phase3": {
         "completed": 43,
-        "terminated": 21,
-        "total": 79,
-        "completionRatePct": 67
+        "terminated": 24,
+        "total": 87,
+        "completionRatePct": 64
+      },
+      "phase2": {
+        "completed": 59,
+        "terminated": 26,
+        "total": 96,
+        "completionRatePct": 69
       },
       "other": {
-        "completed": 93,
-        "terminated": 17,
-        "total": 130,
-        "completionRatePct": 85
+        "completed": 91,
+        "terminated": 15,
+        "total": 127,
+        "completionRatePct": 86
       }
     },
-    "concluded": 419,
+    "concluded": 417,
     "completionRatePct": 77,
-    "resultsPostedPct": 35
+    "resultsPostedPct": 36
   },
   "events": [
     {
@@ -146,21 +146,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT02831517",
-      "ticker": "BIIB",
-      "date": "2017-02-15",
-      "title": "PK and Safety Study of BIIB074 in Healthy Japanese and Caucasian Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy, Trigeminal Neuralgia · 64 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT02831517",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02831517",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT02951221",
       "ticker": "BIIB",
       "date": "2017-02-15",
@@ -172,6 +157,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT02951221",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02951221",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT02831517",
+      "ticker": "BIIB",
+      "date": "2017-02-15",
+      "title": "PK and Safety Study of BIIB074 in Healthy Japanese and Caucasian Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy, Trigeminal Neuralgia · 64 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02831517",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02831517",
       "origin": "registry",
       "status": "past"
     },
@@ -251,6 +251,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT02666963",
+      "ticker": "BIIB",
+      "date": "2017-07-23",
+      "title": "A Study of the Safety, Tolerability, and Pharmacokinetics of Single and Multiple Doses of RTA 901 in Healthy Adults",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy · 78 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02666963",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02666963",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT01839656",
       "ticker": "BIIB",
       "date": "2017-08-21",
@@ -262,6 +277,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT01839656",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01839656",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT03000569",
+      "ticker": "BIIB",
+      "date": "2017-09-11",
+      "title": "A Study to Evaluate SAGE-217 in Participants With Parkinson's Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Parkinson Disease · 29 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03000569",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03000569",
       "origin": "registry",
       "status": "past"
     },
@@ -356,6 +386,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT02459886",
+      "ticker": "BIIB",
+      "date": "2017-11-20",
+      "title": "Single-Ascending Dose Study of BIIB054 in Healthy Participants and Early Parkinson's Disease",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Parkinson's Disease, Healthy · 66 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT02459886",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02459886",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT02978781",
       "ticker": "BIIB",
       "date": "2017-11-22",
@@ -431,47 +476,47 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT02259231",
+      "id": "ct-BIIB-NCT02935608",
       "ticker": "BIIB",
-      "date": "2018-05-09",
-      "title": "RTA 408 Capsules in Patients With Melanoma - REVEAL",
+      "date": "2018-08-06",
+      "title": "Study to Evaluate the Efficacy and Safety of BIIB074 in Neuropathic Pain From Lumbosacral Radiculopathy",
       "type": "Trial Milestone",
-      "phase": "Phase 1/Phase 2",
+      "phase": "Phase 2",
       "estimated": false,
-      "summary": "Melanoma, Unresectable (Stage III) Melanoma, Metastatic (Stage IV) Melanoma · 41 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02259231",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02259231",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT03224793",
-      "ticker": "BIIB",
-      "date": "2018-06-12",
-      "title": "Safety, Tolerability, and Pharmacokinetics of Single Doses of BIIB059 in Healthy Japanese Subjects.",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Subjects · 32 participants · Status: Completed",
+      "summary": "Lumbosacral Radiculopathy · 502 participants · Status: Completed",
       "result": null,
-      "source": "ClinicalTrials.gov NCT03224793",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03224793",
+      "source": "ClinicalTrials.gov NCT02935608",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02935608",
       "origin": "registry",
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT02555215",
+      "id": "ct-BIIB-NCT02881567",
       "ticker": "BIIB",
-      "date": "2018-09-24",
-      "title": "Extension Study of BG00012 in Pediatric Subjects With Relapsing Remitting Multiple Sclerosis (RRMS)",
+      "date": "2018-09-12",
+      "title": "Efficacy and Safety of Daclizumab in Participants With RRMS Switching From Natalizumab",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Multiple Sclerosis, Relapsing-Remitting · 20 participants · Status: Completed",
+      "summary": "Relapsing-Remitting Multiple Sclerosis (RRMS) · 41 participants · Status: Terminated",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02555215",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02555215",
+      "source": "ClinicalTrials.gov NCT02881567",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02881567",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT01797965",
+      "ticker": "BIIB",
+      "date": "2018-09-24",
+      "title": "Long-Term Extension Study in Participants With Multiple Sclerosis Who Have Completed Study 205MS301 (NCT01064401) to Evaluate the Safety and Efficacy of BIIB019",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Relapsing-Remitting Multiple Sclerosis, Multiple Sclerosis · 1,501 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT01797965",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT01797965",
       "origin": "registry",
       "status": "past"
     },
@@ -491,17 +536,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT01797965",
+      "id": "ct-BIIB-NCT02555215",
       "ticker": "BIIB",
       "date": "2018-09-24",
-      "title": "Long-Term Extension Study in Participants With Multiple Sclerosis Who Have Completed Study 205MS301 (NCT01064401) to Evaluate the Safety and Efficacy of BIIB019",
+      "title": "Extension Study of BG00012 in Pediatric Subjects With Relapsing Remitting Multiple Sclerosis (RRMS)",
       "type": "Trial Milestone",
       "phase": "Phase 3",
       "estimated": false,
-      "summary": "Relapsing-Remitting Multiple Sclerosis, Multiple Sclerosis · 1,501 participants · Status: Terminated",
+      "summary": "Multiple Sclerosis, Relapsing-Remitting · 20 participants · Status: Completed",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT01797965",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01797965",
+      "source": "ClinicalTrials.gov NCT02555215",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02555215",
       "origin": "registry",
       "status": "past"
     },
@@ -566,21 +611,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT03454126",
-      "ticker": "BIIB",
-      "date": "2019-04-30",
-      "title": "Evaluating the Safety, Tolerability, and Pharmacokinetics of BIIB095 in Healthy Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Volunteer · 80 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT03454126",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03454126",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT03692910",
       "ticker": "BIIB",
       "date": "2019-05-21",
@@ -637,21 +667,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT03579030",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03579030",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT03639987",
-      "ticker": "BIIB",
-      "date": "2019-07-30",
-      "title": "A Study of Aducanumab in Participants With Mild Cognitive Impairment Due to Alzheimer's Disease or With Mild Alzheimer's Disease Dementia to Evaluate the Safety of Continued Dosing in Participants With Asymptomatic Amyloid-Related Imaging Abnormalities",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Cognitive Dysfunction, Alzheimer's Disease · 52 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03639987",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03639987",
       "origin": "registry",
       "status": "past"
     },
@@ -716,6 +731,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT02847598",
+      "ticker": "BIIB",
+      "date": "2019-08-28",
+      "title": "Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)",
+      "type": "Trial Milestone",
+      "phase": "Phase 2",
+      "estimated": false,
+      "summary": "Systemic Lupus Erythematosus, Active Cutaneous Lupus Erythematosus · 264 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT02847598",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT02847598",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT03068468",
       "ticker": "BIIB",
       "date": "2019-09-06",
@@ -761,17 +791,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT00835770",
+      "id": "ct-BIIB-NCT03573505",
       "ticker": "BIIB",
-      "date": "2019-11-08",
-      "title": "BG00012 Monotherapy Safety and Efficacy Extension Study in Multiple Sclerosis (MS)",
+      "date": "2019-11-14",
+      "title": "An Efficacy and Safety Study of BG00011 in Participants With Idiopathic Pulmonary Fibrosis",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 2",
       "estimated": false,
-      "summary": "Relapsing-Remitting Multiple Sclerosis · 1,736 participants · Status: Completed",
+      "summary": "Idiopathic Pulmonary Fibrosis · 109 participants · Status: Terminated",
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT00835770",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT00835770",
+      "source": "ClinicalTrials.gov NCT03573505",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03573505",
       "origin": "registry",
       "status": "past"
     },
@@ -806,6 +836,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT04007367",
+      "ticker": "BIIB",
+      "date": "2020-01-06",
+      "title": "A Study to Evaluate SAGE-217 for Prevention of Relapse in Adult Participants With Major Depressive Disorder",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Major Depressive Disorder · 53 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT04007367",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04007367",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT03943056",
       "ticker": "BIIB",
       "date": "2020-01-10",
@@ -817,21 +862,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT03943056",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03943056",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT03283371",
-      "ticker": "BIIB",
-      "date": "2020-01-11",
-      "title": "Phase 2 Efficacy, Safety, and Tolerability Study of Natalizumab in Focal Epilepsy",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Epilepsy, Focal Seizures, Partial Seizures · 67 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03283371",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03283371",
       "origin": "registry",
       "status": "past"
     },
@@ -956,6 +986,36 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT04068532",
+      "ticker": "BIIB",
+      "date": "2020-11-11",
+      "title": "A Study to Explore Pharmacodynamic Effects of BIIB104 on Brain Circuitry in Healthy Participants",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Healthy Volunteers · 30 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04068532",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04068532",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT03116113",
+      "ticker": "BIIB",
+      "date": "2020-11-18",
+      "title": "A Clinical Trial of Retinal Gene Therapy for X-linked Retinitis Pigmentosa Using BIIB112",
+      "type": "Trial Milestone",
+      "phase": "Phase 1/Phase 2",
+      "estimated": false,
+      "summary": "X-Linked Retinitis Pigmentosa · 50 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03116113",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03116113",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT03496012",
       "ticker": "BIIB",
       "date": "2020-12-01",
@@ -997,21 +1057,6 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT03222973",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03222973",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT04442490",
-      "ticker": "BIIB",
-      "date": "2021-03-26",
-      "title": "A Study to Evaluate the Efficacy of Sage-217 in the Treatment of Adult Participants With Major Depressive Disorder (MDD)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Depressive Disorder, Major · 543 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04442490",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04442490",
       "origin": "registry",
       "status": "past"
     },
@@ -1106,36 +1151,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT02623699",
-      "ticker": "BIIB",
-      "date": "2021-07-16",
-      "title": "An Efficacy, Safety, Tolerability, Pharmacokinetics and Pharmacodynamics Study of BIIB067 (Tofersen) in Adults With Inherited Amyotrophic Lateral Sclerosis (ALS)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Amyotrophic Lateral Sclerosis · 176 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT02623699",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT02623699",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT03352557",
-      "ticker": "BIIB",
-      "date": "2021-08-30",
-      "title": "Phase 2 Study of BIIB092 in Participants With Early Alzheimer's Disease",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Alzheimer's Disease · 654 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03352557",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03352557",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT05005338",
       "ticker": "BIIB",
       "date": "2021-09-23",
@@ -1226,6 +1241,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT04103333",
+      "ticker": "BIIB",
+      "date": "2022-01-02",
+      "title": "Angelman Syndrome (AS) Biomarker Study",
+      "type": "Trial Milestone",
+      "phase": "EARLY_Phase 1",
+      "estimated": false,
+      "summary": "Angelman Syndrome, Chromosome 15q Duplication (dup15q) Syndrome · 20 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04103333",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04103333",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT04145440",
       "ticker": "BIIB",
       "date": "2022-01-19",
@@ -1256,36 +1286,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT05152485",
-      "ticker": "BIIB",
-      "date": "2022-01-31",
-      "title": "A Study to Evaluate the Relative Bioavailability of Two Formulations of BIIB104 and Assess the Effect of Food on the Pharmacokinetics of BIIB104 Following Administration of a Single, Fixed, Oral Dose of BIIB104 in Healthy Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Volunteers · 36 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05152485",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05152485",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT04442503",
-      "ticker": "BIIB",
-      "date": "2022-03-15",
-      "title": "A Study to Evaluate the Efficacy and Safety of SAGE-217 in Participants With Severe Postpartum Depression (PPD)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Depression, Postpartum · 200 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04442503",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04442503",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT03745820",
       "ticker": "BIIB",
       "date": "2022-03-23",
@@ -1297,6 +1297,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT03745820",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03745820",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT04288856",
+      "ticker": "BIIB",
+      "date": "2022-05-03",
+      "title": "Study to Assess the Safety, Tolerability, Pharmacokinetics, and Effect on Disease Progression of BIIB078 Administered to Previously Treated Adults C9ORF72-Associated Amyotrophic Lateral Sclerosis (ALS)",
+      "type": "Trial Milestone",
+      "phase": "Phase 1",
+      "estimated": false,
+      "summary": "Amyotrophic Lateral Sclerosis · 75 participants · Status: Terminated",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04288856",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04288856",
       "origin": "registry",
       "status": "past"
     },
@@ -1331,21 +1346,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT03870763",
-      "ticker": "BIIB",
-      "date": "2022-07-21",
-      "title": "Study to Evaluate the Efficacy and Safety of Dimethyl Fumarate (Tecfidera) and Peginterferon Beta-1a (Plegridy) for the Treatment of Relapsing-Remitting Multiple Sclerosis in Pediatric Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Multiple Sclerosis, Relapsing-Remitting · 11 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03870763",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03870763",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT05216887",
       "ticker": "BIIB",
       "date": "2022-07-27",
@@ -1357,21 +1357,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT05216887",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05216887",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT05229562",
-      "ticker": "BIIB",
-      "date": "2022-09-07",
-      "title": "A Study to See How BIIB122 Works in the Human Body, and to Evaluate it's Safety, and Tolerability in Healthy Adult Japanese, Chinese, and Caucasian Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Volunteer · 84 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05229562",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05229562",
       "origin": "registry",
       "status": "past"
     },
@@ -1391,17 +1376,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT03689972",
+      "id": "ct-BIIB-NCT05229562",
       "ticker": "BIIB",
-      "date": "2023-01-31",
-      "title": "A Study to Evaluate Efficacy, Safety, and Tolerability of EID of Natalizumab (BG00002) in Participants With RRMS Switching From Treatment With Natalizumab SID in Relation to Continued SID Treatment- Followed by Extension Study Comprising SC and IV Natalizumab Administration",
+      "date": "2022-09-07",
+      "title": "A Study to See How BIIB122 Works in the Human Body, and to Evaluate it's Safety, and Tolerability in Healthy Adult Japanese, Chinese, and Caucasian Participants",
       "type": "Trial Milestone",
-      "phase": "Phase 3",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Multiple Sclerosis, Relapsing-Remitting · 585 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03689972",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03689972",
+      "summary": "Healthy Volunteer · 84 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT05229562",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05229562",
       "origin": "registry",
       "status": "past"
     },
@@ -1451,36 +1436,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT05160558",
-      "ticker": "BIIB",
-      "date": "2023-07-25",
-      "title": "A Pharmacokinetics and Safety Study of BIIB132 in Adults With Spinocerebellar Ataxia 3",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Spinocerebellar Ataxia Type 3 · 8 participants · Status: Terminated",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT05160558",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05160558",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "ct-BIIB-NCT05418673",
-      "ticker": "BIIB",
-      "date": "2023-07-27",
-      "title": "A Study to Assess if BIIB122 Tablets Are Safe and Can Slow Worsening of Early-Stage Parkinson's Disease in Participants With Specific LRRK2 Genetic Variants Between the Ages of 30 and 80 Using the Movement Disorder Society-Unified Parkinson's Disease Rating Scale",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Parkinson Disease · 7 participants · Status: Terminated",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT05418673",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT05418673",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT03918447",
       "ticker": "BIIB",
       "date": "2023-08-08",
@@ -1507,6 +1462,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT02594124",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02594124",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT03749447",
+      "ticker": "BIIB",
+      "date": "2023-08-23",
+      "title": "An Extended Access Program for Bardoxolone Methyl in Patients With CKD (EAGLE)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Chronic Kidney Diseases, Alport Syndrome, Autosomal Dominant Polycystic Kidney · 270 participants · Status: Terminated",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03749447",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03749447",
       "origin": "registry",
       "status": "past"
     },
@@ -1661,21 +1631,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT03070119",
-      "ticker": "BIIB",
-      "date": "2024-08-12",
-      "title": "Long-Term Evaluation of BIIB067 (Tofersen)",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "ALS Caused by Superoxide Dismutase 1 (SOD1) Mutation · 139 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT03070119",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT03070119",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT05310071",
       "ticker": "BIIB",
       "date": "2024-08-12",
@@ -1687,6 +1642,21 @@
       "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
       "source": "ClinicalTrials.gov NCT05310071",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05310071",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT03070119",
+      "ticker": "BIIB",
+      "date": "2024-08-12",
+      "title": "Long-Term Evaluation of BIIB067 (Tofersen)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "ALS Caused by Superoxide Dismutase 1 (SOD1) Mutation · 139 participants · Status: Completed",
+      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
+      "source": "ClinicalTrials.gov NCT03070119",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT03070119",
       "origin": "registry",
       "status": "past"
     },
@@ -1811,21 +1781,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT06574828",
-      "ticker": "BIIB",
-      "date": "2025-03-22",
-      "title": "A Study to Find Out How Multiple Doses of BIIB091 Affect the Electrical Activity of the Heart in Healthy Participants",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Healthy Volunteer · 69 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06574828",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06574828",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "ct-BIIB-NCT05658484",
       "ticker": "BIIB",
       "date": "2025-03-27",
@@ -1886,17 +1841,17 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT04488133",
+      "id": "ct-BIIB-NCT07019064",
       "ticker": "BIIB",
-      "date": "2025-10-09",
-      "title": "A Study to Learn About the Effect of Nusinersen (BIIB058) Given as Injections to Children With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With Onasemnogene Abeparvovec (RESPOND)",
+      "date": "2025-08-19",
+      "title": "A Study to Learn How BIIB141 (Omaveloxolone) is Processed in the Body When Taken as Capsules Compared to Sprinkled on Yogurt in Healthy Adults Aged 18 to 55",
       "type": "Trial Milestone",
-      "phase": "Phase 4",
+      "phase": "Phase 1",
       "estimated": false,
-      "summary": "Muscular Atrophy, Spinal · 46 participants · Status: Completed",
-      "result": "Results have been posted to ClinicalTrials.gov. Open the registry record for outcome measures and adverse event data.",
-      "source": "ClinicalTrials.gov NCT04488133",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04488133",
+      "summary": "Healthy Volunteer · 52 participants · Status: Completed",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07019064",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07019064",
       "origin": "registry",
       "status": "past"
     },
@@ -2171,21 +2126,6 @@
       "status": "past"
     },
     {
-      "id": "ct-BIIB-NCT06064929",
-      "ticker": "BIIB",
-      "date": "2026-06-24",
-      "title": "A Study to Learn More About the Safety and Effects of Felzartamab in Adults With Lupus Nephritis Aged 18 to 75 Years Old",
-      "type": "Trial Milestone",
-      "phase": "Phase 1",
-      "estimated": false,
-      "summary": "Lupus Nephritis · 14 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT06064929",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT06064929",
-      "origin": "registry",
-      "status": "past"
-    },
-    {
       "id": "edgar-BIIB-0000875045-26-000068",
       "ticker": "BIIB",
       "date": "2026-07-01",
@@ -2261,6 +2201,21 @@
       "status": "past"
     },
     {
+      "id": "ct-BIIB-NCT04895241",
+      "ticker": "BIIB",
+      "date": "2026-09-30",
+      "title": "A Study to Learn About the Safety of Litifilimab (BIIB059) Injections and Whether They Can Improve Symptoms of Adult Participants Who Have Systemic Lupus Erythematosus",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Lupus Erythematosus, Systemic · 548 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT04895241",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT04895241",
+      "origin": "registry",
+      "status": "past"
+    },
+    {
       "id": "ct-BIIB-NCT05531565",
       "ticker": "BIIB",
       "date": "2026-10-20",
@@ -2288,6 +2243,21 @@
       "source": "SEC EDGAR 8-K 2026-10-28",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/biib-20261028.htm",
       "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "ct-BIIB-NCT06685757",
+      "ticker": "BIIB",
+      "date": "2026-11-04",
+      "title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Kidney Transplants Who Have Antibody-Mediated Rejection (AMR)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Antibody-mediated Rejection · 132 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06685757",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06685757",
+      "origin": "registry",
       "status": "past"
     },
     {
@@ -2366,6 +2336,21 @@
       "status": "upcoming"
     },
     {
+      "id": "ct-BIIB-NCT06953583",
+      "ticker": "BIIB",
+      "date": "2027-11-16",
+      "title": "A Study to Learn More About the Effects and Long-Term Safety of Omaveloxolone (BIIB141) in Children and Teens With Friedreich's Ataxia",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Friedreich Ataxia · 255 participants · Status: Active Not Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06953583",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06953583",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
       "id": "ct-BIIB-NCT07722546",
       "ticker": "BIIB",
       "date": "2028-01-31",
@@ -2377,36 +2362,6 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07722546",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07722546",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-BIIB-NCT07219043",
-      "ticker": "BIIB",
-      "date": "2028-02-10",
-      "title": "A Study to Learn About the Effects of Felzartamab Infusions in Adults With Kidney Transplants Who Have Late Isolated Microvascular Inflammation",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Microvascular Inflammation · 81 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07219043",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07219043",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "ct-BIIB-NCT04856982",
-      "ticker": "BIIB",
-      "date": "2028-05-25",
-      "title": "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms",
-      "type": "Trial Milestone",
-      "phase": "Phase 3",
-      "estimated": false,
-      "summary": "Amyotrophic Lateral Sclerosis Associated With a SOD1 Gene Mutation · 158 participants · Status: Active Not Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT04856982",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT04856982",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2456,21 +2411,6 @@
       "status": "upcoming"
     },
     {
-      "id": "ct-BIIB-NCT07939802",
-      "ticker": "BIIB",
-      "date": "2028-09-19",
-      "title": "A Study to Learn About the Effects of Felzartamab on Daily Living Activities and Its Safety in Adults With Generalized Myasthenia Gravis (gMG) Ages 18 to 80 Years Old",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Generalized Myasthenia Gravis · 75 participants · Status: Recruiting",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT07939802",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT07939802",
-      "origin": "registry",
-      "status": "upcoming"
-    },
-    {
       "id": "ct-BIIB-NCT07221669",
       "ticker": "BIIB",
       "date": "2028-11-28",
@@ -2482,6 +2422,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07221669",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07221669",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BIIB-NCT08014136",
+      "ticker": "BIIB",
+      "date": "2028-12-13",
+      "title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) in Participants With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With High-Dose Nusinersen",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Spinal Muscular Atrophy · 30 participants · Status: Not Yet Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT08014136",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT08014136",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2512,6 +2467,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07444450",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07444450",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BIIB-NCT06962800",
+      "ticker": "BIIB",
+      "date": "2030-01-28",
+      "title": "A Study to Learn More About the Effects and Safety of Felzartamab Infusions in Adults With Primary Membranous Nephropathy (PMN)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Primary Membranous Nephropathy · 180 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT06962800",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06962800",
       "origin": "registry",
       "status": "upcoming"
     },
@@ -2602,6 +2572,21 @@
       "result": null,
       "source": "ClinicalTrials.gov NCT07855211",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07855211",
+      "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "ct-BIIB-NCT07483632",
+      "ticker": "BIIB",
+      "date": "2034-07-28",
+      "title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+      "type": "Trial Milestone",
+      "phase": "Phase 3",
+      "estimated": false,
+      "summary": "Relapsing Forms of Multiple Sclerosis · 185 participants · Status: Recruiting",
+      "result": null,
+      "source": "ClinicalTrials.gov NCT07483632",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07483632",
       "origin": "registry",
       "status": "upcoming"
     }
