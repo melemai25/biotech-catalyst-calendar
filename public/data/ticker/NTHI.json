@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 0,
     "phase2Count": 3,
     "leadPhase": 2,
-    "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-30",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 3,
+    "nextCatalystDate": "2027-01-28",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 29
   },
   "trialStats": {
     "completed": 0,
@@ -971,7 +971,22 @@
       "source": "ClinicalTrials.gov NCT05023018",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05023018",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "edgar-NTHI-0001829126-26-013928",
+      "ticker": "NTHI",
+      "date": "2026-12-30",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013928/neonctechnologies_8k.htm",
+      "origin": "edgar",
+      "status": "past"
     },
     {
       "id": "edgar-NTHI-next-earnings",

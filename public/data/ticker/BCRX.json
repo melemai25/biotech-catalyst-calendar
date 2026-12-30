@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-01-13",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 15
+    "daysToNextCatalyst": 14
   },
   "trialStats": {
     "completed": 37,
@@ -383,21 +383,6 @@
       "source": "ClinicalTrials.gov NCT05741346",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05741346",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-BCRX-0001171843-25-004186",
-      "ticker": "BCRX",
-      "date": "2025-06-27",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. FORM 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184325004186/f8k_062725.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

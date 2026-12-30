@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 1,
   "phase2": 4,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 1,
     "phase2Count": 6,
     "leadPhase": 3,
-    "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-30",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 3,
+    "nextCatalystDate": "2027-02-04",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 36
   },
   "trialStats": {
     "completed": 1,
@@ -482,7 +482,7 @@
       "source": "ClinicalTrials.gov NCT06799247",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06799247",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-RNAC-next-earnings",

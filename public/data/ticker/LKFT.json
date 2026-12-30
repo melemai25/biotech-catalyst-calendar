@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -68,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2039-07-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 4581
+    "daysToNextCatalyst": 4580
   },
   "trialStats": {
     "completed": 96,
@@ -2199,6 +2199,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-23",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326008235/f6k_122226.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-LKFT-0001171843-26-008301",
+      "ticker": "LKFT",
+      "date": "2026-12-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326008301/f6k_123026.htm",
       "origin": "edgar",
       "status": "past"
     },

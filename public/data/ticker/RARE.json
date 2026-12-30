@@ -11,7 +11,7 @@
   "activeTrials": 11,
   "phase3": 8,
   "phase2": 3,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 17
+    "daysToNextCatalyst": 16
   },
   "trialStats": {
     "completed": 27,
@@ -383,21 +383,6 @@
       "source": "ClinicalTrials.gov NCT04259281",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04259281",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-RARE-0000950170-25-090616",
-      "ticker": "RARE",
-      "date": "2025-06-27",
-      "title": "8-K filed: Other event",
-      "type": "Filing",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 8.01. Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1515673/000095017025090616/rare-20250627.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

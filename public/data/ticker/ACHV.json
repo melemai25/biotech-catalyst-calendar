@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "activeTrials": 13,
     "phase3Count": 4,
@@ -20,7 +20,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-09",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 42
+    "daysToNextCatalyst": 41
   },
   "trialStats": {
     "completed": 27,
@@ -217,21 +217,6 @@
       "source": "ClinicalTrials.gov NCT05981768",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05981768",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-ACHV-0000950170-25-091055",
-      "ticker": "ACHV",
-      "date": "2025-06-27",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000095017025091055/achv-20250626.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

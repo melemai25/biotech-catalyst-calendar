@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 2,
   "phase2": 1,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-15",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 48
+    "daysToNextCatalyst": 47
   },
   "trialStats": {
     "completed": 1,
@@ -152,21 +152,6 @@
       "source": "ClinicalTrials.gov NCT05124795",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05124795",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-IMUX-0001193805-25-000943",
-      "ticker": "IMUX",
-      "date": "2025-06-27",
-      "title": "8-K filed: Listing / standard notice",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1280776/000119380525000943/e664657_8k-immunic.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {

@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 0,
   "phase2": 3,
-  "generatedDate": "2026-12-29",
+  "generatedDate": "2026-12-30",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -74,7 +74,7 @@
     "upcomingCount": 7,
     "nextCatalystDate": "2027-01-07",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 9
+    "daysToNextCatalyst": 8
   },
   "trialStats": {
     "completed": 8,
@@ -181,21 +181,6 @@
       "source": "ClinicalTrials.gov NCT06673667",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06673667",
       "origin": "registry",
-      "status": "past"
-    },
-    {
-      "id": "edgar-KYMR-0001193125-25-151393",
-      "ticker": "KYMR",
-      "date": "2025-06-27",
-      "title": "8-K filed: Material agreement, Other event",
-      "type": "Corporate",
-      "phase": null,
-      "estimated": false,
-      "summary": "SEC Form 8-K, items 1.01, 8.01, 9.01. Material agreement; Other event. 8-K.",
-      "result": null,
-      "source": "SEC EDGAR 8-K 2025-06-27",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525151393/d85382d8k.htm",
-      "origin": "edgar",
       "status": "past"
     },
     {
