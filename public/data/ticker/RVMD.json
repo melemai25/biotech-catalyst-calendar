@@ -11,7 +11,7 @@
   "activeTrials": 12,
   "phase3": 7,
   "phase2": 5,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -65,10 +65,10 @@
     "phase3Count": 7,
     "phase2Count": 7,
     "leadPhase": 3,
-    "upcomingCount": 15,
-    "nextCatalystDate": "2026-12-31",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 14,
+    "nextCatalystDate": "2027-02-03",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 3,
@@ -421,7 +421,7 @@
       "source": "ClinicalTrials.gov NCT06040541",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06040541",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-RVMD-next-earnings",

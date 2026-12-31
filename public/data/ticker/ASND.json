@@ -11,7 +11,7 @@
   "activeTrials": 5,
   "phase3": 3,
   "phase2": 2,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 6,
     "nextCatalystDate": "2027-09-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 259
+    "daysToNextCatalyst": 258
   },
   "trialStats": {
     "completed": 7,
@@ -1132,6 +1132,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-11",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526493920/d122456d6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ASND-0001193125-26-515239",
+      "ticker": "ASND",
+      "date": "2026-12-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526515239/d714522d6k.htm",
       "origin": "edgar",
       "status": "past"
     },

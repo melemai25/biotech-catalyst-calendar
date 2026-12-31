@@ -11,16 +11,16 @@
   "activeTrials": 8,
   "phase3": 3,
   "phase2": 5,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "activeTrials": 22,
     "phase3Count": 6,
     "phase2Count": 17,
     "leadPhase": 3,
     "upcomingCount": 4,
-    "nextCatalystDate": "2026-12-31",
+    "nextCatalystDate": "2027-03-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 1
+    "daysToNextCatalyst": 70
   },
   "trialStats": {
     "completed": 12,
@@ -723,7 +723,7 @@
     {
       "id": "edgar-KPTI-next-earnings",
       "ticker": "KPTI",
-      "date": "2026-12-31",
+      "date": "2027-03-11",
       "title": "Next quarterly earnings (projected)",
       "type": "Earnings",
       "phase": null,

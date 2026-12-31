@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "reportingCurrency": "CAD",
     "taxonomy": "ifrs-full",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-06-30",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 182
+    "daysToNextCatalyst": 181
   },
   "trialStats": {
     "completed": 2,
@@ -775,6 +775,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-11-12",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1702123/000110465926126269/tm2629596d1_6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-CRDL-0001279569-26-001176",
+      "ticker": "CRDL",
+      "date": "2026-12-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1702123/000127956926001176/cardiol6k.htm",
       "origin": "edgar",
       "status": "past"
     },

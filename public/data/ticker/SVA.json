@@ -11,7 +11,7 @@
   "activeTrials": 21,
   "phase3": 17,
   "phase2": 4,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 8,
     "nextCatalystDate": "2027-01-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 16
+    "daysToNextCatalyst": 15
   },
   "trialStats": {
     "completed": 66,
@@ -1133,6 +1133,21 @@
       "source": "ClinicalTrials.gov NCT07055295",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07055295",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-SVA-0001213900-26-134228",
+      "ticker": "SVA",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1084201/000121390026134228/ea0317091-6k_sinovac.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

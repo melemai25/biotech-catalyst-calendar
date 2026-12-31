@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:29:12.722Z",
-  "generatedDate": "2026-12-30",
+  "generatedAt": "2026-12-31T18:45:25.086Z",
+  "generatedDate": "2026-12-31",
   "tickers": {
     "AZN": {
       "name": "ASTRAZENECA PLC",
@@ -1209,9 +1209,9 @@
   },
   "warnings": [],
   "counts": {
-    "total": 13002,
+    "total": 13007,
     "registry": 6316,
-    "edgar": 6686
+    "edgar": 6691
   },
   "events": [
     {
@@ -168315,6 +168315,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-ASND-0001193125-26-515239",
+      "ticker": "ASND",
+      "date": "2026-12-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526515239/d714522d6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-SUPN-NCT03474770",
       "ticker": "SUPN",
       "date": "2026-12-30",
@@ -168465,6 +168480,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-CRDL-0001279569-26-001176",
+      "ticker": "CRDL",
+      "date": "2026-12-30",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. FORM 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1702123/000127956926001176/cardiol6k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-TCRX-NCT05973487",
       "ticker": "TCRX",
       "date": "2026-12-30",
@@ -168492,7 +168522,7 @@
       "source": "ClinicalTrials.gov NCT05303532",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05303532",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-JNJ-NCT04662580",
@@ -168507,7 +168537,7 @@
       "source": "ClinicalTrials.gov NCT04662580",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04662580",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-ABBV-NCT04041050",
@@ -168522,7 +168552,7 @@
       "source": "ClinicalTrials.gov NCT04041050",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04041050",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-NVO-NCT07656454",
@@ -168537,7 +168567,7 @@
       "source": "ClinicalTrials.gov NCT07656454",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07656454",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-ARGX-NCT07377396",
@@ -168552,7 +168582,7 @@
       "source": "ClinicalTrials.gov NCT07377396",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07377396",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-ONC-NCT06625593",
@@ -168567,7 +168597,7 @@
       "source": "ClinicalTrials.gov NCT06625593",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06625593",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-ONC-NCT04170283",
@@ -168582,7 +168612,22 @@
       "source": "ClinicalTrials.gov NCT04170283",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04170283",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "edgar-SVA-0001213900-26-134228",
+      "ticker": "SVA",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. REPORT OF FOREIGN PRIVATE ISSUER.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1084201/000121390026134228/ea0317091-6k_sinovac.htm",
+      "origin": "edgar",
+      "status": "past"
     },
     {
       "id": "ct-AAPG-NCT06104566",
@@ -168597,7 +168642,7 @@
       "source": "ClinicalTrials.gov NCT06104566",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06104566",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-JAZZ-NCT06695845",
@@ -168612,7 +168657,7 @@
       "source": "ClinicalTrials.gov NCT06695845",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06695845",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-RVMD-NCT06040541",
@@ -168627,7 +168672,7 @@
       "source": "ClinicalTrials.gov NCT06040541",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06040541",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-INBS-NCT06094179",
@@ -168642,7 +168687,22 @@
       "source": "ClinicalTrials.gov NCT06094179",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06094179",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "edgar-INBS-0001493152-26-058971",
+      "ticker": "INBS",
+      "date": "2026-12-31",
+      "title": "8-K filed: Material agreement, Reg FD disclosure",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
     },
     {
       "id": "ct-MRNA-NCT06585241",
@@ -168657,7 +168717,7 @@
       "source": "ClinicalTrials.gov NCT06585241",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06585241",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-INSM-NCT05649748",
@@ -168672,22 +168732,7 @@
       "source": "ClinicalTrials.gov NCT05649748",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05649748",
       "origin": "registry",
-      "status": "upcoming"
-    },
-    {
-      "id": "edgar-KPTI-next-earnings",
-      "ticker": "KPTI",
-      "date": "2026-12-31",
-      "title": "Next quarterly earnings (projected)",
-      "type": "Earnings",
-      "phase": null,
-      "estimated": true,
-      "summary": "Projected from the median gap between this company’s recent 8-K item 2.02 filings. Not a company-confirmed date — verify against investor relations.",
-      "result": null,
-      "source": "Projected from SEC EDGAR filing cadence",
-      "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001503802&type=8-K",
-      "origin": "edgar",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-TEVA-NCT06052267",
@@ -168702,7 +168747,7 @@
       "source": "ClinicalTrials.gov NCT06052267",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06052267",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-SRPT-NCT06138743",
@@ -168717,7 +168762,7 @@
       "source": "ClinicalTrials.gov NCT06138743",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06138743",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-VTRS-NCT05672576",
@@ -168732,7 +168777,7 @@
       "source": "ClinicalTrials.gov NCT05672576",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05672576",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-SUPN-NCT07226661",
@@ -168747,7 +168792,7 @@
       "source": "ClinicalTrials.gov NCT07226661",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07226661",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-BCYC-NCT04180371",
@@ -168762,7 +168807,7 @@
       "source": "ClinicalTrials.gov NCT04180371",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04180371",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "ct-MNOV-NCT05464784",
@@ -168777,7 +168822,22 @@
       "source": "ClinicalTrials.gov NCT05464784",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05464784",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "edgar-ALLO-0001193125-26-515492",
+      "ticker": "ALLO",
+      "date": "2026-12-31",
+      "title": "8-K filed: Listing / standard notice",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 3.01. Listing / standard notice. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000119312526515492/d457940d8k.htm",
+      "origin": "edgar",
+      "status": "past"
     },
     {
       "id": "ct-INCY-NCT06179160",
@@ -173817,6 +173877,21 @@
       "source": "ClinicalTrials.gov NCT05683457",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05683457",
       "origin": "registry",
+      "status": "upcoming"
+    },
+    {
+      "id": "edgar-KPTI-next-earnings",
+      "ticker": "KPTI",
+      "date": "2027-03-11",
+      "title": "Next quarterly earnings (projected)",
+      "type": "Earnings",
+      "phase": null,
+      "estimated": true,
+      "summary": "Projected from the median gap between this company’s recent 8-K item 2.02 filings. Not a company-confirmed date — verify against investor relations.",
+      "result": null,
+      "source": "Projected from SEC EDGAR filing cadence",
+      "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001503802&type=8-K",
+      "origin": "edgar",
       "status": "upcoming"
     },
     {

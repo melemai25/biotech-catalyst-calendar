@@ -11,7 +11,7 @@
   "activeTrials": 10,
   "phase3": 5,
   "phase2": 5,
-  "generatedDate": "2026-12-30",
+  "generatedDate": "2026-12-31",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -57,10 +57,10 @@
     "phase3Count": 12,
     "phase2Count": 9,
     "leadPhase": 4,
-    "upcomingCount": 8,
-    "nextCatalystDate": "2026-12-31",
-    "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 1
+    "upcomingCount": 7,
+    "nextCatalystDate": "2027-02-03",
+    "nextCatalystType": "Earnings",
+    "daysToNextCatalyst": 34
   },
   "trialStats": {
     "completed": 35,
@@ -1433,7 +1433,22 @@
       "source": "ClinicalTrials.gov NCT06094179",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06094179",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
+    },
+    {
+      "id": "edgar-INBS-0001493152-26-058971",
+      "ticker": "INBS",
+      "date": "2026-12-31",
+      "title": "8-K filed: Material agreement, Reg FD disclosure",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 1.01, 7.01, 9.01. Material agreement; Reg FD disclosure. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
     },
     {
       "id": "edgar-INBS-next-earnings",

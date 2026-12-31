@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T18:29:12.715Z",
-  "generatedDate": "2026-12-30",
+  "generatedAt": "2026-12-31T18:45:25.080Z",
+  "generatedDate": "2026-12-31",
   "tickerCount": 301,
-  "totalEvents": 13002,
+  "totalEvents": 13007,
   "tickers": {
     "AZN": {
       "name": "ASTRAZENECA PLC",
@@ -15,9 +15,9 @@
         "total": 303,
         "registry": 145,
         "edgar": 158,
-        "upcoming": 31
+        "upcoming": 30
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-06",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "ifrs-full",
@@ -95,10 +95,10 @@
         "phase3Count": 51,
         "phase2Count": 33,
         "leadPhase": 4,
-        "upcomingCount": 31,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 30,
+        "nextCatalystDate": "2027-01-06",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 6
       },
       "trialStats": {
         "completed": 326,
@@ -201,7 +201,7 @@
         "upcomingCount": 29,
         "nextCatalystDate": "2027-01-30",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 31
+        "daysToNextCatalyst": 30
       },
       "trialStats": {
         "completed": 229,
@@ -330,7 +330,7 @@
         "upcomingCount": 33,
         "nextCatalystDate": "2027-01-28",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 29
+        "daysToNextCatalyst": 28
       },
       "trialStats": {
         "completed": 347,
@@ -433,7 +433,7 @@
         "upcomingCount": 39,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 338,
@@ -536,7 +536,7 @@
         "upcomingCount": 18,
         "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 19
+        "daysToNextCatalyst": 18
       },
       "trialStats": {
         "completed": 325,
@@ -639,7 +639,7 @@
         "upcomingCount": 24,
         "nextCatalystDate": "2027-01-19",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 20
+        "daysToNextCatalyst": 19
       },
       "trialStats": {
         "completed": 241,
@@ -756,7 +756,7 @@
         "upcomingCount": 15,
         "nextCatalystDate": "2027-03-17",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 77
+        "daysToNextCatalyst": 76
       },
       "trialStats": {
         "completed": 373,
@@ -808,9 +808,9 @@
         "total": 307,
         "registry": 293,
         "edgar": 14,
-        "upcoming": 56
+        "upcoming": 55
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-06",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -856,10 +856,10 @@
         "phase3Count": 79,
         "phase2Count": 81,
         "leadPhase": 4,
-        "upcomingCount": 56,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 55,
+        "nextCatalystDate": "2027-01-06",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 6
       },
       "trialStats": {
         "completed": 356,
@@ -911,9 +911,9 @@
         "total": 269,
         "registry": 248,
         "edgar": 21,
-        "upcoming": 68
+        "upcoming": 67
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -959,10 +959,10 @@
         "phase3Count": 88,
         "phase2Count": 73,
         "leadPhase": 4,
-        "upcomingCount": 68,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 67,
+        "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 327,
@@ -1065,7 +1065,7 @@
         "upcomingCount": 22,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 307,
@@ -1168,7 +1168,7 @@
         "upcomingCount": 31,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 292,
@@ -1271,7 +1271,7 @@
         "upcomingCount": 75,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 170,
@@ -1374,7 +1374,7 @@
         "upcomingCount": 23,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 246,
@@ -1426,9 +1426,9 @@
         "total": 254,
         "registry": 153,
         "edgar": 101,
-        "upcoming": 40
+        "upcoming": 39
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-21",
       "metrics": {
         "reportingCurrency": "DKK",
         "taxonomy": "ifrs-full",
@@ -1474,10 +1474,10 @@
         "phase3Count": 57,
         "phase2Count": 23,
         "leadPhase": 4,
-        "upcomingCount": 40,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 39,
+        "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 409,
@@ -1580,7 +1580,7 @@
         "upcomingCount": 28,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 219,
@@ -1683,7 +1683,7 @@
         "upcomingCount": 38,
         "nextCatalystDate": "2027-01-01",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 2
+        "daysToNextCatalyst": 1
       },
       "trialStats": {
         "completed": 145,
@@ -1735,9 +1735,9 @@
         "total": 113,
         "registry": 76,
         "edgar": 37,
-        "upcoming": 28
+        "upcoming": 27
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-03-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "ifrs-full",
@@ -1783,10 +1783,10 @@
         "phase3Count": 31,
         "phase2Count": 31,
         "leadPhase": 4,
-        "upcomingCount": 28,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 27,
+        "nextCatalystDate": "2027-03-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 74
       },
       "trialStats": {
         "completed": 35,
@@ -1838,9 +1838,9 @@
         "total": 85,
         "registry": 70,
         "edgar": 15,
-        "upcoming": 55
+        "upcoming": 53
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-02-08",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -1886,10 +1886,10 @@
         "phase3Count": 18,
         "phase2Count": 15,
         "leadPhase": 3,
-        "upcomingCount": 55,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 53,
+        "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 7,
@@ -1938,9 +1938,9 @@
       "activeTrials": 21,
       "phase3": 17,
       "counts": {
-        "total": 77,
+        "total": 78,
         "registry": 55,
-        "edgar": 22,
+        "edgar": 23,
         "upcoming": 8
       },
       "nextDate": "2027-01-15",
@@ -1992,7 +1992,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 66,
@@ -2095,7 +2095,7 @@
         "upcomingCount": 22,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 320,
@@ -2198,7 +2198,7 @@
         "upcomingCount": 28,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 38,
@@ -2301,7 +2301,7 @@
         "upcomingCount": 19,
         "nextCatalystDate": "2027-01-23",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 24
+        "daysToNextCatalyst": 23
       },
       "trialStats": {
         "completed": 87,
@@ -2404,7 +2404,7 @@
         "upcomingCount": 19,
         "nextCatalystDate": "2027-01-31",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 32
+        "daysToNextCatalyst": 31
       },
       "trialStats": {
         "completed": 54,
@@ -2507,7 +2507,7 @@
         "upcomingCount": 10,
         "nextCatalystDate": "2027-01-26",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 27
+        "daysToNextCatalyst": 26
       },
       "trialStats": {
         "completed": 56,
@@ -2610,7 +2610,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 31,
@@ -2713,7 +2713,7 @@
         "upcomingCount": 12,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 18,
@@ -2765,9 +2765,9 @@
         "total": 112,
         "registry": 40,
         "edgar": 72,
-        "upcoming": 16
+        "upcoming": 15
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-03-31",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "ifrs-full",
@@ -2813,10 +2813,10 @@
         "phase3Count": 7,
         "phase2Count": 13,
         "leadPhase": 3,
-        "upcomingCount": 16,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 15,
+        "nextCatalystDate": "2027-03-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 90
       },
       "trialStats": {
         "completed": 10,
@@ -2919,7 +2919,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 27,
@@ -2971,9 +2971,9 @@
         "total": 105,
         "registry": 83,
         "edgar": 22,
-        "upcoming": 20
+        "upcoming": 19
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-11",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -3019,10 +3019,10 @@
         "phase3Count": 28,
         "phase2Count": 37,
         "leadPhase": 4,
-        "upcomingCount": 20,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 19,
+        "nextCatalystDate": "2027-01-11",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 133,
@@ -3074,9 +3074,9 @@
         "total": 35,
         "registry": 18,
         "edgar": 17,
-        "upcoming": 15
+        "upcoming": 14
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-02-03",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -3130,10 +3130,10 @@
         "phase3Count": 7,
         "phase2Count": 7,
         "leadPhase": 3,
-        "upcomingCount": 15,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 14,
+        "nextCatalystDate": "2027-02-03",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 3,
@@ -3236,7 +3236,7 @@
         "upcomingCount": 13,
         "nextCatalystDate": "2027-01-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 3
+        "daysToNextCatalyst": 2
       },
       "trialStats": {
         "completed": 62,
@@ -3339,7 +3339,7 @@
         "upcomingCount": 10,
         "nextCatalystDate": "2027-01-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 12
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 20,
@@ -3456,7 +3456,7 @@
         "upcomingCount": 13,
         "nextCatalystDate": "2027-03-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 75
+        "daysToNextCatalyst": 74
       },
       "trialStats": {
         "completed": 18,
@@ -3559,7 +3559,7 @@
         "upcomingCount": 19,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 43,
@@ -3608,12 +3608,12 @@
       "activeTrials": 10,
       "phase3": 5,
       "counts": {
-        "total": 96,
+        "total": 97,
         "registry": 50,
-        "edgar": 46,
-        "upcoming": 8
+        "edgar": 47,
+        "upcoming": 7
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-02-03",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -3659,10 +3659,10 @@
         "phase3Count": 12,
         "phase2Count": 9,
         "leadPhase": 4,
-        "upcomingCount": 8,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 7,
+        "nextCatalystDate": "2027-02-03",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 35,
@@ -3714,9 +3714,9 @@
         "total": 116,
         "registry": 98,
         "edgar": 18,
-        "upcoming": 27
+        "upcoming": 26
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-18",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -3770,10 +3770,10 @@
         "phase3Count": 23,
         "phase2Count": 43,
         "leadPhase": 4,
-        "upcomingCount": 27,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 26,
+        "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 18
       },
       "trialStats": {
         "completed": 78,
@@ -3876,7 +3876,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 22,
@@ -3987,7 +3987,7 @@
         "upcomingCount": 13,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 23,
@@ -4090,7 +4090,7 @@
         "upcomingCount": 9,
         "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 19
+        "daysToNextCatalyst": 18
       },
       "trialStats": {
         "completed": 69,
@@ -4193,7 +4193,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 7,
@@ -4296,7 +4296,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 4,
@@ -4399,7 +4399,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 12,
@@ -4504,7 +4504,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-27",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 28
+        "daysToNextCatalyst": 27
       },
       "trialStats": {
         "completed": 5,
@@ -4601,7 +4601,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 16,
@@ -4653,9 +4653,9 @@
         "total": 51,
         "registry": 34,
         "edgar": 17,
-        "upcoming": 9
+        "upcoming": 8
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-21",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -4701,10 +4701,10 @@
         "phase3Count": 12,
         "phase2Count": 10,
         "leadPhase": 3,
-        "upcomingCount": 9,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 8,
+        "nextCatalystDate": "2027-01-21",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 36,
@@ -4807,7 +4807,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 0,
@@ -4910,7 +4910,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 45
+        "daysToNextCatalyst": 44
       },
       "trialStats": {
         "completed": 0,
@@ -4958,16 +4958,16 @@
         "edgar": 26,
         "upcoming": 4
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-03-11",
       "metrics": {
         "activeTrials": 22,
         "phase3Count": 6,
         "phase2Count": 17,
         "leadPhase": 3,
         "upcomingCount": 4,
-        "nextCatalystDate": "2026-12-31",
+        "nextCatalystDate": "2027-03-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 70
       },
       "trialStats": {
         "completed": 12,
@@ -5078,7 +5078,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 4,
@@ -5175,7 +5175,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 19
+        "daysToNextCatalyst": 18
       },
       "trialStats": {
         "completed": 4,
@@ -5286,7 +5286,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 32
+        "daysToNextCatalyst": 31
       },
       "trialStats": {
         "completed": 0,
@@ -5385,7 +5385,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-06-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 167
+        "daysToNextCatalyst": 166
       },
       "trialStats": {
         "completed": 9,
@@ -5482,7 +5482,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-08",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 9
+        "daysToNextCatalyst": 8
       },
       "trialStats": {
         "completed": 25,
@@ -5585,7 +5585,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 10,
@@ -5688,7 +5688,7 @@
         "upcomingCount": 11,
         "nextCatalystDate": "2027-01-07",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 8
+        "daysToNextCatalyst": 7
       },
       "trialStats": {
         "completed": 0,
@@ -5799,7 +5799,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 3,
@@ -5890,7 +5890,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-09-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 274
+        "daysToNextCatalyst": 273
       },
       "trialStats": {
         "completed": 35,
@@ -5993,7 +5993,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-27",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 28
+        "daysToNextCatalyst": 27
       },
       "trialStats": {
         "completed": 2,
@@ -6096,7 +6096,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 25,
@@ -6193,7 +6193,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 13,
@@ -6296,7 +6296,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-22",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 23
+        "daysToNextCatalyst": 22
       },
       "trialStats": {
         "completed": 0,
@@ -6393,7 +6393,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 5
+        "daysToNextCatalyst": 4
       },
       "trialStats": {
         "completed": 2,
@@ -6504,7 +6504,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 27,
@@ -6553,9 +6553,9 @@
       "activeTrials": 5,
       "phase3": 3,
       "counts": {
-        "total": 75,
+        "total": 76,
         "registry": 10,
-        "edgar": 65,
+        "edgar": 66,
         "upcoming": 6
       },
       "nextDate": "2027-09-15",
@@ -6607,7 +6607,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-09-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 259
+        "daysToNextCatalyst": 258
       },
       "trialStats": {
         "completed": 7,
@@ -6710,7 +6710,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 29,
@@ -6807,7 +6807,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 1,
@@ -6910,7 +6910,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 1,
@@ -7001,7 +7001,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 3,
@@ -7098,7 +7098,7 @@
         "upcomingCount": 9,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 3,
@@ -7201,7 +7201,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-10-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 289
+        "daysToNextCatalyst": 288
       },
       "trialStats": {
         "completed": 13,
@@ -7247,9 +7247,9 @@
         "total": 36,
         "registry": 21,
         "edgar": 15,
-        "upcoming": 7
+        "upcoming": 6
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -7295,10 +7295,10 @@
         "phase3Count": 5,
         "phase2Count": 8,
         "leadPhase": 4,
-        "upcomingCount": 7,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 6,
+        "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 8,
@@ -7401,7 +7401,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-25",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 26
+        "daysToNextCatalyst": 25
       },
       "trialStats": {
         "completed": 0,
@@ -7504,7 +7504,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-09-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 259
+        "daysToNextCatalyst": 258
       },
       "trialStats": {
         "completed": 1,
@@ -7595,7 +7595,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 3,
@@ -7730,7 +7730,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 7,
@@ -7859,7 +7859,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-27",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 28
+        "daysToNextCatalyst": 27
       },
       "trialStats": {
         "completed": 271,
@@ -7962,7 +7962,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 46
+        "daysToNextCatalyst": 45
       },
       "trialStats": {
         "completed": 6,
@@ -8053,7 +8053,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 5,
@@ -8170,7 +8170,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 12,
@@ -8222,9 +8222,9 @@
         "total": 51,
         "registry": 32,
         "edgar": 19,
-        "upcoming": 9
+        "upcoming": 8
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-14",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -8270,10 +8270,10 @@
         "phase3Count": 8,
         "phase2Count": 13,
         "leadPhase": 4,
-        "upcomingCount": 9,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 8,
+        "nextCatalystDate": "2027-01-14",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 24,
@@ -8376,7 +8376,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-28",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 29
+        "daysToNextCatalyst": 28
       },
       "trialStats": {
         "completed": 0,
@@ -8422,9 +8422,9 @@
         "total": 41,
         "registry": 22,
         "edgar": 19,
-        "upcoming": 6
+        "upcoming": 5
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-02-04",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -8470,10 +8470,10 @@
         "phase3Count": 5,
         "phase2Count": 4,
         "leadPhase": 3,
-        "upcomingCount": 6,
-        "nextCatalystDate": "2026-12-31",
-        "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "upcomingCount": 5,
+        "nextCatalystDate": "2027-02-04",
+        "nextCatalystType": "Earnings",
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 18,
@@ -8570,7 +8570,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 4,
@@ -8667,7 +8667,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-04",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 5
+        "daysToNextCatalyst": 4
       },
       "trialStats": {
         "completed": 6,
@@ -8772,7 +8772,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 8,
@@ -8883,7 +8883,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 4,
@@ -8980,7 +8980,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 10,
@@ -9083,7 +9083,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-06",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 38
+        "daysToNextCatalyst": 37
       },
       "trialStats": {
         "completed": 12,
@@ -9206,7 +9206,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-08-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 244
+        "daysToNextCatalyst": 243
       },
       "trialStats": {
         "completed": 14,
@@ -9329,7 +9329,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-29",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 30
+        "daysToNextCatalyst": 29
       },
       "trialStats": {
         "completed": 2,
@@ -9426,7 +9426,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-10",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 11
+        "daysToNextCatalyst": 10
       },
       "trialStats": {
         "completed": 23,
@@ -9529,7 +9529,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 59,
@@ -9646,7 +9646,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 12
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 0,
@@ -9686,9 +9686,9 @@
         "total": 65,
         "registry": 43,
         "edgar": 22,
-        "upcoming": 5
+        "upcoming": 4
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-08-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -9742,10 +9742,10 @@
         "phase3Count": 16,
         "phase2Count": 13,
         "leadPhase": 4,
-        "upcomingCount": 5,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 4,
+        "nextCatalystDate": "2027-08-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 227
       },
       "trialStats": {
         "completed": 47,
@@ -9862,7 +9862,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-20",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 21
+        "daysToNextCatalyst": 20
       },
       "trialStats": {
         "completed": 26,
@@ -9959,7 +9959,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 8,
@@ -10062,7 +10062,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 3,
@@ -10114,9 +10114,9 @@
         "total": 21,
         "registry": 8,
         "edgar": 13,
-        "upcoming": 8
+        "upcoming": 7
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-01-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -10162,10 +10162,10 @@
         "phase3Count": 0,
         "phase2Count": 8,
         "leadPhase": 2,
-        "upcomingCount": 8,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 7,
+        "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 0,
@@ -10250,7 +10250,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 5,
@@ -10341,7 +10341,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 0,
@@ -10452,7 +10452,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 3,
@@ -10555,7 +10555,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 21,
@@ -10658,7 +10658,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 7,
@@ -10755,7 +10755,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 39,
@@ -10852,7 +10852,7 @@
         "upcomingCount": 9,
         "nextCatalystDate": "2027-01-31",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 32
+        "daysToNextCatalyst": 31
       },
       "trialStats": {
         "completed": 10,
@@ -10955,7 +10955,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-01",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 33
+        "daysToNextCatalyst": 32
       },
       "trialStats": {
         "completed": 6,
@@ -11052,7 +11052,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 1,
@@ -11149,7 +11149,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 9,
@@ -11252,7 +11252,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-01",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 33
+        "daysToNextCatalyst": 32
       },
       "trialStats": {
         "completed": 3,
@@ -11355,7 +11355,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 27,
@@ -11452,7 +11452,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 2,
@@ -11549,7 +11549,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 3,
@@ -11646,7 +11646,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 1,
@@ -11749,7 +11749,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-06",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 38
+        "daysToNextCatalyst": 37
       },
       "trialStats": {
         "completed": 2,
@@ -11846,7 +11846,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 1,
@@ -11943,7 +11943,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-10",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 42
+        "daysToNextCatalyst": 41
       },
       "trialStats": {
         "completed": 14,
@@ -12040,7 +12040,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 3,
@@ -12151,7 +12151,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2028-08-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 594
+        "daysToNextCatalyst": 593
       },
       "trialStats": {
         "completed": 8,
@@ -12248,7 +12248,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-06-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 167
+        "daysToNextCatalyst": 166
       },
       "trialStats": {
         "completed": 6,
@@ -12351,7 +12351,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 2,
@@ -12454,7 +12454,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 1,
@@ -12551,7 +12551,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 13,
@@ -12642,7 +12642,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-22",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 54
+        "daysToNextCatalyst": 53
       },
       "trialStats": {
         "completed": 4,
@@ -12739,7 +12739,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2030-02-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1143
+        "daysToNextCatalyst": 1142
       },
       "trialStats": {
         "completed": 1,
@@ -12850,7 +12850,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 46
+        "daysToNextCatalyst": 45
       },
       "trialStats": {
         "completed": 3,
@@ -12955,7 +12955,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-06-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 182
+        "daysToNextCatalyst": 181
       },
       "trialStats": {
         "completed": 2,
@@ -13046,7 +13046,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 0,
@@ -13132,7 +13132,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 350
+        "daysToNextCatalyst": 349
       },
       "trialStats": {
         "completed": 8,
@@ -13223,7 +13223,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 50
+        "daysToNextCatalyst": 49
       },
       "trialStats": {
         "completed": 2,
@@ -13314,7 +13314,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 12
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 19,
@@ -13431,7 +13431,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-03-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 75
+        "daysToNextCatalyst": 74
       },
       "trialStats": {
         "completed": 0,
@@ -13542,7 +13542,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-16",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 17
+        "daysToNextCatalyst": 16
       },
       "trialStats": {
         "completed": 27,
@@ -13639,7 +13639,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 10,
@@ -13736,7 +13736,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-25",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 26
+        "daysToNextCatalyst": 25
       },
       "trialStats": {
         "completed": 3,
@@ -13839,7 +13839,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 0,
@@ -13938,7 +13938,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-06-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 167
+        "daysToNextCatalyst": 166
       },
       "trialStats": {
         "completed": 3,
@@ -14035,7 +14035,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 12,
@@ -14138,7 +14138,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 10,
@@ -14235,7 +14235,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 12
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 4,
@@ -14346,7 +14346,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-07-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 197
+        "daysToNextCatalyst": 196
       },
       "trialStats": {
         "completed": 12,
@@ -14445,7 +14445,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 5,
@@ -14542,7 +14542,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-16",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 17
+        "daysToNextCatalyst": 16
       },
       "trialStats": {
         "completed": 5,
@@ -14639,7 +14639,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 19
+        "daysToNextCatalyst": 18
       },
       "trialStats": {
         "completed": 3,
@@ -14736,7 +14736,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 43,
@@ -14859,7 +14859,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-22",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 54
+        "daysToNextCatalyst": 53
       },
       "trialStats": {
         "completed": 2,
@@ -14958,7 +14958,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 45
+        "daysToNextCatalyst": 44
       },
       "trialStats": {
         "completed": 7,
@@ -15075,7 +15075,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-04-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 106
+        "daysToNextCatalyst": 105
       },
       "trialStats": {
         "completed": 17,
@@ -15172,7 +15172,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-10",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 42
+        "daysToNextCatalyst": 41
       },
       "trialStats": {
         "completed": 2,
@@ -15269,7 +15269,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-05-06",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 127
+        "daysToNextCatalyst": 126
       },
       "trialStats": {
         "completed": 2,
@@ -15372,7 +15372,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 3,
@@ -15469,7 +15469,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-20",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 21
+        "daysToNextCatalyst": 20
       },
       "trialStats": {
         "completed": 9,
@@ -15580,7 +15580,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 0,
@@ -15683,7 +15683,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 1,
@@ -15774,7 +15774,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 4,
@@ -15877,7 +15877,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 50
+        "daysToNextCatalyst": 49
       },
       "trialStats": {
         "completed": 6,
@@ -15980,7 +15980,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 6,
@@ -16083,7 +16083,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-17",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 18
+        "daysToNextCatalyst": 17
       },
       "trialStats": {
         "completed": 0,
@@ -16168,7 +16168,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 12,
@@ -16265,7 +16265,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-06",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 7
+        "daysToNextCatalyst": 6
       },
       "trialStats": {
         "completed": 12,
@@ -16382,7 +16382,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 5,
@@ -16487,7 +16487,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 0,
@@ -16584,7 +16584,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-24",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 25
+        "daysToNextCatalyst": 24
       },
       "trialStats": {
         "completed": 1,
@@ -16683,7 +16683,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2028-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 381
+        "daysToNextCatalyst": 380
       },
       "trialStats": {
         "completed": 4,
@@ -16818,7 +16818,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2028-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 716
+        "daysToNextCatalyst": 715
       },
       "trialStats": {
         "completed": 0,
@@ -17006,7 +17006,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-04-01",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 92
+        "daysToNextCatalyst": 91
       },
       "trialStats": {
         "completed": 3,
@@ -17103,7 +17103,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2029-11-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1051
+        "daysToNextCatalyst": 1050
       },
       "trialStats": {
         "completed": 5,
@@ -17200,7 +17200,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 3,
@@ -17297,7 +17297,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-17",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 49
+        "daysToNextCatalyst": 48
       },
       "trialStats": {
         "completed": 4,
@@ -17394,7 +17394,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 6,
@@ -17497,7 +17497,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 1,
@@ -17608,7 +17608,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 1,
@@ -17699,7 +17699,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 6,
@@ -17796,7 +17796,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 0,
@@ -17907,7 +17907,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 4,
@@ -18004,7 +18004,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 5,
@@ -18107,7 +18107,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-01",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 33
+        "daysToNextCatalyst": 32
       },
       "trialStats": {
         "completed": 0,
@@ -18198,7 +18198,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-30",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 31
+        "daysToNextCatalyst": 30
       },
       "trialStats": {
         "completed": 8,
@@ -18295,7 +18295,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 2,
@@ -18358,7 +18358,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 74,
@@ -18469,7 +18469,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 16,
@@ -18572,7 +18572,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-22",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 23
+        "daysToNextCatalyst": 22
       },
       "trialStats": {
         "completed": 1,
@@ -18663,7 +18663,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 5,
@@ -18766,7 +18766,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 6,
@@ -18863,7 +18863,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 12
+        "daysToNextCatalyst": 11
       },
       "trialStats": {
         "completed": 1,
@@ -18960,7 +18960,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-24",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 25
+        "daysToNextCatalyst": 24
       },
       "trialStats": {
         "completed": 1,
@@ -19057,7 +19057,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 2,
@@ -19160,7 +19160,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-10",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 11
+        "daysToNextCatalyst": 10
       },
       "trialStats": {
         "completed": 6,
@@ -19200,9 +19200,9 @@
         "total": 17,
         "registry": 11,
         "edgar": 6,
-        "upcoming": 2
+        "upcoming": 1
       },
-      "nextDate": "2026-12-31",
+      "nextDate": "2027-04-15",
       "metrics": {
         "reportingCurrency": "USD",
         "taxonomy": "us-gaap",
@@ -19248,10 +19248,10 @@
         "phase3Count": 1,
         "phase2Count": 9,
         "leadPhase": 3,
-        "upcomingCount": 2,
-        "nextCatalystDate": "2026-12-31",
+        "upcomingCount": 1,
+        "nextCatalystDate": "2027-04-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1
+        "daysToNextCatalyst": 105
       },
       "trialStats": {
         "completed": 14,
@@ -19368,7 +19368,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-07-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 213
+        "daysToNextCatalyst": 212
       },
       "trialStats": {
         "completed": 0,
@@ -19459,7 +19459,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 50
+        "daysToNextCatalyst": 49
       },
       "trialStats": {
         "completed": 28,
@@ -19570,7 +19570,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 2,
@@ -19681,7 +19681,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 50
+        "daysToNextCatalyst": 49
       },
       "trialStats": {
         "completed": 6,
@@ -19798,7 +19798,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 4,
@@ -19901,7 +19901,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-30",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 31
+        "daysToNextCatalyst": 30
       },
       "trialStats": {
         "completed": 1,
@@ -19992,7 +19992,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-17",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 49
+        "daysToNextCatalyst": 48
       },
       "trialStats": {
         "completed": 2,
@@ -20089,7 +20089,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 1,
@@ -20200,7 +20200,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 25,
@@ -20297,7 +20297,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 0,
@@ -20396,7 +20396,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 4,
@@ -20487,7 +20487,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 32,
@@ -20590,7 +20590,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-01-17",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 18
+        "daysToNextCatalyst": 17
       },
       "trialStats": {
         "completed": 2,
@@ -20681,7 +20681,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 3
+        "daysToNextCatalyst": 2
       },
       "trialStats": {
         "completed": 8,
@@ -20778,7 +20778,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-04-25",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 116
+        "daysToNextCatalyst": 115
       },
       "trialStats": {
         "completed": 10,
@@ -20883,7 +20883,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 5,
@@ -20994,7 +20994,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 1,
@@ -21085,7 +21085,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-01",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 33
+        "daysToNextCatalyst": 32
       },
       "trialStats": {
         "completed": 2,
@@ -21182,7 +21182,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-07-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 212
+        "daysToNextCatalyst": 211
       },
       "trialStats": {
         "completed": 10,
@@ -21285,7 +21285,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 16,
@@ -21408,7 +21408,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-11-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 335
+        "daysToNextCatalyst": 334
       },
       "trialStats": {
         "completed": 2,
@@ -21499,7 +21499,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-09-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 259
+        "daysToNextCatalyst": 258
       },
       "trialStats": {
         "completed": 5,
@@ -21602,7 +21602,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 0,
@@ -21796,7 +21796,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 2,
@@ -21893,7 +21893,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-12-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 366
+        "daysToNextCatalyst": 365
       },
       "trialStats": {
         "completed": 1,
@@ -21998,7 +21998,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-20",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 21
+        "daysToNextCatalyst": 20
       },
       "trialStats": {
         "completed": 1,
@@ -22097,7 +22097,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-31",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 32
+        "daysToNextCatalyst": 31
       },
       "trialStats": {
         "completed": 2,
@@ -22301,7 +22301,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2031-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1811
+        "daysToNextCatalyst": 1810
       },
       "trialStats": {
         "completed": 0,
@@ -22386,7 +22386,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-28",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 29
+        "daysToNextCatalyst": 28
       },
       "trialStats": {
         "completed": 0,
@@ -22477,7 +22477,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-30",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 31
+        "daysToNextCatalyst": 30
       },
       "trialStats": {
         "completed": 29,
@@ -22588,7 +22588,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 6,
@@ -22685,7 +22685,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 26,
@@ -22788,7 +22788,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-07-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 197
+        "daysToNextCatalyst": 196
       },
       "trialStats": {
         "completed": 2,
@@ -22885,7 +22885,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 6,
@@ -23014,7 +23014,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-08-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 243
+        "daysToNextCatalyst": 242
       },
       "trialStats": {
         "completed": 0,
@@ -23111,7 +23111,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 37,
@@ -23307,7 +23307,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 46
+        "daysToNextCatalyst": 45
       },
       "trialStats": {
         "completed": 5,
@@ -23410,7 +23410,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 5,
@@ -23501,7 +23501,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2028-10-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 655
+        "daysToNextCatalyst": 654
       },
       "trialStats": {
         "completed": 0,
@@ -23606,7 +23606,7 @@
         "upcomingCount": 7,
         "nextCatalystDate": "2027-01-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 8
+        "daysToNextCatalyst": 7
       },
       "trialStats": {
         "completed": 8,
@@ -23774,7 +23774,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-06",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 38
+        "daysToNextCatalyst": 37
       },
       "trialStats": {
         "completed": 474,
@@ -23877,7 +23877,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 0,
@@ -23962,7 +23962,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-03-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 62
+        "daysToNextCatalyst": 61
       },
       "trialStats": {
         "completed": 3,
@@ -24079,7 +24079,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-05-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 136
+        "daysToNextCatalyst": 135
       },
       "trialStats": {
         "completed": 1,
@@ -24170,7 +24170,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2028-11-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 686
+        "daysToNextCatalyst": 685
       },
       "trialStats": {
         "completed": 1,
@@ -24261,7 +24261,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2029-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 1081
+        "daysToNextCatalyst": 1080
       },
       "trialStats": {
         "completed": 33,
@@ -24352,7 +24352,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 1,
@@ -24451,7 +24451,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-16",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 48
+        "daysToNextCatalyst": 47
       },
       "trialStats": {
         "completed": 5,
@@ -24568,7 +24568,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 5,
@@ -24671,7 +24671,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 17,
@@ -24776,7 +24776,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 2,
@@ -24873,7 +24873,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 55,
@@ -24978,7 +24978,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-03-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 65
+        "daysToNextCatalyst": 64
       },
       "trialStats": {
         "completed": 8,
@@ -25089,7 +25089,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2039-07-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 4580
+        "daysToNextCatalyst": 4579
       },
       "trialStats": {
         "completed": 96,
@@ -25186,7 +25186,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-03-31",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 91
+        "daysToNextCatalyst": 90
       },
       "trialStats": {
         "completed": 9,
@@ -25297,7 +25297,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 2,
@@ -25388,7 +25388,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-01",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 33
+        "daysToNextCatalyst": 32
       },
       "trialStats": {
         "completed": 2,
@@ -25479,7 +25479,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 0,
@@ -25530,7 +25530,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 27,
@@ -25653,7 +25653,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-01-20",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 21
+        "daysToNextCatalyst": 20
       },
       "trialStats": {
         "completed": 4,
@@ -25750,7 +25750,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 8,
@@ -25841,7 +25841,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2028-03-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 441
+        "daysToNextCatalyst": 440
       },
       "trialStats": {
         "completed": 1,
@@ -25932,7 +25932,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 4,
@@ -26023,7 +26023,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 7,
@@ -26120,7 +26120,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-10",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 42
+        "daysToNextCatalyst": 41
       },
       "trialStats": {
         "completed": 4,
@@ -26236,9 +26236,9 @@
       "activeTrials": 1,
       "phase3": 1,
       "counts": {
-        "total": 47,
+        "total": 48,
         "registry": 4,
-        "edgar": 43,
+        "edgar": 44,
         "upcoming": 1
       },
       "nextDate": "2027-06-30",
@@ -26290,7 +26290,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-06-30",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 182
+        "daysToNextCatalyst": 181
       },
       "trialStats": {
         "completed": 2,
@@ -26381,7 +26381,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 3,
@@ -26510,7 +26510,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 3,
@@ -26621,7 +26621,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-01-19",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 20
+        "daysToNextCatalyst": 19
       },
       "trialStats": {
         "completed": 1,
@@ -26720,7 +26720,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 4,
@@ -26811,7 +26811,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 6,
@@ -26908,7 +26908,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 2,
@@ -27005,7 +27005,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 350
+        "daysToNextCatalyst": 349
       },
       "trialStats": {
         "completed": 2,
@@ -27096,7 +27096,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 45,
@@ -27207,7 +27207,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2029-07-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 928
+        "daysToNextCatalyst": 927
       },
       "trialStats": {
         "completed": 1,
@@ -27298,7 +27298,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-09",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 41
+        "daysToNextCatalyst": 40
       },
       "trialStats": {
         "completed": 1,
@@ -27403,7 +27403,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 7,
@@ -27500,7 +27500,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-04-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 106
+        "daysToNextCatalyst": 105
       },
       "trialStats": {
         "completed": 2,
@@ -27605,7 +27605,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 15
+        "daysToNextCatalyst": 14
       },
       "trialStats": {
         "completed": 30,
@@ -27702,7 +27702,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 15,
@@ -27805,7 +27805,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-02-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 44
+        "daysToNextCatalyst": 43
       },
       "trialStats": {
         "completed": 1,
@@ -27896,7 +27896,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-08-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 228
+        "daysToNextCatalyst": 227
       },
       "trialStats": {
         "completed": 0,
@@ -27987,7 +27987,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-25",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 26
+        "daysToNextCatalyst": 25
       },
       "trialStats": {
         "completed": 0,
@@ -28072,7 +28072,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-06",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 38
+        "daysToNextCatalyst": 37
       },
       "trialStats": {
         "completed": 0,
@@ -28175,7 +28175,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 9
+        "daysToNextCatalyst": 8
       },
       "trialStats": {
         "completed": 11,
@@ -28292,7 +28292,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-14",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 46
+        "daysToNextCatalyst": 45
       },
       "trialStats": {
         "completed": 8,
@@ -28383,7 +28383,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-11",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 43
+        "daysToNextCatalyst": 42
       },
       "trialStats": {
         "completed": 2,
@@ -28468,7 +28468,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-02",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 34
+        "daysToNextCatalyst": 33
       },
       "trialStats": {
         "completed": 1,
@@ -28573,7 +28573,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-18",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 50
+        "daysToNextCatalyst": 49
       },
       "trialStats": {
         "completed": 0,
@@ -28664,7 +28664,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-03",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 35
+        "daysToNextCatalyst": 34
       },
       "trialStats": {
         "completed": 0,
@@ -28763,7 +28763,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-07",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 39
+        "daysToNextCatalyst": 38
       },
       "trialStats": {
         "completed": 1,
@@ -28854,7 +28854,7 @@
         "upcomingCount": 8,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 16,
@@ -28953,7 +28953,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-07-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 197
+        "daysToNextCatalyst": 196
       },
       "trialStats": {
         "completed": 2,
@@ -29044,7 +29044,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 16
+        "daysToNextCatalyst": 15
       },
       "trialStats": {
         "completed": 5,
@@ -29226,7 +29226,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-20",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 21
+        "daysToNextCatalyst": 20
       },
       "trialStats": {
         "completed": 0,
@@ -29317,7 +29317,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-05",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 37
+        "daysToNextCatalyst": 36
       },
       "trialStats": {
         "completed": 1,
@@ -29408,7 +29408,7 @@
         "upcomingCount": 6,
         "nextCatalystDate": "2027-01-12",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 13
+        "daysToNextCatalyst": 12
       },
       "trialStats": {
         "completed": 0,
@@ -29513,7 +29513,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-02-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 47
+        "daysToNextCatalyst": 46
       },
       "trialStats": {
         "completed": 2,
@@ -29612,7 +29612,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-01-28",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 29
+        "daysToNextCatalyst": 28
       },
       "trialStats": {
         "completed": 1,
@@ -29643,9 +29643,9 @@
       "activeTrials": 2,
       "phase3": 0,
       "counts": {
-        "total": 23,
+        "total": 24,
         "registry": 8,
-        "edgar": 15,
+        "edgar": 16,
         "upcoming": 5
       },
       "nextDate": "2027-01-29",
@@ -29697,7 +29697,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-29",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 30
+        "daysToNextCatalyst": 29
       },
       "trialStats": {
         "completed": 2,
@@ -29794,7 +29794,7 @@
         "upcomingCount": 1,
         "nextCatalystDate": "2027-02-04",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 36
+        "daysToNextCatalyst": 35
       },
       "trialStats": {
         "completed": 1,
@@ -29885,7 +29885,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-02-08",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 40
+        "daysToNextCatalyst": 39
       },
       "trialStats": {
         "completed": 0,
@@ -29976,7 +29976,7 @@
         "upcomingCount": 4,
         "nextCatalystDate": "2027-05-18",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 139
+        "daysToNextCatalyst": 138
       },
       "trialStats": {
         "completed": 2,
@@ -30073,7 +30073,7 @@
         "upcomingCount": 2,
         "nextCatalystDate": "2027-12-15",
         "nextCatalystType": "Trial Milestone",
-        "daysToNextCatalyst": 350
+        "daysToNextCatalyst": 349
       },
       "trialStats": {
         "completed": 0,
@@ -30164,7 +30164,7 @@
         "upcomingCount": 5,
         "nextCatalystDate": "2027-01-13",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 14
+        "daysToNextCatalyst": 13
       },
       "trialStats": {
         "completed": 19,
@@ -30275,7 +30275,7 @@
         "upcomingCount": 3,
         "nextCatalystDate": "2027-01-21",
         "nextCatalystType": "Earnings",
-        "daysToNextCatalyst": 22
+        "daysToNextCatalyst": 21
       },
       "trialStats": {
         "completed": 12,
