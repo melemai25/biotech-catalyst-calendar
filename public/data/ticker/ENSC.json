@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-02-11",
     "nextCatalystType": "Earnings",
-    "daysToNextCatalyst": 42
+    "daysToNextCatalyst": 41
   },
   "trialStats": {
     "completed": 7,
@@ -512,6 +512,21 @@
       "source": "ClinicalTrials.gov NCT06500793",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06500793",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ENSC-0001493152-26-059059",
+      "ticker": "ENSC",
+      "date": "2026-12-31",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.07, 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226059059/form8-k.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {

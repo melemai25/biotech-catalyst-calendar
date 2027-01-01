@@ -11,7 +11,7 @@
   "activeTrials": 3,
   "phase3": 1,
   "phase2": 2,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "EUR",
     "taxonomy": "ifrs-full",
@@ -58,7 +58,7 @@
         "date": "2026-07-02",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526294491/d111359dexfilingfees.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526294491/d111359d424b5.htm"
       },
       {
         "date": "2026-06-30",
@@ -70,7 +70,7 @@
         "date": "2026-05-07",
         "form": "424B7",
         "label": "Resale prospectus",
-        "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526210978/d55760dexfilingfees.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1956827/000119312526210978/d55760d424b7.htm"
       }
     ],
     "activeTrials": 18,
@@ -80,7 +80,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-04-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 105
+    "daysToNextCatalyst": 104
   },
   "trialStats": {
     "completed": 17,

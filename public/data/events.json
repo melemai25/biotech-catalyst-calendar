@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:45:25.086Z",
-  "generatedDate": "2026-12-31",
+  "generatedAt": "2027-01-01T18:55:06.919Z",
+  "generatedDate": "2027-01-01",
   "tickers": {
     "AZN": {
       "name": "ASTRAZENECA PLC",
@@ -1209,26 +1209,11 @@
   },
   "warnings": [],
   "counts": {
-    "total": 13007,
-    "registry": 6316,
-    "edgar": 6691
+    "total": 13011,
+    "registry": 6315,
+    "edgar": 6696
   },
   "events": [
-    {
-      "id": "ct-JNJ-NCT01965613",
-      "ticker": "JNJ",
-      "date": "2016-12-31",
-      "title": "A Phase II Open Label Study of Xilonix in Subjects With Pyoderma Gangrenosum",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Pyoderma Gangrenosum · 10 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT01965613",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01965613",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-JNJ-NCT02009488",
       "ticker": "JNJ",
@@ -168810,6 +168795,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-OCS-0001193125-26-516440",
+      "ticker": "OCS",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/december_31_6-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-MNOV-NCT05464784",
       "ticker": "MNOV",
       "date": "2026-12-31",
@@ -168822,6 +168822,51 @@
       "source": "ClinicalTrials.gov NCT05464784",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05464784",
       "origin": "registry",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OKYO-0001493152-26-059057",
+      "ticker": "OKYO",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/form6-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-ENSC-0001493152-26-059059",
+      "ticker": "ENSC",
+      "date": "2026-12-31",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.07, 8.01, 9.01. Other event. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226059059/form8-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-KPRX-0001372514-26-000097",
+      "ticker": "KPRX",
+      "date": "2026-12-31",
+      "title": "8-K filed: Leadership change",
+      "type": "Corporate",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 5.02, 9.01. Leadership change. 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000097/kprx-20261230.htm",
+      "origin": "edgar",
       "status": "past"
     },
     {
@@ -168840,6 +168885,21 @@
       "status": "past"
     },
     {
+      "id": "edgar-GNPX-0001437749-26-040989",
+      "ticker": "GNPX",
+      "date": "2026-12-31",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040989/gnpx20261231_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
       "id": "ct-INCY-NCT06179160",
       "ticker": "INCY",
       "date": "2027-01-01",
@@ -168852,7 +168912,7 @@
       "source": "ClinicalTrials.gov NCT06179160",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06179160",
       "origin": "registry",
-      "status": "upcoming"
+      "status": "past"
     },
     {
       "id": "edgar-BMRN-next-earnings",

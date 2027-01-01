@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 0,
   "phase2": 2,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -60,7 +60,7 @@
     "upcomingCount": 2,
     "nextCatalystDate": "2027-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 349
+    "daysToNextCatalyst": 348
   },
   "trialStats": {
     "completed": 0,
@@ -715,6 +715,21 @@
       "result": null,
       "source": "SEC EDGAR 8-K 2026-12-18",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040307/gnpx20261214_8k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-GNPX-0001437749-26-040989",
+      "ticker": "GNPX",
+      "date": "2026-12-31",
+      "title": "8-K filed: Other event",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 8-K, items 8.01, 9.01. Other event. FORM 8-K.",
+      "result": null,
+      "source": "SEC EDGAR 8-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040989/gnpx20261231_8k.htm",
       "origin": "edgar",
       "status": "past"
     },

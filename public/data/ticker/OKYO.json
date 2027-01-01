@@ -11,7 +11,7 @@
   "activeTrials": 1,
   "phase3": 1,
   "phase2": 0,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "ifrs-full",
@@ -80,7 +80,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-05-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 135
+    "daysToNextCatalyst": 134
   },
   "trialStats": {
     "completed": 1,
@@ -975,6 +975,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-16",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226056952/form6-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OKYO-0001493152-26-059057",
+      "ticker": "OKYO",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/form6-k.htm",
       "origin": "edgar",
       "status": "past"
     },

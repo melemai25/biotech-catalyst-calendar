@@ -11,7 +11,7 @@
   "activeTrials": 2,
   "phase3": 2,
   "phase2": 0,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "CHF",
     "taxonomy": "ifrs-full",
@@ -58,7 +58,7 @@
         "date": "2026-11-03",
         "form": "424B5",
         "label": "Prospectus supplement",
-        "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445455/ocs-exfiling_fees.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526445455/ocs-20261103.htm"
       }
     ],
     "activeTrials": 10,
@@ -68,7 +68,7 @@
     "upcomingCount": 1,
     "nextCatalystDate": "2027-12-15",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 349
+    "daysToNextCatalyst": 348
   },
   "trialStats": {
     "completed": 8,
@@ -528,6 +528,21 @@
       "result": null,
       "source": "SEC EDGAR 6-K 2026-12-08",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526491010/2026_rd_day_6-k.htm",
+      "origin": "edgar",
+      "status": "past"
+    },
+    {
+      "id": "edgar-OCS-0001193125-26-516440",
+      "ticker": "OCS",
+      "date": "2026-12-31",
+      "title": "6-K filed: Foreign issuer report",
+      "type": "Filing",
+      "phase": null,
+      "estimated": false,
+      "summary": "SEC Form 6-K. Foreign issuer report. 6-K.",
+      "result": null,
+      "source": "SEC EDGAR 6-K 2026-12-31",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/december_31_6-k.htm",
       "origin": "edgar",
       "status": "past"
     },

@@ -11,7 +11,7 @@
   "activeTrials": 119,
   "phase3": 78,
   "phase2": 41,
-  "generatedDate": "2026-12-31",
+  "generatedDate": "2027-01-01",
   "metrics": {
     "reportingCurrency": "USD",
     "taxonomy": "us-gaap",
@@ -53,14 +53,14 @@
     "fcfMarginPct": 20.7,
     "marketCapUsd": null,
     "entityName": "Johnson & Johnson",
-    "activeTrials": 293,
+    "activeTrials": 292,
     "phase3Count": 79,
-    "phase2Count": 81,
+    "phase2Count": 80,
     "leadPhase": 4,
     "upcomingCount": 55,
     "nextCatalystDate": "2027-01-06",
     "nextCatalystType": "Trial Milestone",
-    "daysToNextCatalyst": 6
+    "daysToNextCatalyst": 5
   },
   "trialStats": {
     "completed": 356,
@@ -100,21 +100,6 @@
     "resultsPostedPct": 39
   },
   "events": [
-    {
-      "id": "ct-JNJ-NCT01965613",
-      "ticker": "JNJ",
-      "date": "2016-12-31",
-      "title": "A Phase II Open Label Study of Xilonix in Subjects With Pyoderma Gangrenosum",
-      "type": "Trial Milestone",
-      "phase": "Phase 2",
-      "estimated": false,
-      "summary": "Pyoderma Gangrenosum · 10 participants · Status: Completed",
-      "result": null,
-      "source": "ClinicalTrials.gov NCT01965613",
-      "sourceUrl": "https://clinicaltrials.gov/study/NCT01965613",
-      "origin": "registry",
-      "status": "past"
-    },
     {
       "id": "ct-JNJ-NCT02009488",
       "ticker": "JNJ",
